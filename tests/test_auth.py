@@ -1,7 +1,9 @@
-﻿"""Demo login (backend/auth.py + middleware) and conversation ownership (chat_sessions)."""
+"""Demo login (backend/auth.py + middleware) and conversation ownership (chat_sessions)."""
 import os
 import unittest
 from unittest import mock
+
+from tests.test_artifacts import patch_store
 
 try:
     from fastapi.testclient import TestClient
@@ -21,6 +23,7 @@ class AuthTests(unittest.TestCase):
         for patch in (mock.patch.dict(os.environ, ENV), mock.patch.object(backend_app.time, "sleep")):
             patch.start()
             self.addCleanup(patch.stop)
+        patch_store(self)
         self.client = TestClient(backend_app.app)
 
     def login(self, password="s3cret-pass"):
@@ -71,16 +74,3 @@ class SessionOwnershipTests(unittest.TestCase):
         with self.assertRaises(LookupError):
             service.delete_session("t1", "other")
 
-    def test_artifacts_only_from_own_conversations_and_turns_with_artifacts(self):
-        sessions.touch("t1", "demo", "Q1")
-        sessions.touch("t2", "other", "Q2")
-        turns = {
-            "t1": [
-                {"question": "halo", "response": {"artifacts": []}},
-                {"question": "grafik", "response": {"mode": "standard", "artifacts": [{"kind": "bi"}]}},
-            ]
-        }
-        with mock.patch.object(service, "_saved_turns", lambda tid: turns[tid]):
-            found = service.list_artifacts("demo")
-        self.assertEqual([(f["session_id"], f["turn"], f["question"]) for f in found], [("t1", 2, "grafik")])
-        self.assertEqual(found[0]["artifacts"], [{"kind": "bi"}])

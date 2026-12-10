@@ -1,7 +1,7 @@
 "use client";
 
 import clsx from "clsx";
-import { BarChart3, FileText, Layers, LayoutDashboard, LogOut, Sparkles, UploadCloud, Users } from "lucide-react";
+import { BarChart3, FileText, Layers, LayoutDashboard, LogOut, PanelLeftClose, PanelLeftOpen, Sparkles, UploadCloud, Users } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -19,6 +19,8 @@ const NAV = [
   { href: "/customers", label: "Customers", icon: Users },
 ];
 
+const COLLAPSE_KEY = "adash.sidebar.collapsed";
+
 function initials(name: string) {
   return name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]!.toUpperCase()).join("") || "?";
 }
@@ -28,17 +30,31 @@ function logout() {
   window.location.assign("/login");
 }
 
-/** The only navigation: labels from md up, icons only on small screens. */
+/** The only navigation: labels from md up unless collapsed (remembered), icons only on small screens. */
 export function Sidebar({ user }: { user: User | null }) {
   const pathname = usePathname();
+  const [collapsed, setCollapsed] = useState(false);
+  useEffect(() => setCollapsed(localStorage.getItem(COLLAPSE_KEY) === "1"), []);
+  const toggle = () =>
+    setCollapsed((v) => {
+      localStorage.setItem(COLLAPSE_KEY, v ? "0" : "1");
+      return !v;
+    });
+  // Labels show from md up, unless the sidebar is collapsed to icons.
+  const label = collapsed ? "hidden" : "hidden md:inline";
 
   return (
-    <aside className="sticky top-3 flex h-[calc(100vh-1.5rem)] w-[62px] shrink-0 flex-col gap-1 rounded-card bg-surface px-2 py-3 shadow-card sm:top-5 sm:h-[calc(100vh-2.5rem)] md:w-[220px] md:px-3">
+    <aside
+      className={clsx(
+        "sticky top-3 flex h-[calc(100vh-1.5rem)] w-[62px] shrink-0 flex-col gap-1 rounded-card bg-surface px-2 py-3 shadow-card transition-[width] duration-200 sm:top-5 sm:h-[calc(100vh-2.5rem)]",
+        !collapsed && "md:w-[220px] md:px-3",
+      )}
+    >
       <Link href="/" className="mb-3 flex items-center gap-2.5 px-1.5 py-1">
         <span className="grid h-9 w-9 shrink-0 place-items-center rounded-2xl bg-accent text-white shadow-sm">
           <Sparkles className="h-[18px] w-[18px]" strokeWidth={2.4} />
         </span>
-        <span className="hidden text-[15px] font-semibold tracking-tight md:inline">ADashboard</span>
+        <span className={clsx("text-[15px] font-semibold tracking-tight", label)}>ADashboard</span>
       </Link>
 
       <nav className="flex flex-col gap-1" aria-label="Main">
@@ -57,31 +73,42 @@ export function Sidebar({ user }: { user: User | null }) {
               )}
             >
               <Icon className="h-[18px] w-[18px] shrink-0" />
-              <span className="hidden md:inline">{item.label}</span>
+              <span className={label}>{item.label}</span>
             </Link>
           );
         })}
       </nav>
 
       <div className="mt-auto flex flex-col gap-1 border-t border-line pt-3">
+        <button
+          type="button"
+          title={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          aria-expanded={!collapsed}
+          onClick={toggle}
+          className="hidden h-10 items-center gap-3 rounded-full px-3 text-[13px] font-medium text-ink/60 transition-colors hover:bg-black/[0.05] hover:text-ink md:flex"
+        >
+          {collapsed ? <PanelLeftOpen className="h-[18px] w-[18px] shrink-0" /> : <PanelLeftClose className="h-[18px] w-[18px] shrink-0" />}
+          <span className={label}>Collapse</span>
+        </button>
         <div className="flex items-center gap-2.5 px-1.5 py-1">
           <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent to-[#8f2f0c] text-[11px] font-semibold text-white">
             {initials(user?.name ?? "")}
           </span>
-          <div className="hidden min-w-0 leading-tight md:block">
+          <div className={clsx("min-w-0 leading-tight", collapsed ? "hidden" : "hidden md:block")}>
             <p className="truncate text-[12.5px] font-semibold">{user?.name ?? "â€¦"}</p>
             <p className="truncate text-[10.5px] text-muted">{user ? `@${user.username}` : ""}</p>
           </div>
         </div>
         <button
           type="button"
-          title="Keluar"
-          aria-label="Keluar"
+          title="Log out"
+          aria-label="Log out"
           onClick={logout}
           className="flex h-10 items-center gap-3 rounded-full px-3 text-[13px] font-medium text-ink/60 transition-colors hover:bg-black/[0.05] hover:text-ink"
         >
           <LogOut className="h-[18px] w-[18px] shrink-0" />
-          <span className="hidden md:inline">Keluar</span>
+          <span className={label}>Log out</span>
         </button>
       </div>
     </aside>

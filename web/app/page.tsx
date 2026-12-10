@@ -43,9 +43,9 @@ export default function OverviewPage() {
       <section className="flex flex-wrap items-start justify-between gap-4 px-1 pt-1">
         <div>
           <h1 className="text-[28px] font-semibold leading-tight tracking-tight sm:text-[34px]">
-            {name ? `Halo, ${name}` : "Overview"}
+            {name ? `Hello, ${name}` : "Overview"}
           </h1>
-          <p className="mt-1 text-[12.5px] text-muted">Ringkasan penjualan dari seluruh data yang sudah diunggah.</p>
+          <p className="mt-1 text-[12.5px] text-muted">Sales summary across all uploaded data.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <button
@@ -55,11 +55,11 @@ export default function OverviewPage() {
             className={buttonClass({ variant: "outline", size: "sm" })}
           >
             <RefreshCw className={loading ? "h-3.5 w-3.5 animate-spin" : "h-3.5 w-3.5"} />
-            Muat ulang
+            Refresh
           </button>
           <Link href="/chat" className={buttonClass({ variant: "primary", size: "sm" })}>
             <Sparkles className="h-3.5 w-3.5" />
-            Tanya Chatbot
+            Ask Chatbot
           </Link>
         </div>
       </section>
@@ -67,7 +67,7 @@ export default function OverviewPage() {
       {loading && !panels ? (
         <Card className="flex items-center gap-3 py-10">
           <Loader2 className="h-5 w-5 animate-spin text-accent" />
-          <p className="text-[13px] font-semibold">Memuat ringkasan penjualan...</p>
+          <p className="text-[13px] font-semibold">Loading sales summary...</p>
         </Card>
       ) : panels ? (
         <>
@@ -81,15 +81,15 @@ export default function OverviewPage() {
           <span className="grid h-14 w-14 place-items-center rounded-2xl bg-accent-soft text-accent">
             <UploadCloud className="h-6 w-6" />
           </span>
-          <h2 className="text-[16px] font-semibold">Belum ada data untuk ditampilkan</h2>
+          <h2 className="text-[16px] font-semibold">No data to show yet</h2>
           <p className="max-w-md text-[12px] leading-relaxed text-muted">{error}</p>
           <div className="flex gap-2">
             <Link href="/upload" className={buttonClass({ variant: "primary", size: "sm" })}>
               <UploadCloud className="h-3.5 w-3.5" />
-              Unggah data
+              Upload data
             </Link>
             <button type="button" onClick={() => void load()} className={buttonClass({ variant: "outline", size: "sm" })}>
-              Coba lagi
+              Try again
             </button>
           </div>
         </Card>

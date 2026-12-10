@@ -74,7 +74,7 @@ export function Dropzone({
             : "border-line bg-black/[0.015] hover:border-accent/40 hover:bg-accent-soft/30",
         )}
       >
-        <span className="grid h-14 w-14 place-items-center rounded-2xl bg-accent text-white shadow-[0_14px_30px_rgba(255,90,31,0.28)]">
+        <span className="grid h-14 w-14 place-items-center rounded-2xl bg-accent text-white shadow-[0_6px_20px_rgba(255,90,31,0.16)]">
           <UploadCloud className="h-6 w-6" />
         </span>
         <span className="text-[13.5px] font-semibold">

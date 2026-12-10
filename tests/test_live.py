@@ -1,13 +1,12 @@
 """Live artifacts (spec only, run on current data) and relative date filters."""
-import tempfile
 import unittest
 from datetime import date, datetime, timedelta
-from pathlib import Path
 from unittest import mock
 
 import pandas as pd
 
 from genbi.engine import build_schema
+from tests.test_artifacts import patch_store
 from genbi.spec import RELATIVE_PERIODS, normalize_spec, relative_range
 
 try:
@@ -54,10 +53,8 @@ class RelativeRangeTests(unittest.TestCase):
 @unittest.skipIf(TestClient is None, "fastapi not installed")
 class LiveArtifactTests(unittest.TestCase):
     def setUp(self):
-        tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(tmp.cleanup)
+        self.store = patch_store(self)
         for patch in (
-            mock.patch.object(backend_app, "ARTIFACT_DIR", Path(tmp.name)),
             mock.patch.dict(backend_app._live_cache, clear=True),
         ):
             patch.start()
@@ -101,8 +98,7 @@ class LiveArtifactTests(unittest.TestCase):
             self.assertEqual(self.total(artifact_id), 100.0)  # still the cached run
             self.client.delete(f"/api/artifacts/{artifact_id}")
             self.assertEqual(self.client.get(f"/api/artifacts/{artifact_id}").status_code, 404)
-        stored = (backend_app.ARTIFACT_DIR / f"{artifact_id}.json")
-        self.assertFalse(stored.exists())
+        self.assertNotIn(artifact_id, self.store.rows)
 
     def test_live_needs_a_spec_with_panels(self):
         bad = {"kind": "live", "title": "x", "payload": {"spec": {"title": "x"}}}
@@ -111,8 +107,7 @@ class LiveArtifactTests(unittest.TestCase):
     def test_stored_live_artifact_keeps_only_the_spec(self):
         self.body["payload"]["panels"] = [{"huge": "result"}]
         artifact_id = self.client.post("/api/artifacts", json=self.body).json()["id"]
-        text = (backend_app.ARTIFACT_DIR / f"{artifact_id}.json").read_text(encoding="utf-8")
-        self.assertNotIn("huge", text)
+        self.assertNotIn("huge", str(self.store.rows[artifact_id]["data"]))
 
 
 if __name__ == "__main__":

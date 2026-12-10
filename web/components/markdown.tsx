@@ -28,7 +28,7 @@ export function Markdown({ text, onCite }: { text: string; onCite?: (n: number) 
                 type="button"
                 onClick={() => onCite?.(cite)}
                 disabled={!onCite}
-                aria-label={`Sumber ${cite}`}
+                aria-label={`Source ${cite}`}
                 className="cite mx-0.5 inline-grid h-[17px] min-w-[17px] place-items-center rounded-md bg-accent-soft px-1 align-text-top text-[10px] font-semibold text-accent hover:bg-accent hover:text-white"
               >
                 {cite}

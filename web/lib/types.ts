@@ -137,6 +137,9 @@ export type PublishInput =
   | Omit<Extract<Artifact, { kind: "bi" | "sop" }>, "live" | "refreshed_at">
   | { kind: "live"; title: string; payload: { spec: Spec; dataset_id?: string | null } };
 
+/** What the share manager adds when publishing: how long the link lasts and the card it came from. */
+export type PublishOptions = { ttl_days?: number | null; expires_at?: string; max_views?: number; source_id?: string };
+
 export type PlanStep = {
   id: number;
   specialist: "bi" | "sop" | "db";

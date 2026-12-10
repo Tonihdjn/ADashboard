@@ -65,10 +65,12 @@ const MODES: { id: Mode; label: string; hint: string; ready: boolean }[] = [
 function PublishButton({
   message,
   datasetId,
+  sourceId,
   onPublished,
 }: {
   message: Extract<Message, { role: "assistant" }>;
   datasetId?: string | null;
+  sourceId?: string;
   onPublished: (link: string) => void;
 }) {
   const [busy, setBusy] = useState(false);
@@ -85,7 +87,7 @@ function PublishButton({
         : live
           ? { kind: "live", title: message.bi.spec.title, payload: { spec: message.bi.spec, dataset_id: datasetId } }
           : { kind: "bi", title: message.bi.spec.title, payload: message.bi };
-      const { id } = await api.publish(body);
+      const { id } = await api.publish({ ...body, source_id: sourceId });
       onPublished(`${window.location.origin}/a/${id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not publish.");
@@ -396,6 +398,10 @@ export default function ChatPage() {
       if (m.sop?.sources.some((s) => s.n === n)) return setPanel({ index: i, kind: "sources", focus: n });
     }
   };
+  // The Artifacts card a message becomes: <session>:<turn>:<kind>, turn = user messages up to it.
+  const sourceIdOf = (index: number, kind: "bi" | "sources") =>
+    sessionId ? `::` : undefined;
+
   const patch = (index: number, change: Partial<Extract<Message, { role: "assistant" }>>) =>
     setMessages((prev) =>
       prev.map((m, i) => (i === index && m.role === "assistant" ? { ...m, ...change } : m)),
@@ -581,16 +587,25 @@ export default function ChatPage() {
                 </button>
               ) : null}
               {message.steps?.length ? (
-                <details className="rounded-2xl border border-line bg-white px-4 py-3 text-[12px]">
+                <details open className="rounded-2xl border border-line bg-white px-4 py-3 text-[12px]">
                   <summary className="cursor-pointer font-medium">Steps taken ({message.steps.length})</summary>
                   <ol className="mt-3 space-y-3">
                     {message.steps.map((s, i) => (
-                      <li key={i} className="space-y-0.5">
-                        <p><span className="text-muted">Thought:</span> {s.thought}</p>
+                      <li key={i} className="space-y-1">
+                        {s.thought ? <p><span className="text-muted">Thought:</span> {s.thought}</p> : null}
                         {s.action !== "finish" ? (
                           <>
-                            <p><span className="text-muted">Action:</span> {s.action} - {s.input}</p>
-                            <p className="whitespace-pre-wrap"><span className="text-muted">Observation:</span> {s.observation}</p>
+                            <p><span className="text-muted">Action:</span> {s.action}{s.status === "failed" ? " (failed)" : ""}</p>
+                            {s.input ? (
+                              <div>
+                                <span className="text-muted">Input</span>
+                                <pre className="mt-0.5 max-h-40 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.input}</pre>
+                              </div>
+                            ) : null}
+                            <div>
+                              <span className="text-muted">Output</span>
+                              <pre className="mt-0.5 max-h-56 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.observation}</pre>
+                            </div>
                           </>
                         ) : null}
                       </li>
@@ -632,7 +647,7 @@ export default function ChatPage() {
                       {[...new Set(message.sop.sources.map((s) => s.filename.replace(/\.pdf$/i, "")))].join(" · ")}
                     </span>
                     <span className="block text-[11.5px] text-muted">
-                      Sumber · {message.sop.sources.length} kutipan · klik untuk membuka
+                      Sources · {message.sop.sources.length} citations · click to open
                     </span>
                   </span>
                 </button>
@@ -652,7 +667,7 @@ export default function ChatPage() {
                   <span className="min-w-0">
                     <span className="line-clamp-2 text-[13.5px] font-semibold">Records · {message.db.table}</span>
                     <span className="block text-[11.5px] text-muted">
-                      Data · {message.db.rows.length} baris · klik untuk membuka
+                      Data · {message.db.rows.length} rows · click to open
                     </span>
                   </span>
                 </button>
@@ -672,7 +687,7 @@ export default function ChatPage() {
                       {message.bi.spec.title}
                     </span>
                     <span className="block text-[11.5px] text-muted">
-                      Dashboard · {message.bi.panels.length} panel{message.link ? " · Published" : ""} · klik untuk membuka
+                      Dashboard · {message.bi.panels.length} {message.bi.panels.length === 1 ? "panel" : "panels"}{message.link ? " · Published" : ""} · click to open
                     </span>
                   </span>
                 </button>
@@ -681,6 +696,7 @@ export default function ChatPage() {
                 <PublishButton
                   message={message}
                   datasetId={dataset?.dataset_id}
+                  sourceId={sourceIdOf(index, "sources")}
                   onPublished={(link) => patch(index, { link })}
                 />
               ) : null}
@@ -776,11 +792,12 @@ export default function ChatPage() {
         if (panel.kind === "sources") {
           if (!message.sop) return null;
           return (
-            <ArtifactPanel title="Sumber" kind="sources" onClose={() => setPanel(null)}>
+            <ArtifactPanel title="Sources" kind="sources" onClose={() => setPanel(null)}>
               <SopAnswerCard answer={message.sop} sourcesOnly focus={panel.focus} />
               <PublishButton
                 message={message}
                 datasetId={dataset?.dataset_id}
+                sourceId={sourceIdOf(panel.index, "sources")}
                 onPublished={(link) => patch(panel.index, { link })}
               />
             </ArtifactPanel>
@@ -798,6 +815,7 @@ export default function ChatPage() {
             <PublishButton
               message={message}
               datasetId={dataset?.dataset_id}
+              sourceId={sourceIdOf(openDashboard, "bi")}
               onPublished={(link) => patch(openDashboard, { link })}
             />
             <PanelGrid panels={bi.panels} />

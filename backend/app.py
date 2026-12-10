@@ -18,13 +18,12 @@ import re
 import threading
 import time
 from collections import OrderedDict
-from datetime import datetime, timezone
-from pathlib import Path
+from datetime import datetime, timedelta, timezone
 from typing import Any, Literal
 
 import httpx
 import pandas as pd
-from fastapi import FastAPI, File, HTTPException, Request, UploadFile
+from fastapi import FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi import Path as Path_
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, Response, StreamingResponse
@@ -37,7 +36,7 @@ except ImportError:  # pragma: no cover - python-dotenv is optional at runtime
 else:
     load_dotenv()
 
-from backend import auth, db, rag
+from backend import artifact_store, auth, db, rag
 from backend.chat import service as chat_service
 from backend.db import jsonable
 from genbi import fallback
@@ -585,9 +584,21 @@ def chat_sessions(http: Request) -> dict:
 
 
 @app.get("/api/chat/artifacts")
-def chat_artifacts(http: Request) -> dict:
+def chat_artifacts(http: Request, limit: int = Query(20, ge=1, le=100), offset: int = Query(0, ge=0)) -> dict:
     """Artifacts (dashboards, SOP sources, records) from this user's conversations, per turn."""
-    return {"turns": chat_service.list_artifacts(http.state.user["username"])}
+    # One extra row tells whether another page follows.
+    rows = _store_call(artifact_store.list_turns, http.state.user["username"], limit + 1, offset)
+    turns = [{**r, "updated_at": datetime.fromisoformat(r["updated_at"]).timestamp()} for r in rows[:limit]]
+    return {"turns": turns, "has_more": len(rows) > limit}
+
+
+@app.get("/api/chat/artifacts/{session_id}/{turn}")
+def chat_artifact_payload(session_id: str, turn: int, http: Request) -> dict:
+    """The full artifacts of one turn, loaded when its card is opened."""
+    payload = _store_call(artifact_store.get_turn_payload, http.state.user["username"], session_id, turn)
+    if payload is None:
+        raise HTTPException(status_code=404, detail="Artifact not found.")
+    return {"artifacts": payload}
 
 
 SESSION_ID = r"^[A-Za-z0-9_-]{1,64}$"
@@ -653,51 +664,101 @@ def suggest_mode(request: GenerateRequest, http: Request) -> dict:
 # Published artifacts (read-only share links)
 # ---------------------------------------------------------------------------
 
-# shortcut: one JSON file per artifact on local disk, no expiry or auth; use a
-# table (CHAT_DB_URL) and a TTL once the backend runs on several machines.
-#
 # kind "bi"/"sop" store a snapshot of the answer. kind "live" stores only the spec: opening
 # the link validates the spec again and runs it on current data (cached LIVE_TTL seconds).
 # The link can only run its own spec, never a query of the caller's choosing.
-ARTIFACT_DIR = Path(os.getenv("ARTIFACT_DIR") or "data/artifacts")
+# Every published link is a row in Supabase (supabase/artifacts.sql): we can list what is
+# shared, when it expires and how often it was opened.
 MAX_ARTIFACT_BYTES = 2_000_000
 ARTIFACT_ID = r"^[0-9a-f]{16}$"
+DEFAULT_TTL_DAYS = int(os.getenv("ARTIFACT_TTL_DAYS") or 7)
 LIVE_TTL = float(os.getenv("LIVE_TTL_SECONDS") or 60)
 _live_cache: dict[str, tuple[float, dict]] = {}
+
+
+def _expired(row: dict) -> bool:
+    return bool(row.get("expires_at")) and datetime.fromisoformat(row["expires_at"]) <= datetime.now(timezone.utc)
+
+
+def _exhausted(row: dict) -> bool:
+    return row.get("max_views") is not None and row["view_count"] >= row["max_views"]
+
+
+def _check_expiry(when: datetime) -> datetime:
+    """A chosen expiry must be in the future and within a year."""
+    when = when if when.tzinfo else when.replace(tzinfo=timezone.utc)
+    now = datetime.now(timezone.utc)
+    if when <= now or when > now + timedelta(days=365):
+        raise HTTPException(status_code=422, detail="The expiry must be in the future, within 365 days.")
+    return when
+
+
+def _store_call(fn, *args):
+    try:
+        return fn(*args)
+    except db.DatabaseError as exc:
+        raise HTTPException(status_code=503, detail=f"Artifact storage unavailable: {exc}"[:400]) from exc
 
 
 class ArtifactRequest(BaseModel):
     kind: Literal["bi", "sop", "live"]
     title: str = Field(max_length=200)
     payload: dict
+    ttl_days: int | None = Field(default=DEFAULT_TTL_DAYS, ge=1, le=365)  # null = never expires
+    expires_at: datetime | None = None  # a chosen moment; wins over ttl_days
+    max_views: int | None = Field(default=None, ge=1, le=1_000_000)  # null = no cap
+    source_id: str | None = Field(default=None, max_length=200)  # the chat card it came from
 
 
 @app.post("/api/artifacts")
-def publish_artifact(request: ArtifactRequest) -> dict:
+def publish_artifact(request: ArtifactRequest, http: Request) -> dict:
     if request.kind == "live":
         spec = request.payload.get("spec")
         if not isinstance(spec, dict) or not isinstance(spec.get("panels"), list):
             raise HTTPException(status_code=422, detail="A live artifact needs a spec with panels.")
         # Keep only what is needed to run it; results are never stored.
         request.payload = {"spec": spec, "dataset_id": request.payload.get("dataset_id")}
-    data = request.model_dump_json()
+    data = request.model_dump_json(exclude={"ttl_days", "expires_at", "max_views", "source_id"})
     if len(data.encode()) > MAX_ARTIFACT_BYTES:
         raise HTTPException(status_code=413, detail="The artifact is too large.")
     artifact_id = os.urandom(8).hex()
-    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
-    (ARTIFACT_DIR / f"{artifact_id}.json").write_text(data, encoding="utf-8")
-    return {"id": artifact_id}
+    if request.expires_at:
+        expires = _check_expiry(request.expires_at)
+    else:
+        expires = datetime.now(timezone.utc) + timedelta(days=request.ttl_days) if request.ttl_days else None
+    _store_call(artifact_store.insert, {
+        "id": artifact_id,
+        "owner": (http.state.user or {}).get("username"),
+        "kind": request.kind,
+        "title": request.title,
+        "source_id": request.source_id,
+        "max_views": request.max_views,
+        "data": json.loads(data),
+        "expires_at": expires.isoformat() if expires else None,
+    })
+    return {"id": artifact_id, "expires_at": expires.isoformat() if expires else None}
+
+
+@app.get("/api/artifacts")
+def list_published_artifacts(http: Request, source_id: str | None = None) -> dict:
+    """The links this user shared: expiry, status and how often each was opened."""
+    rows = _store_call(artifact_store.list_for, (http.state.user or {}).get("username"), source_id)
+    return {"artifacts": [{**row, "expired": _expired(row), "exhausted": _exhausted(row)} for row in rows]}
 
 
 @app.get("/api/artifacts/{artifact_id}")
 def get_artifact(artifact_id: str = Path_(pattern=ARTIFACT_ID)):
-    file = ARTIFACT_DIR / f"{artifact_id}.json"
-    if not file.is_file():
+    row = _store_call(artifact_store.get, artifact_id)
+    if row is None:
         raise HTTPException(status_code=404, detail="Artifact not found.")
-    text = file.read_text(encoding="utf-8")
-    artifact = json.loads(text)
+    if _expired(row):
+        raise HTTPException(status_code=410, detail="This link has expired.")
+    if _exhausted(row):
+        raise HTTPException(status_code=410, detail="This link reached its view limit.")
+    _store_call(artifact_store.record_view, artifact_id, row["view_count"])
+    artifact = row["data"]
     if artifact["kind"] != "live":
-        return Response(text, media_type="application/json")
+        return artifact
     # A live artifact is served in the same shape as a "bi" snapshot, with fresh panels.
     cached = _live_cache.get(artifact_id)
     if cached is None or time.monotonic() - cached[0] > LIVE_TTL:
@@ -718,8 +779,29 @@ def get_artifact(artifact_id: str = Path_(pattern=ARTIFACT_ID)):
     return cached[1]
 
 
+class LimitsRequest(BaseModel):
+    expires_at: datetime | None = None  # null = never expires
+    max_views: int | None = Field(default=None, ge=1, le=1_000_000)  # null = no cap
+
+
+@app.patch("/api/artifacts/{artifact_id}")
+def update_artifact_limits(request: LimitsRequest, http: Request, artifact_id: str = Path_(pattern=ARTIFACT_ID)) -> dict:
+    """Change when a link expires and how often it may be opened. Only fields that are sent change."""
+    row = _store_call(artifact_store.get, artifact_id)
+    if row is None or row["owner"] != (http.state.user or {}).get("username"):
+        raise HTTPException(status_code=404, detail="Artifact not found.")
+    changes = {}
+    if "expires_at" in request.model_fields_set:
+        changes["expires_at"] = _check_expiry(request.expires_at).isoformat() if request.expires_at else None
+    if "max_views" in request.model_fields_set:
+        changes["max_views"] = request.max_views
+    if changes:
+        _store_call(artifact_store.update, artifact_id, changes)
+    return {"id": artifact_id, **changes}
+
+
 @app.delete("/api/artifacts/{artifact_id}")
 def unpublish_artifact(artifact_id: str = Path_(pattern=ARTIFACT_ID)) -> dict:
-    (ARTIFACT_DIR / f"{artifact_id}.json").unlink(missing_ok=True)
+    _store_call(artifact_store.delete, artifact_id)
     _live_cache.pop(artifact_id, None)
     return {"deleted": artifact_id}

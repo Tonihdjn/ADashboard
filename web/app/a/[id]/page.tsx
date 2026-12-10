@@ -17,11 +17,11 @@ export default function ArtifactPage({ params }: { params: Promise<{ id: string 
     api
       .artifact(id)
       .then(setArtifact)
-      .catch((err) => setError(err instanceof Error ? err.message : "Gagal memuat."));
+      .catch((err) => setError(err instanceof Error ? err.message : "Could not load."));
   }, [id]);
 
   if (error) return <Card className="text-[13px] text-muted">{error}</Card>;
-  if (!artifact) return <p className="px-1 text-[12px] text-muted">Memuat...</p>;
+  if (!artifact) return <p className="px-1 text-[12px] text-muted">Loading...</p>;
 
   return (
     <div className="space-y-4">
@@ -36,7 +36,7 @@ export default function ArtifactPage({ params }: { params: Promise<{ id: string 
         </div>
         {artifact.kind === "bi" && artifact.live && artifact.refreshed_at ? (
           <p className="mt-1 text-[11.5px] text-muted">
-            Data per {new Date(artifact.refreshed_at).toLocaleString("id-ID")}. Muat ulang halaman untuk memperbarui.
+            Data as of {new Date(artifact.refreshed_at).toLocaleString("en-US")}. Reload the page to refresh.
           </p>
         ) : null}
         {artifact.kind === "bi" && artifact.payload.spec.description ? (

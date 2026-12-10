@@ -1,12 +1,14 @@
-﻿"""Turn LangGraph streams and checkpoint state into the events and responses the UI uses.
+"""Turn LangGraph streams and checkpoint state into the events and responses the UI uses.
 
 Events: ``{"type": "progress", "text"}`` while running, then one ``{"type": "done",
 "response"}``. The response is either a finished turn or a plan waiting for approval.
 """
 from __future__ import annotations
 
+import json
 from collections.abc import Iterator
 
+from backend.chat import artifact_log
 from backend.chat.graphs.multitask import SPECIALISTS, artifacts_of, text_of
 
 ACTION = {"gen_bi": "bi", "doc_rag": "sop", "db_rag": "db"}
@@ -58,15 +60,15 @@ def build_steps(messages: list) -> list[dict]:
     results = {m.tool_call_id: m for m in messages if m.type == "tool"}
     steps = []
     for message in messages:
-        for call in getattr(message, "tool_calls", None) or []:
+        for n, call in enumerate(getattr(message, "tool_calls", None) or []):
             result = results.get(call["id"])
             content = text_of(result) if result else ""
             steps.append(
                 {
-                    "thought": text_of(message).strip(),
+                    "thought": text_of(message).strip() if n == 0 else "",  # one thought per model message
                     "action": ACTION.get(call["name"], call["name"]),
-                    "input": _brief(call["args"]),
-                    "observation": content[:600],
+                    "input": json.dumps(call["args"], ensure_ascii=False, indent=2, default=str)[:2000],
+                    "observation": content[:4000],
                     "status": "failed" if content.startswith("Error:") else "ok",
                 }
             )
@@ -132,4 +134,13 @@ def stream_events(graph, graph_input, config: dict) -> Iterator[dict]:
     if waiting is not None:
         yield {"type": "done", "response": {"status": "pending_approval", "mode": "multitask", "plan": waiting["plan"]}}
     else:
-        yield {"type": "done", "response": done_response(graph.get_state(config).values)}
+        values = graph.get_state(config).values
+        response = done_response(values)
+        humans = [m for m in values["messages"] if m.type == "human"]
+        cfg = config.get("configurable", {})
+        if humans and cfg.get("thread_id"):
+            artifact_log.record(
+                cfg.get("user_id") or "local", cfg["thread_id"], len(humans), text_of(humans[-1]),
+                response["mode"], response["artifacts"],
+            )
+        yield {"type": "done", "response": response}

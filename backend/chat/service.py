@@ -5,7 +5,6 @@ from __future__ import annotations
 import threading
 import uuid
 from collections.abc import Iterator
-from concurrent.futures import ThreadPoolExecutor
 
 from langchain_core.messages import HumanMessage
 from langgraph.types import Command
@@ -111,38 +110,6 @@ def _saved_turns(thread_id: str) -> list[dict]:
     """Turns of one conversation. Through the graph, not the raw checkpoint: get_state also
     applies pending writes, which is where some finished answers still sit."""
     return history_turns(_state({"configurable": {"thread_id": thread_id}}))
-
-
-def list_artifacts(user_id: str, limit: int = 50) -> list[dict]:
-    """Every turn with artifacts across this user's latest conversations, newest first."""
-    mine = sessions.list_for(user_id, limit)
-
-    def load(session: dict) -> list[dict]:
-        try:
-            return _saved_turns(session["id"])
-        except Exception:  # noqa: BLE001 - one unreadable conversation must not hide the rest
-            return []
-
-    # A few conversations at a time: each read is a round trip to Postgres.
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        all_turns = list(pool.map(load, mine))
-    out = []
-    for session, turns in zip(mine, all_turns):
-        for n, turn in reversed(list(enumerate(turns, start=1))):
-            artifacts = turn["response"].get("artifacts") or []
-            if artifacts:
-                out.append(
-                    {
-                        "session_id": session["id"],
-                        "session_title": session["title"],
-                        "turn": n,
-                        "question": turn["question"],
-                        "mode": turn["response"].get("mode"),
-                        "updated_at": session["updated_at"],
-                        "artifacts": artifacts,
-                    }
-                )
-    return out
 
 
 def delete_session(thread_id: str, user_id: str) -> None:

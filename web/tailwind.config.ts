@@ -29,9 +29,9 @@ const config: Config = {
         shell: "32px",
       },
       boxShadow: {
-        card: "0 1px 2px rgba(16,16,16,0.04), 0 10px 30px rgba(16,16,16,0.05)",
-        float: "0 18px 50px rgba(16,16,16,0.10)",
-        rail: "0 12px 40px rgba(16,16,16,0.08)",
+        card: "0 1px 2px rgba(16,16,16,0.03), 0 4px 12px rgba(16,16,16,0.03), 0 12px 32px rgba(16,16,16,0.03)",
+        float: "-4px 0 16px rgba(16,16,16,0.03), -16px 0 48px rgba(16,16,16,0.06)",
+        rail: "0 2px 8px rgba(16,16,16,0.03), 0 12px 40px rgba(16,16,16,0.05)",
       },
       fontFamily: {
         sans: [

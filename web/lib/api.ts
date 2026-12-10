@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   ChatArtifact,
   ChatMode,
   ChatResult,
@@ -10,6 +10,7 @@
   Health,
   PanelResult,
   PublishInput,
+  PublishOptions,
   Artifact,
   Spec,
 } from "./types";
@@ -113,14 +114,30 @@ export const sopFileUrl = (id: string) => `${BASE}/api/sop/${id}/file?token=${en
 export type SessionSummary = { id: string; title: string; updated_at: number };
 export type SessionTurn = { question: string; response: ChatResult };
 /** One chat turn that produced artifacts (dashboards, SOP sources, records). */
+/** A share link: when it expires, whether it is still valid, and how often it was opened. */
+export type PublishedArtifact = {
+  id: string;
+  kind: "bi" | "sop" | "live";
+  title: string;
+  source_id: string | null;
+  created_at: string;
+  expires_at: string | null;
+  expired: boolean;
+  /** Opened as often as the cap allows. */
+  exhausted: boolean;
+  max_views: number | null;
+  view_count: number;
+  last_viewed_at: string | null;
+};
+
 export type ArtifactTurn = {
   session_id: string;
-  session_title: string;
   turn: number;
   question: string;
   mode?: ChatMode;
   updated_at: number;
-  artifacts: ChatArtifact[];
+  /** The cards of this turn; the full artifacts load when a card is opened (chatArtifact). */
+  cards: { kind: "bi" | "sources" | "records"; title: string; subtitle: string }[];
 };
 
 export const api = {
@@ -133,7 +150,10 @@ export const api = {
 
   me: () => request<{ user: User; auth: boolean }>("/api/me"),
 
-  chatArtifacts: () => request<{ turns: ArtifactTurn[] }>("/api/chat/artifacts"),
+  chatArtifacts: (offset = 0, limit = 20) =>
+    request<{ turns: ArtifactTurn[]; has_more: boolean }>(`/api/chat/artifacts?limit=${limit}&offset=${offset}`),
+  chatArtifact: (sessionId: string, turn: number) =>
+    request<{ artifacts: ChatArtifact[] }>(`/api/chat/artifacts/${sessionId}/${turn}`),
 
   sessions: () => request<{ sessions: SessionSummary[] }>("/api/chat/sessions"),
 
@@ -172,11 +192,21 @@ export const api = {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(input),
     }),
-  publish: (input: PublishInput) =>
+  publish: (input: PublishInput & PublishOptions) =>
     request<{ id: string }>("/api/artifacts", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(input),
+    }),
+
+  published: () => request<{ artifacts: PublishedArtifact[] }>("/api/artifacts"),
+
+  /** Only the fields that are present change: expires_at null = never expires, max_views null = no cap. */
+  updateLimits: (id: string, limits: { expires_at?: string | null; max_views?: number | null }) =>
+    request<{ id: string }>(`/api/artifacts/${id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(limits),
     }),
 
   unpublish: (id: string) => request<{ deleted: string }>(`/api/artifacts/${id}`, { method: "DELETE" }),
