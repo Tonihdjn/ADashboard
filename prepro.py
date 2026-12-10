@@ -1,20 +1,6 @@
-import pandas as pd 
-import numpy as np 
-import joblib 
-from sklearn.cluster import KMeans, DBSCAN
+import pandas as pd
+import joblib
 from sklearn.preprocessing import StandardScaler
-import torch
-from sklearn.preprocessing import MinMaxScaler
-from pytorch_forecasting import TimeSeriesDataSet, NBeats
-from pytorch_forecasting.data import GroupNormalizer
-from pytorch_lightning import Trainer
-from torch.utils.data import DataLoader
-from darts import TimeSeries
-from darts.models import NBEATSModel
-from darts.dataprocessing.transformers import Scaler
-from darts.utils.timeseries_generation import datetime_attribute_timeseries
-from darts.utils.timeseries_generation import holidays_timeseries
-from darts.metrics import mape
 
 def fix_column_name(df, names) : 
     df = df.rename(columns={v: k for k, v in names.items()})

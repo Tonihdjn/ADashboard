@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #e8e8e8;
+  color: #101010;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(255, 90, 31, 0.22);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d4 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Agent answers rendered by components/markdown.tsx */
+.md > * + * { margin-top: 0.6em; }
+.md h1, .md h2, .md h3, .md h4 { font-weight: 600; font-size: 14px; margin-top: 1em; }
+.md ul { list-style: disc; padding-left: 1.25rem; }
+.md ol { list-style: decimal; padding-left: 1.25rem; }
+.md li + li { margin-top: 0.2em; }
+.md strong { font-weight: 600; }
+.md a { color: #2563eb; text-decoration: underline; }
+.md code { background: #f5f5f5; border-radius: 4px; padding: 0 4px; font-size: 12px; }
+.md pre { background: #f5f5f5; border-radius: 12px; padding: 10px 12px; overflow-x: auto; }
+.md pre code { background: none; padding: 0; }
+.md blockquote { border-left: 3px solid #ececec; padding-left: 10px; color: #8b8b8b; }
+.md table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 12px; }
+.md th, .md td { border: 1px solid #ececec; padding: 4px 10px; text-align: left; white-space: nowrap; }
+.md th { background: #fafafa; font-weight: 600; }

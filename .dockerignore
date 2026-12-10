@@ -1,0 +1,14 @@
+.git
+.env
+.venv
+__pycache__
+*.pyc
+.ruff_cache
+.next-dev.log
+shots
+docs
+tests
+web
+data
+*.pth
+*.ckpt

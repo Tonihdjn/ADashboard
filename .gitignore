@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.streamlit/secrets.toml
+*.log
+.DS_Store
+
+# Node.js / Next.js UI
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+
+# Local artifacts and screenshots
+data/artifacts/
+shots/
+.next-dev.log

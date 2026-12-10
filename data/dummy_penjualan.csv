@@ -1,0 +1,1293 @@
+Tanggal & Waktu,ID Struk,Tipe Penjualan,Nama Pelanggan,Nama Produk,Kategori,Jumlah Produk,Harga Produk,Metode Pembayaran
+2026-03-13 13:53:23,INV-202603-0001,Online,Fajar Nugroho,Americano,Minuman,1,18000,Cash
+2026-03-13 13:53:23,INV-202603-0001,Online,Fajar Nugroho,Cappuccino,Minuman,1,28000,Cash
+2026-03-13 13:53:23,INV-202603-0001,Online,Fajar Nugroho,Croissant,Makanan,4,20000,Cash
+2026-06-13 17:14:43,INV-202606-0002,Offline,Kartika Putri,Ayam Geprek,Makanan,1,27000,QRIS
+2026-06-13 17:14:43,INV-202606-0002,Offline,Kartika Putri,Cappuccino,Minuman,4,28000,QRIS
+2026-08-13 18:13:41,INV-202608-0003,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,Transfer
+2026-08-13 18:13:41,INV-202608-0003,Online,Putri Maharani,Donat,Snack,4,12000,Transfer
+2026-08-13 18:13:41,INV-202608-0003,Online,Putri Maharani,Brownies,Snack,1,22000,Transfer
+2026-08-13 18:13:41,INV-202608-0003,Online,Putri Maharani,Donat,Snack,1,12000,Transfer
+2026-07-13 08:07:09,INV-202607-0004,Online,Vina Oktaviani,Ayam Geprek,Makanan,4,27000,QRIS
+2026-05-16 11:35:55,INV-202605-0005,Online,Ani Pratiwi,Ayam Geprek,Makanan,4,27000,Cash
+2026-05-16 11:35:55,INV-202605-0005,Online,Ani Pratiwi,Kopi Susu,Minuman,3,25000,Cash
+2026-05-16 11:35:55,INV-202605-0005,Online,Ani Pratiwi,Es Teh Manis,Minuman,1,10000,Cash
+2026-05-09 18:32:58,INV-202605-0006,Offline,Dewi Lestari,Americano,Minuman,4,18000,QRIS
+2026-05-09 18:32:58,INV-202605-0006,Offline,Dewi Lestari,Croissant,Makanan,2,20000,QRIS
+2026-05-06 07:59:23,INV-202605-0007,Online,Joko Susilo,Donat,Snack,3,12000,Cash
+2026-07-14 14:08:08,INV-202607-0008,Online,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-07-14 14:08:08,INV-202607-0008,Online,Wahyu Saputra,Croissant,Makanan,2,20000,QRIS
+2026-07-14 14:08:08,INV-202607-0008,Online,Wahyu Saputra,Donat,Snack,1,12000,QRIS
+2026-05-13 13:15:14,INV-202605-0009,Online,Citra Dewi,Kopi Susu,Minuman,1,25000,QRIS
+2026-05-13 13:15:14,INV-202605-0009,Online,Citra Dewi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-08-09 12:32:15,INV-202608-0010,Online,Indah Sari,Puding Cokelat,Dessert,3,16000,Cash
+2026-08-09 12:32:15,INV-202608-0010,Online,Indah Sari,Es Teh Manis,Minuman,1,10000,Cash
+2026-01-25 17:22:27,INV-202601-0011,Online,Nanda Pratama,Matcha Latte,Minuman,3,32000,QRIS
+2026-01-28 11:12:34,INV-202601-0012,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,Cash
+2026-01-28 11:12:34,INV-202601-0012,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,Cash
+2026-01-28 11:12:34,INV-202601-0012,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,Cash
+2026-01-28 11:12:34,INV-202601-0012,Online,Oki Setiawan,Roti Bakar,Makanan,1,15500,Cash
+2026-01-16 10:00:24,INV-202601-0013,Offline,Indah Sari,Roti Bakar,Makanan,1,15500,QRIS
+2026-01-16 10:00:24,INV-202601-0013,Offline,Indah Sari,Puding Cokelat,Dessert,1,16000,QRIS
+2026-01-16 10:00:24,INV-202601-0013,Offline,Indah Sari,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-16 18:03:03,INV-202601-0014,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-01-16 18:03:03,INV-202601-0014,Online,Taufik Hidayat,Americano,Minuman,2,18000,Transfer
+2026-03-02 12:56:36,INV-202603-0015,Online,Hadi Kusuma,Ayam Geprek,Makanan,2,27000,Cash
+2026-03-22 20:13:42,INV-202603-0016,Online,Yuni Astuti,Mie Goreng,Makanan,1,25000,Cash
+2026-03-22 20:13:42,INV-202603-0016,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,Cash
+2026-05-25 22:04:34,INV-202605-0017,Online,Gita Permata,Roti Bakar,Makanan,2,15500,Cash
+2026-05-25 22:04:34,INV-202605-0017,Online,Gita Permata,Kopi Susu,Minuman,4,25000,Cash
+2026-05-25 22:04:34,INV-202605-0017,Online,Gita Permata,Kopi Susu,Minuman,2,25000,Cash
+2026-01-03 17:35:19,INV-202601-0018,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-01-03 17:35:19,INV-202601-0018,Online,Wahyu Saputra,Lemon Tea,Minuman,1,15000,E-Wallet
+2026-01-03 17:35:19,INV-202601-0018,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-03-09 14:16:57,INV-202603-0019,Online,Budi Santoso,Es Teh Manis,Minuman,2,10000,QRIS
+2026-03-09 14:16:57,INV-202603-0019,Online,Budi Santoso,Nasi Goreng,Makanan,1,28000,QRIS
+2026-03-09 14:16:57,INV-202603-0019,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-20 21:44:57,INV-202601-0020,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,E-Wallet
+2026-01-20 21:44:57,INV-202601-0020,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,E-Wallet
+2026-03-05 17:22:49,INV-202603-0021,Offline,Siti Aminah,Roti Bakar,Makanan,3,15500,QRIS
+2026-03-05 17:22:49,INV-202603-0021,Offline,Siti Aminah,Cappuccino,Minuman,1,28000,QRIS
+2026-07-08 20:50:59,INV-202607-0022,Offline,Nanda Pratama,Es Teh Manis,Minuman,3,10000,E-Wallet
+2026-07-08 20:50:59,INV-202607-0022,Offline,Nanda Pratama,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-07-29 20:22:19,INV-202607-0023,Online,Hadi Kusuma,Croissant,Makanan,1,20000,QRIS
+2026-07-29 20:22:19,INV-202607-0023,Online,Hadi Kusuma,Nasi Goreng,Makanan,1,28000,QRIS
+2026-07-29 20:22:19,INV-202607-0023,Online,Hadi Kusuma,Ayam Geprek,Makanan,3,27000,QRIS
+2026-07-29 20:22:19,INV-202607-0023,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-05-29 21:16:02,INV-202605-0024,Online,Dewi Lestari,Croissant,Makanan,2,20000,QRIS
+2026-05-29 21:16:02,INV-202605-0024,Online,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-05-29 21:16:02,INV-202605-0024,Online,Dewi Lestari,Americano,Minuman,4,18000,QRIS
+2026-05-18 17:47:47,INV-202605-0025,Online,Wahyu Saputra,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-18 17:47:47,INV-202605-0025,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-05-18 17:47:47,INV-202605-0025,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-02-19 13:24:43,INV-202602-0026,Offline,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-02-19 13:24:43,INV-202602-0026,Offline,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-02-19 13:24:43,INV-202602-0026,Offline,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-05-02 19:50:47,INV-202605-0027,Online,Fajar Nugroho,Croissant,Makanan,1,20000,QRIS
+2026-05-02 19:50:47,INV-202605-0027,Online,Fajar Nugroho,Roti Bakar,Makanan,1,15500,QRIS
+2026-05-02 19:50:47,INV-202605-0027,Online,Fajar Nugroho,Lemon Tea,Minuman,1,15000,QRIS
+2026-08-06 18:29:26,INV-202608-0028,Online,Vina Oktaviani,Americano,Minuman,1,18000,QRIS
+2026-08-06 18:29:26,INV-202608-0028,Online,Vina Oktaviani,Ayam Geprek,Makanan,4,27000,QRIS
+2026-08-06 18:29:26,INV-202608-0028,Online,Vina Oktaviani,Americano,Minuman,2,18000,QRIS
+2026-08-06 18:29:26,INV-202608-0028,Online,Vina Oktaviani,Roti Bakar,Makanan,1,15500,QRIS
+2026-03-05 20:07:29,INV-202603-0029,Offline,Eko Wijaya,Cookies,Snack,3,15000,QRIS
+2026-03-05 20:07:29,INV-202603-0029,Offline,Eko Wijaya,Brownies,Snack,2,22000,QRIS
+2026-03-05 20:07:29,INV-202603-0029,Offline,Eko Wijaya,Cookies,Snack,1,15000,QRIS
+2026-03-08 18:53:40,INV-202603-0030,Offline,Indah Sari,Brownies,Snack,1,22000,QRIS
+2026-03-08 18:53:40,INV-202603-0030,Offline,Indah Sari,Roti Bakar,Makanan,1,15500,QRIS
+2026-05-19 08:09:14,INV-202605-0031,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-04-17 08:53:26,INV-202604-0032,Offline,Maya Anggraini,Donat,Snack,1,12000,QRIS
+2026-08-30 12:48:24,INV-202608-0033,Online,Nanda Pratama,Matcha Latte,Minuman,1,32000,QRIS
+2026-08-30 12:48:24,INV-202608-0033,Online,Nanda Pratama,Es Teh Manis,Minuman,2,10000,QRIS
+2026-07-24 12:10:53,INV-202607-0034,Offline,Oki Setiawan,Kopi Susu,Minuman,1,25000,Transfer
+2026-04-20 09:29:11,INV-202604-0035,Online,Budi Santoso,Es Teh Manis,Minuman,4,10000,QRIS
+2026-04-20 09:29:11,INV-202604-0035,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-20 09:29:11,INV-202604-0035,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-04-20 09:29:11,INV-202604-0035,Online,Budi Santoso,Roti Bakar,Makanan,3,15500,QRIS
+2026-06-16 08:01:15,INV-202606-0036,Offline,Gita Permata,Kopi Susu,Minuman,1,25000,QRIS
+2026-06-16 08:01:15,INV-202606-0036,Offline,Gita Permata,Croissant,Makanan,1,20000,QRIS
+2026-04-05 10:38:47,INV-202604-0037,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-04-05 10:38:47,INV-202604-0037,Online,Yuni Astuti,Donat,Snack,2,12000,E-Wallet
+2026-04-05 10:38:47,INV-202604-0037,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,E-Wallet
+2026-01-27 18:19:54,INV-202601-0038,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,Cash
+2026-01-18 14:21:00,INV-202601-0039,Offline,Nanda Pratama,Cookies,Snack,2,15000,Cash
+2026-01-18 14:21:00,INV-202601-0039,Offline,Nanda Pratama,Brownies,Snack,4,22000,Cash
+2026-01-18 14:21:00,INV-202601-0039,Offline,Nanda Pratama,Matcha Latte,Minuman,3,32000,Cash
+2026-04-30 13:46:37,INV-202604-0040,Online,Indah Sari,Es Teh Manis,Minuman,1,10000,Cash
+2026-04-29 15:42:24,INV-202604-0041,Online,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-04-29 15:42:24,INV-202604-0041,Online,Kartika Putri,Ayam Geprek,Makanan,2,27000,E-Wallet
+2026-08-14 11:00:33,INV-202608-0042,Online,Gita Permata,Roti Bakar,Makanan,1,15500,QRIS
+2026-08-14 11:00:33,INV-202608-0042,Online,Gita Permata,Puding Cokelat,Dessert,1,16000,QRIS
+2026-08-14 11:00:33,INV-202608-0042,Online,Gita Permata,Kopi Susu,Minuman,2,25000,QRIS
+2026-08-14 11:00:33,INV-202608-0042,Online,Gita Permata,Kopi Susu,Minuman,1,25000,QRIS
+2026-05-22 14:27:47,INV-202605-0043,Online,Siti Aminah,Es Teh Manis,Minuman,2,10000,QRIS
+2026-05-22 14:27:47,INV-202605-0043,Online,Siti Aminah,Es Teh Manis,Minuman,3,10000,QRIS
+2026-05-22 14:27:47,INV-202605-0043,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-02-25 18:17:46,INV-202602-0044,Offline,Taufik Hidayat,Croissant,Makanan,2,20000,QRIS
+2026-02-25 18:17:46,INV-202602-0044,Offline,Taufik Hidayat,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-25 18:17:46,INV-202602-0044,Offline,Taufik Hidayat,Mie Goreng,Makanan,1,25000,QRIS
+2026-01-14 15:44:08,INV-202601-0045,Offline,Vina Oktaviani,Puding Cokelat,Dessert,1,16000,QRIS
+2026-03-29 10:03:16,INV-202603-0046,Online,Putri Maharani,Nasi Goreng,Makanan,2,28000,Cash
+2026-03-29 10:03:16,INV-202603-0046,Online,Putri Maharani,Donat,Snack,3,12000,Cash
+2026-03-29 10:03:16,INV-202603-0046,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-03-29 10:03:16,INV-202603-0046,Online,Putri Maharani,Donat,Snack,2,12000,Cash
+2026-04-26 20:19:55,INV-202604-0047,Offline,Taufik Hidayat,Es Teh Manis,Minuman,4,10000,QRIS
+2026-02-23 16:16:42,INV-202602-0048,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,Cash
+2026-06-02 13:02:14,INV-202606-0049,Offline,Joko Susilo,Nasi Goreng,Makanan,3,28000,QRIS
+2026-06-02 13:02:14,INV-202606-0049,Offline,Joko Susilo,Croissant,Makanan,3,20000,QRIS
+2026-06-02 13:02:14,INV-202606-0049,Offline,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-06-02 13:02:14,INV-202606-0049,Offline,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-03-20 16:52:36,INV-202603-0050,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-03-20 16:52:36,INV-202603-0050,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-03-20 16:52:36,INV-202603-0050,Online,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-03-06 07:14:43,INV-202603-0051,Online,Taufik Hidayat,Cappuccino,Minuman,4,28000,Cash
+2026-03-06 07:14:43,INV-202603-0051,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Cash
+2026-03-06 07:14:43,INV-202603-0051,Online,Taufik Hidayat,Cappuccino,Minuman,3,28000,Cash
+2026-01-24 13:26:21,INV-202601-0052,Online,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-01-24 13:26:21,INV-202601-0052,Online,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-01-24 13:26:21,INV-202601-0052,Online,Kartika Putri,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-07-17 12:32:52,INV-202607-0053,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-07-17 12:32:52,INV-202607-0053,Online,Ani Pratiwi,Kopi Susu,Minuman,1,25000,QRIS
+2026-07-17 12:32:52,INV-202607-0053,Online,Ani Pratiwi,Matcha Latte,Minuman,3,32000,QRIS
+2026-07-17 12:32:52,INV-202607-0053,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-01-08 21:38:51,INV-202601-0054,Offline,Hadi Kusuma,Americano,Minuman,1,18000,QRIS
+2026-08-04 20:29:07,INV-202608-0055,Offline,Vina Oktaviani,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-04 20:29:07,INV-202608-0055,Offline,Vina Oktaviani,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-04 20:29:07,INV-202608-0055,Offline,Vina Oktaviani,Roti Bakar,Makanan,1,15500,QRIS
+2026-06-03 14:56:08,INV-202606-0056,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-06-03 14:56:08,INV-202606-0056,Online,Citra Dewi,Mie Goreng,Makanan,1,25000,QRIS
+2026-06-03 14:56:08,INV-202606-0056,Online,Citra Dewi,Puding Cokelat,Dessert,2,16000,QRIS
+2026-06-03 14:56:08,INV-202606-0056,Online,Citra Dewi,Cookies,Snack,2,15000,QRIS
+2026-04-27 20:55:12,INV-202604-0057,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-04-27 20:55:12,INV-202604-0057,Online,Yuni Astuti,Donat,Snack,4,12000,QRIS
+2026-04-27 20:55:12,INV-202604-0057,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-04-27 20:55:12,INV-202604-0057,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-08-05 13:33:58,INV-202608-0058,Online,Oki Setiawan,Cappuccino,Minuman,2,28000,Cash
+2026-08-05 13:33:58,INV-202608-0058,Online,Oki Setiawan,Cappuccino,Minuman,3,28000,Cash
+2026-08-07 17:34:24,INV-202608-0059,Online,Kartika Putri,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-08-07 17:34:24,INV-202608-0059,Online,Kartika Putri,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-08-07 17:34:24,INV-202608-0059,Online,Kartika Putri,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-08-07 17:34:24,INV-202608-0059,Online,Kartika Putri,Americano,Minuman,3,18000,E-Wallet
+2026-04-24 10:19:57,INV-202604-0060,Online,Ani Pratiwi,Kopi Susu,Minuman,3,25000,QRIS
+2026-04-24 10:19:57,INV-202604-0060,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-24 10:19:57,INV-202604-0060,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-08-11 12:43:15,INV-202608-0061,Offline,Putri Maharani,Cookies,Snack,1,15000,Cash
+2026-08-11 12:43:15,INV-202608-0061,Offline,Putri Maharani,Nasi Goreng,Makanan,4,28000,Cash
+2026-08-11 12:43:15,INV-202608-0061,Offline,Putri Maharani,Cookies,Snack,4,15000,Cash
+2026-08-11 12:43:15,INV-202608-0061,Offline,Putri Maharani,Cappuccino,Minuman,1,28000,Cash
+2026-04-19 17:29:54,INV-202604-0062,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-04-19 17:29:54,INV-202604-0062,Online,Joko Susilo,Mie Goreng,Makanan,1,25000,QRIS
+2026-04-19 17:29:54,INV-202604-0062,Online,Joko Susilo,Mie Goreng,Makanan,3,25000,QRIS
+2026-04-19 17:29:54,INV-202604-0062,Online,Joko Susilo,Brownies,Snack,3,22000,QRIS
+2026-01-13 20:47:31,INV-202601-0063,Offline,Joko Susilo,Nasi Goreng,Makanan,1,28000,Cash
+2026-01-13 20:47:31,INV-202601-0063,Offline,Joko Susilo,Lemon Tea,Minuman,1,15000,Cash
+2026-01-13 20:47:31,INV-202601-0063,Offline,Joko Susilo,Matcha Latte,Minuman,2,32000,Cash
+2026-07-07 09:58:18,INV-202607-0064,Offline,Kartika Putri,Kentang Goreng,Makanan,3,18000,Cash
+2026-07-07 09:58:18,INV-202607-0064,Offline,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-07-31 21:51:18,INV-202607-0065,Offline,Zaki Abdullah,Lemon Tea,Minuman,1,15000,QRIS
+2026-07-31 21:51:18,INV-202607-0065,Offline,Zaki Abdullah,Roti Bakar,Makanan,1,15500,QRIS
+2026-07-31 21:51:18,INV-202607-0065,Offline,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-07-31 21:51:18,INV-202607-0065,Offline,Zaki Abdullah,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-05 17:43:16,INV-202604-0066,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,QRIS
+2026-04-05 17:43:16,INV-202604-0066,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,QRIS
+2026-04-05 17:43:16,INV-202604-0066,Online,Taufik Hidayat,Roti Bakar,Makanan,1,15500,QRIS
+2026-06-29 11:26:07,INV-202606-0067,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,Cash
+2026-06-29 11:26:07,INV-202606-0067,Online,Eko Wijaya,Lemon Tea,Minuman,2,15000,Cash
+2026-06-29 11:26:07,INV-202606-0067,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,Cash
+2026-06-29 11:26:07,INV-202606-0067,Online,Eko Wijaya,Brownies,Snack,2,22000,Cash
+2026-08-02 14:26:17,INV-202608-0068,Online,Budi Santoso,Kentang Goreng,Makanan,1,18000,Cash
+2026-08-02 14:26:17,INV-202608-0068,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,Cash
+2026-08-02 14:26:17,INV-202608-0068,Online,Budi Santoso,Es Teh Manis,Minuman,3,10000,Cash
+2026-08-02 14:26:17,INV-202608-0068,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,Cash
+2026-06-19 10:40:38,INV-202606-0069,Online,Ani Pratiwi,Croissant,Makanan,1,20000,QRIS
+2026-06-19 10:40:38,INV-202606-0069,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-08-11 11:49:09,INV-202608-0070,Online,Umi Kalsum,Nasi Goreng,Makanan,2,28000,E-Wallet
+2026-08-11 11:49:09,INV-202608-0070,Online,Umi Kalsum,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-01-04 12:50:15,INV-202601-0071,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Cash
+2026-07-10 08:28:49,INV-202607-0072,Online,Lukman Hakim,Matcha Latte,Minuman,1,32000,Cash
+2026-07-10 08:28:49,INV-202607-0072,Online,Lukman Hakim,Mie Goreng,Makanan,4,25000,Cash
+2026-01-16 22:54:25,INV-202601-0073,Online,Nanda Pratama,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-16 22:54:25,INV-202601-0073,Online,Nanda Pratama,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-16 22:54:25,INV-202601-0073,Online,Nanda Pratama,Matcha Latte,Minuman,1,32000,QRIS
+2026-01-16 22:54:25,INV-202601-0073,Online,Nanda Pratama,Ayam Geprek,Makanan,2,27000,QRIS
+2026-04-21 09:44:07,INV-202604-0074,Online,Vina Oktaviani,Americano,Minuman,1,18000,QRIS
+2026-04-21 09:44:07,INV-202604-0074,Online,Vina Oktaviani,Kopi Susu,Minuman,2,25000,QRIS
+2026-03-22 13:42:16,INV-202603-0075,Offline,Lukman Hakim,Brownies,Snack,2,22000,QRIS
+2026-03-22 13:42:16,INV-202603-0075,Offline,Lukman Hakim,Brownies,Snack,2,22000,QRIS
+2026-03-22 13:42:16,INV-202603-0075,Offline,Lukman Hakim,Kentang Goreng,Makanan,1,18000,QRIS
+2026-03-22 13:42:16,INV-202603-0075,Offline,Lukman Hakim,Matcha Latte,Minuman,1,32000,QRIS
+2026-04-01 20:48:27,INV-202604-0076,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-04-01 20:48:27,INV-202604-0076,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-04-01 20:48:27,INV-202604-0076,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-03-13 15:51:27,INV-202603-0077,Offline,Siti Aminah,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-03-11 18:19:58,INV-202603-0078,Online,Kartika Putri,Donat,Snack,1,12000,Cash
+2026-03-11 18:19:58,INV-202603-0078,Online,Kartika Putri,Cappuccino,Minuman,2,28000,Cash
+2026-04-07 13:21:10,INV-202604-0079,Online,Lukman Hakim,Lemon Tea,Minuman,1,15000,QRIS
+2026-06-08 08:05:17,INV-202606-0080,Online,Oki Setiawan,Es Teh Manis,Minuman,2,10000,QRIS
+2026-06-08 08:05:17,INV-202606-0080,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-06-08 08:05:17,INV-202606-0080,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-06-08 08:05:17,INV-202606-0080,Online,Oki Setiawan,Cappuccino,Minuman,4,28000,QRIS
+2026-01-15 07:19:13,INV-202601-0081,Offline,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-04-08 14:14:32,INV-202604-0082,Offline,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-01-05 13:04:55,INV-202601-0083,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-01-05 13:04:55,INV-202601-0083,Online,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-01-05 13:04:55,INV-202601-0083,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-01-05 13:04:55,INV-202601-0083,Online,Kartika Putri,Kentang Goreng,Makanan,2,18000,QRIS
+2026-05-15 08:55:19,INV-202605-0084,Online,Zaki Abdullah,Donat,Snack,3,12000,QRIS
+2026-05-15 08:55:19,INV-202605-0084,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-07-06 21:41:52,INV-202607-0085,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,Cash
+2026-07-06 21:41:52,INV-202607-0085,Online,Eko Wijaya,Americano,Minuman,3,18000,Cash
+2026-05-07 13:36:48,INV-202605-0086,Online,Taufik Hidayat,Ayam Geprek,Makanan,3,27000,Transfer
+2026-05-07 13:36:48,INV-202605-0086,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-05-07 13:36:48,INV-202605-0086,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Transfer
+2026-01-19 12:28:02,INV-202601-0087,Online,Budi Santoso,Donat,Snack,1,12000,QRIS
+2026-05-22 21:47:57,INV-202605-0088,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-22 21:47:57,INV-202605-0088,Online,Budi Santoso,Roti Bakar,Makanan,3,15500,QRIS
+2026-08-03 12:45:05,INV-202608-0089,Online,Rizky Ramadhan,Cappuccino,Minuman,3,28000,Cash
+2026-08-03 12:45:05,INV-202608-0089,Online,Rizky Ramadhan,Cookies,Snack,2,15000,Cash
+2026-08-03 12:45:05,INV-202608-0089,Online,Rizky Ramadhan,Cookies,Snack,1,15000,Cash
+2026-08-03 12:45:05,INV-202608-0089,Online,Rizky Ramadhan,Matcha Latte,Minuman,1,32000,Cash
+2026-06-23 12:16:46,INV-202606-0090,Offline,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-06-23 12:16:46,INV-202606-0090,Offline,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-04-11 09:45:05,INV-202604-0091,Online,Joko Susilo,Americano,Minuman,1,18000,QRIS
+2026-04-11 09:45:05,INV-202604-0091,Online,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-04-11 09:45:05,INV-202604-0091,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-08-31 18:12:14,INV-202608-0092,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,QRIS
+2026-08-13 18:08:38,INV-202608-0093,Online,Maya Anggraini,Matcha Latte,Minuman,4,32000,Cash
+2026-08-13 18:08:38,INV-202608-0093,Online,Maya Anggraini,Croissant,Makanan,2,20000,Cash
+2026-07-12 18:28:14,INV-202607-0094,Online,Siti Aminah,Croissant,Makanan,2,20000,Transfer
+2026-07-12 18:28:14,INV-202607-0094,Online,Siti Aminah,Croissant,Makanan,1,20000,Transfer
+2026-07-12 18:28:14,INV-202607-0094,Online,Siti Aminah,Cookies,Snack,1,15000,Transfer
+2026-07-12 18:28:14,INV-202607-0094,Online,Siti Aminah,Donat,Snack,1,12000,Transfer
+2026-06-04 09:16:03,INV-202606-0095,Online,Vina Oktaviani,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-15 10:28:57,INV-202607-0096,Online,Rizky Ramadhan,Kentang Goreng,Makanan,1,18000,QRIS
+2026-07-15 10:28:57,INV-202607-0096,Online,Rizky Ramadhan,Brownies,Snack,2,22000,QRIS
+2026-03-02 12:05:23,INV-202603-0097,Online,Hadi Kusuma,Lemon Tea,Minuman,3,15000,Transfer
+2026-03-02 12:05:23,INV-202603-0097,Online,Hadi Kusuma,Kentang Goreng,Makanan,1,18000,Transfer
+2026-03-02 12:05:23,INV-202603-0097,Online,Hadi Kusuma,Lemon Tea,Minuman,2,15000,Transfer
+2026-08-20 08:16:13,INV-202608-0098,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-20 08:16:13,INV-202608-0098,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-08-20 08:16:13,INV-202608-0098,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-20 08:16:13,INV-202608-0098,Online,Eko Wijaya,Cookies,Snack,2,15000,QRIS
+2026-06-11 14:15:45,INV-202606-0099,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,Cash
+2026-06-11 14:15:45,INV-202606-0099,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,Cash
+2026-06-11 14:15:45,INV-202606-0099,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,Cash
+2026-05-10 15:24:55,INV-202605-0100,Online,Putri Maharani,Nasi Goreng,Makanan,3,28000,QRIS
+2026-05-10 15:24:55,INV-202605-0100,Online,Putri Maharani,Nasi Goreng,Makanan,2,28000,QRIS
+2026-05-10 15:24:55,INV-202605-0100,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-01-12 12:21:52,INV-202601-0101,Online,Vina Oktaviani,Puding Cokelat,Dessert,1,16000,QRIS
+2026-01-12 12:21:52,INV-202601-0101,Online,Vina Oktaviani,Lemon Tea,Minuman,1,15000,QRIS
+2026-01-12 12:21:52,INV-202601-0101,Online,Vina Oktaviani,Kopi Susu,Minuman,1,25000,QRIS
+2026-01-12 12:21:52,INV-202601-0101,Online,Vina Oktaviani,Americano,Minuman,4,18000,QRIS
+2026-05-12 12:52:34,INV-202605-0102,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-05-12 12:52:34,INV-202605-0102,Online,Putri Maharani,Ayam Geprek,Makanan,3,27000,QRIS
+2026-04-22 20:47:28,INV-202604-0103,Online,Maya Anggraini,Croissant,Makanan,1,20000,Cash
+2026-04-22 20:47:28,INV-202604-0103,Online,Maya Anggraini,Brownies,Snack,1,22000,Cash
+2026-04-22 20:47:28,INV-202604-0103,Online,Maya Anggraini,Croissant,Makanan,1,20000,Cash
+2026-04-22 20:47:28,INV-202604-0103,Online,Maya Anggraini,Croissant,Makanan,1,20000,Cash
+2026-07-03 13:44:28,INV-202607-0104,Online,Lukman Hakim,Brownies,Snack,1,22000,QRIS
+2026-07-03 13:44:28,INV-202607-0104,Online,Lukman Hakim,Brownies,Snack,2,22000,QRIS
+2026-07-03 13:44:28,INV-202607-0104,Online,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-02-10 21:09:54,INV-202602-0105,Online,Umi Kalsum,Es Teh Manis,Minuman,4,10000,QRIS
+2026-02-10 21:09:54,INV-202602-0105,Online,Umi Kalsum,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-09 17:23:23,INV-202602-0106,Offline,Oki Setiawan,Cappuccino,Minuman,1,28000,QRIS
+2026-02-09 17:23:23,INV-202602-0106,Offline,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-02-09 17:23:23,INV-202602-0106,Offline,Oki Setiawan,Es Teh Manis,Minuman,2,10000,QRIS
+2026-03-09 19:45:28,INV-202603-0107,Offline,Gita Permata,Kopi Susu,Minuman,2,25000,QRIS
+2026-03-09 19:45:28,INV-202603-0107,Offline,Gita Permata,Cookies,Snack,2,15000,QRIS
+2026-03-09 19:45:28,INV-202603-0107,Offline,Gita Permata,Kopi Susu,Minuman,2,25000,QRIS
+2026-03-09 19:45:28,INV-202603-0107,Offline,Gita Permata,Ayam Geprek,Makanan,1,27000,QRIS
+2026-03-18 19:45:45,INV-202603-0108,Online,Yuni Astuti,Roti Bakar,Makanan,3,15500,QRIS
+2026-03-18 19:45:45,INV-202603-0108,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-05-22 15:29:51,INV-202605-0109,Online,Siti Aminah,Croissant,Makanan,2,20000,E-Wallet
+2026-05-15 13:26:52,INV-202605-0110,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Transfer
+2026-08-01 19:40:37,INV-202608-0111,Offline,Fajar Nugroho,Lemon Tea,Minuman,1,15000,Cash
+2026-02-11 12:45:14,INV-202602-0112,Offline,Lukman Hakim,Nasi Goreng,Makanan,1,28000,QRIS
+2026-02-11 12:45:14,INV-202602-0112,Offline,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-02-11 12:45:14,INV-202602-0112,Offline,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-02-13 15:37:09,INV-202602-0113,Online,Fajar Nugroho,Matcha Latte,Minuman,2,32000,QRIS
+2026-02-13 15:37:09,INV-202602-0113,Online,Fajar Nugroho,Kopi Susu,Minuman,3,25000,QRIS
+2026-02-13 15:37:09,INV-202602-0113,Online,Fajar Nugroho,Croissant,Makanan,1,20000,QRIS
+2026-06-13 08:56:40,INV-202606-0114,Online,Siti Aminah,Croissant,Makanan,1,20000,Transfer
+2026-06-13 08:56:40,INV-202606-0114,Online,Siti Aminah,Cookies,Snack,1,15000,Transfer
+2026-06-13 08:56:40,INV-202606-0114,Online,Siti Aminah,Es Teh Manis,Minuman,2,10000,Transfer
+2026-06-13 08:56:40,INV-202606-0114,Online,Siti Aminah,Cookies,Snack,1,15000,Transfer
+2026-07-03 12:55:22,INV-202607-0115,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-04-26 11:06:03,INV-202604-0116,Offline,Joko Susilo,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-04-26 11:06:03,INV-202604-0116,Offline,Joko Susilo,Ayam Geprek,Makanan,3,27000,E-Wallet
+2026-04-26 11:06:03,INV-202604-0116,Offline,Joko Susilo,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-04-26 11:06:03,INV-202604-0116,Offline,Joko Susilo,Brownies,Snack,1,22000,E-Wallet
+2026-04-11 14:15:13,INV-202604-0117,Online,Taufik Hidayat,Puding Cokelat,Dessert,2,16000,Cash
+2026-04-11 14:15:13,INV-202604-0117,Online,Taufik Hidayat,Mie Goreng,Makanan,3,25000,Cash
+2026-04-11 14:15:13,INV-202604-0117,Online,Taufik Hidayat,Brownies,Snack,1,22000,Cash
+2026-04-11 14:15:13,INV-202604-0117,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Cash
+2026-05-26 15:23:35,INV-202605-0118,Online,Joko Susilo,Es Teh Manis,Minuman,2,10000,QRIS
+2026-05-26 15:23:35,INV-202605-0118,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-05-26 15:23:35,INV-202605-0118,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-06-04 14:32:02,INV-202606-0119,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-06-04 14:32:02,INV-202606-0119,Online,Budi Santoso,Lemon Tea,Minuman,2,15000,QRIS
+2026-06-04 14:32:02,INV-202606-0119,Online,Budi Santoso,Es Teh Manis,Minuman,2,10000,QRIS
+2026-06-04 14:32:02,INV-202606-0119,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-25 11:52:01,INV-202605-0120,Online,Lukman Hakim,Kopi Susu,Minuman,1,25000,Cash
+2026-05-25 11:52:01,INV-202605-0120,Online,Lukman Hakim,Nasi Goreng,Makanan,2,28000,Cash
+2026-05-25 11:52:01,INV-202605-0120,Online,Lukman Hakim,Roti Bakar,Makanan,2,15500,Cash
+2026-05-25 11:52:01,INV-202605-0120,Online,Lukman Hakim,Puding Cokelat,Dessert,3,16000,Cash
+2026-02-07 19:15:02,INV-202602-0121,Offline,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Cash
+2026-06-26 10:32:49,INV-202606-0122,Offline,Umi Kalsum,Croissant,Makanan,2,20000,E-Wallet
+2026-06-19 13:24:20,INV-202606-0123,Online,Fajar Nugroho,Nasi Goreng,Makanan,2,28000,QRIS
+2026-06-19 13:24:20,INV-202606-0123,Online,Fajar Nugroho,Croissant,Makanan,1,20000,QRIS
+2026-06-19 13:24:20,INV-202606-0123,Online,Fajar Nugroho,Nasi Goreng,Makanan,4,28000,QRIS
+2026-03-18 18:45:13,INV-202603-0124,Offline,Yuni Astuti,Nasi Goreng,Makanan,3,28000,QRIS
+2026-03-18 18:45:13,INV-202603-0124,Offline,Yuni Astuti,Roti Bakar,Makanan,4,15500,QRIS
+2026-03-18 18:45:13,INV-202603-0124,Offline,Yuni Astuti,Donat,Snack,3,12000,QRIS
+2026-03-16 08:45:05,INV-202603-0125,Offline,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-03-16 08:45:05,INV-202603-0125,Offline,Lukman Hakim,Lemon Tea,Minuman,1,15000,QRIS
+2026-03-16 08:45:05,INV-202603-0125,Offline,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-03-16 08:45:05,INV-202603-0125,Offline,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-06-13 11:06:26,INV-202606-0126,Offline,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-06-13 11:06:26,INV-202606-0126,Offline,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-03-15 12:41:03,INV-202603-0127,Online,Citra Dewi,Cappuccino,Minuman,1,28000,Cash
+2026-08-03 10:58:02,INV-202608-0128,Offline,Maya Anggraini,Kopi Susu,Minuman,1,25000,Cash
+2026-08-03 10:58:02,INV-202608-0128,Offline,Maya Anggraini,Croissant,Makanan,4,20000,Cash
+2026-08-03 10:58:02,INV-202608-0128,Offline,Maya Anggraini,Ayam Geprek,Makanan,2,27000,Cash
+2026-05-07 20:08:54,INV-202605-0129,Online,Rizky Ramadhan,Cookies,Snack,2,15000,Cash
+2026-07-03 10:47:21,INV-202607-0130,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-07-03 10:47:21,INV-202607-0130,Online,Joko Susilo,Ayam Geprek,Makanan,2,27000,QRIS
+2026-02-17 21:30:20,INV-202602-0131,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-02-17 21:30:20,INV-202602-0131,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-02-17 21:30:20,INV-202602-0131,Online,Hadi Kusuma,Nasi Goreng,Makanan,1,28000,QRIS
+2026-02-17 21:30:20,INV-202602-0131,Online,Hadi Kusuma,Roti Bakar,Makanan,1,15500,QRIS
+2026-05-09 20:56:45,INV-202605-0132,Online,Joko Susilo,Nasi Goreng,Makanan,2,28000,QRIS
+2026-05-09 20:56:45,INV-202605-0132,Online,Joko Susilo,Nasi Goreng,Makanan,2,28000,QRIS
+2026-05-09 20:56:45,INV-202605-0132,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-05-21 20:48:34,INV-202605-0133,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-25 09:53:35,INV-202605-0134,Online,Rizky Ramadhan,Cookies,Snack,2,15000,QRIS
+2026-05-25 09:53:35,INV-202605-0134,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-08-19 14:51:03,INV-202608-0135,Online,Oki Setiawan,Mie Goreng,Makanan,2,25000,QRIS
+2026-04-12 11:00:47,INV-202604-0136,Online,Gita Permata,Matcha Latte,Minuman,1,32000,Cash
+2026-04-12 11:00:47,INV-202604-0136,Online,Gita Permata,Americano,Minuman,1,18000,Cash
+2026-04-12 11:00:47,INV-202604-0136,Online,Gita Permata,Puding Cokelat,Dessert,3,16000,Cash
+2026-07-16 17:46:41,INV-202607-0137,Online,Nanda Pratama,Donat,Snack,2,12000,E-Wallet
+2026-07-16 17:46:41,INV-202607-0137,Online,Nanda Pratama,Es Teh Manis,Minuman,2,10000,E-Wallet
+2026-07-16 17:46:41,INV-202607-0137,Online,Nanda Pratama,Kentang Goreng,Makanan,1,18000,E-Wallet
+2026-07-16 17:46:41,INV-202607-0137,Online,Nanda Pratama,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-01-06 21:29:43,INV-202601-0138,Online,Zaki Abdullah,Donat,Snack,4,12000,QRIS
+2026-01-06 21:29:43,INV-202601-0138,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-01-29 08:42:26,INV-202601-0139,Offline,Umi Kalsum,Kentang Goreng,Makanan,1,18000,E-Wallet
+2026-01-09 13:43:45,INV-202601-0140,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,Cash
+2026-01-09 13:43:45,INV-202601-0140,Online,Budi Santoso,Matcha Latte,Minuman,3,32000,Cash
+2026-01-09 13:43:45,INV-202601-0140,Online,Budi Santoso,Es Teh Manis,Minuman,3,10000,Cash
+2026-01-09 13:43:45,INV-202601-0140,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,Cash
+2026-08-13 09:42:33,INV-202608-0141,Online,Hadi Kusuma,Brownies,Snack,4,22000,QRIS
+2026-08-13 09:42:33,INV-202608-0141,Online,Hadi Kusuma,Matcha Latte,Minuman,4,32000,QRIS
+2026-06-21 12:33:20,INV-202606-0142,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,Cash
+2026-06-21 12:33:20,INV-202606-0142,Online,Yuni Astuti,Roti Bakar,Makanan,4,15500,Cash
+2026-06-21 12:33:20,INV-202606-0142,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,Cash
+2026-06-21 12:33:20,INV-202606-0142,Online,Yuni Astuti,Matcha Latte,Minuman,1,32000,Cash
+2026-03-04 11:21:41,INV-202603-0143,Offline,Citra Dewi,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-04-07 17:38:02,INV-202604-0144,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-07 17:38:02,INV-202604-0144,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-09 09:48:30,INV-202607-0145,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-07-09 09:48:30,INV-202607-0145,Online,Hadi Kusuma,Donat,Snack,3,12000,QRIS
+2026-07-09 09:48:30,INV-202607-0145,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-07-09 09:48:30,INV-202607-0145,Online,Hadi Kusuma,Kentang Goreng,Makanan,3,18000,QRIS
+2026-07-04 13:53:20,INV-202607-0146,Online,Gita Permata,Kopi Susu,Minuman,1,25000,QRIS
+2026-07-04 13:53:20,INV-202607-0146,Online,Gita Permata,Kopi Susu,Minuman,1,25000,QRIS
+2026-02-28 12:53:15,INV-202602-0147,Online,Putri Maharani,Donat,Snack,1,12000,Transfer
+2026-02-28 12:53:15,INV-202602-0147,Online,Putri Maharani,Puding Cokelat,Dessert,2,16000,Transfer
+2026-02-28 12:53:15,INV-202602-0147,Online,Putri Maharani,Donat,Snack,1,12000,Transfer
+2026-08-23 20:41:03,INV-202608-0148,Online,Rizky Ramadhan,Brownies,Snack,1,22000,E-Wallet
+2026-06-11 11:45:09,INV-202606-0149,Online,Ani Pratiwi,Puding Cokelat,Dessert,2,16000,QRIS
+2026-01-05 07:35:26,INV-202601-0150,Online,Ani Pratiwi,Kentang Goreng,Makanan,2,18000,QRIS
+2026-01-05 07:35:26,INV-202601-0150,Online,Ani Pratiwi,Cappuccino,Minuman,1,28000,QRIS
+2026-01-05 07:35:26,INV-202601-0150,Online,Ani Pratiwi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-03-06 19:17:50,INV-202603-0151,Online,Maya Anggraini,Roti Bakar,Makanan,1,15500,Transfer
+2026-03-06 19:17:50,INV-202603-0151,Online,Maya Anggraini,Croissant,Makanan,1,20000,Transfer
+2026-03-06 19:17:50,INV-202603-0151,Online,Maya Anggraini,Matcha Latte,Minuman,2,32000,Transfer
+2026-03-06 19:17:50,INV-202603-0151,Online,Maya Anggraini,Croissant,Makanan,2,20000,Transfer
+2026-01-22 14:27:41,INV-202601-0152,Online,Kartika Putri,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-08-19 20:56:36,INV-202608-0153,Online,Putri Maharani,Matcha Latte,Minuman,2,32000,Transfer
+2026-08-19 20:56:36,INV-202608-0153,Online,Putri Maharani,Donat,Snack,3,12000,Transfer
+2026-08-19 20:56:36,INV-202608-0153,Online,Putri Maharani,Nasi Goreng,Makanan,2,28000,Transfer
+2026-04-12 20:19:10,INV-202604-0154,Online,Taufik Hidayat,Ayam Geprek,Makanan,1,27000,E-Wallet
+2026-04-12 20:19:10,INV-202604-0154,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,E-Wallet
+2026-04-12 20:19:10,INV-202604-0154,Online,Taufik Hidayat,Americano,Minuman,3,18000,E-Wallet
+2026-04-12 20:19:10,INV-202604-0154,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,E-Wallet
+2026-07-16 16:38:25,INV-202607-0155,Online,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-07-16 16:38:25,INV-202607-0155,Online,Kartika Putri,Donat,Snack,2,12000,QRIS
+2026-07-16 16:38:25,INV-202607-0155,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-07-16 16:38:25,INV-202607-0155,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-07-02 19:09:47,INV-202607-0156,Online,Maya Anggraini,Cookies,Snack,1,15000,Cash
+2026-03-11 09:05:11,INV-202603-0157,Online,Nanda Pratama,Es Teh Manis,Minuman,1,10000,QRIS
+2026-03-11 09:05:11,INV-202603-0157,Online,Nanda Pratama,Es Teh Manis,Minuman,1,10000,QRIS
+2026-03-11 09:05:11,INV-202603-0157,Online,Nanda Pratama,Ayam Geprek,Makanan,1,27000,QRIS
+2026-03-11 09:05:11,INV-202603-0157,Online,Nanda Pratama,Kopi Susu,Minuman,3,25000,QRIS
+2026-08-20 22:15:36,INV-202608-0158,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-08-20 22:15:36,INV-202608-0158,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-03-18 13:04:23,INV-202603-0159,Offline,Indah Sari,Croissant,Makanan,1,20000,QRIS
+2026-03-18 13:04:23,INV-202603-0159,Offline,Indah Sari,Brownies,Snack,3,22000,QRIS
+2026-03-18 13:04:23,INV-202603-0159,Offline,Indah Sari,Es Teh Manis,Minuman,1,10000,QRIS
+2026-03-18 13:04:23,INV-202603-0159,Offline,Indah Sari,Roti Bakar,Makanan,1,15500,QRIS
+2026-07-30 19:38:08,INV-202607-0160,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,Transfer
+2026-07-30 19:38:08,INV-202607-0160,Online,Joko Susilo,Ayam Geprek,Makanan,2,27000,Transfer
+2026-05-06 21:50:15,INV-202605-0161,Online,Kartika Putri,Cappuccino,Minuman,4,28000,QRIS
+2026-05-06 21:50:15,INV-202605-0161,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-05-06 21:50:15,INV-202605-0161,Online,Kartika Putri,Kopi Susu,Minuman,3,25000,QRIS
+2026-05-06 21:50:15,INV-202605-0161,Online,Kartika Putri,Cookies,Snack,3,15000,QRIS
+2026-01-18 19:50:50,INV-202601-0162,Online,Nanda Pratama,Es Teh Manis,Minuman,2,10000,Cash
+2026-01-18 19:50:50,INV-202601-0162,Online,Nanda Pratama,Donat,Snack,2,12000,Cash
+2026-01-18 19:50:50,INV-202601-0162,Online,Nanda Pratama,Matcha Latte,Minuman,4,32000,Cash
+2026-08-11 17:34:02,INV-202608-0163,Offline,Lukman Hakim,Brownies,Snack,2,22000,QRIS
+2026-04-01 10:39:02,INV-202604-0164,Offline,Taufik Hidayat,Ayam Geprek,Makanan,1,27000,QRIS
+2026-04-01 10:39:02,INV-202604-0164,Offline,Taufik Hidayat,Brownies,Snack,1,22000,QRIS
+2026-04-01 10:39:02,INV-202604-0164,Offline,Taufik Hidayat,Mie Goreng,Makanan,3,25000,QRIS
+2026-04-01 10:39:02,INV-202604-0164,Offline,Taufik Hidayat,Mie Goreng,Makanan,2,25000,QRIS
+2026-05-09 10:01:30,INV-202605-0165,Online,Dewi Lestari,Croissant,Makanan,1,20000,Transfer
+2026-03-21 12:50:13,INV-202603-0166,Online,Rizky Ramadhan,Cookies,Snack,2,15000,QRIS
+2026-03-21 12:50:13,INV-202603-0166,Online,Rizky Ramadhan,Cookies,Snack,2,15000,QRIS
+2026-03-21 12:50:13,INV-202603-0166,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-03-21 12:50:13,INV-202603-0166,Online,Rizky Ramadhan,Cookies,Snack,4,15000,QRIS
+2026-03-04 14:35:10,INV-202603-0167,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Transfer
+2026-03-04 14:35:10,INV-202603-0167,Online,Kartika Putri,Cappuccino,Minuman,2,28000,Transfer
+2026-08-15 10:37:27,INV-202608-0168,Online,Maya Anggraini,Americano,Minuman,1,18000,Cash
+2026-08-15 10:37:27,INV-202608-0168,Online,Maya Anggraini,Cappuccino,Minuman,1,28000,Cash
+2026-08-15 10:37:27,INV-202608-0168,Online,Maya Anggraini,Croissant,Makanan,3,20000,Cash
+2026-05-16 21:20:38,INV-202605-0169,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-05-16 21:20:38,INV-202605-0169,Online,Maya Anggraini,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-16 21:20:38,INV-202605-0169,Online,Maya Anggraini,Americano,Minuman,1,18000,QRIS
+2026-01-30 10:44:09,INV-202601-0170,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-01-30 10:44:09,INV-202601-0170,Online,Rizky Ramadhan,Cappuccino,Minuman,1,28000,QRIS
+2026-01-30 10:44:09,INV-202601-0170,Online,Rizky Ramadhan,Puding Cokelat,Dessert,1,16000,QRIS
+2026-01-30 10:44:09,INV-202601-0170,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-01-03 13:12:52,INV-202601-0171,Offline,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-01-03 13:12:52,INV-202601-0171,Offline,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-01-03 13:12:52,INV-202601-0171,Offline,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-01-03 13:12:52,INV-202601-0171,Offline,Maya Anggraini,Roti Bakar,Makanan,1,15500,QRIS
+2026-04-28 15:49:49,INV-202604-0172,Online,Putri Maharani,Donat,Snack,2,12000,Cash
+2026-07-13 08:46:28,INV-202607-0173,Online,Siti Aminah,Es Teh Manis,Minuman,3,10000,QRIS
+2026-07-13 08:46:28,INV-202607-0173,Online,Siti Aminah,Cookies,Snack,1,15000,QRIS
+2026-08-10 22:49:51,INV-202608-0174,Online,Hadi Kusuma,Brownies,Snack,3,22000,QRIS
+2026-08-10 22:49:51,INV-202608-0174,Online,Hadi Kusuma,Croissant,Makanan,2,20000,QRIS
+2026-08-10 22:49:51,INV-202608-0174,Online,Hadi Kusuma,Croissant,Makanan,2,20000,QRIS
+2026-06-02 14:20:45,INV-202606-0175,Online,Joko Susilo,Donat,Snack,4,12000,Cash
+2026-03-12 20:08:44,INV-202603-0176,Online,Eko Wijaya,Donat,Snack,2,12000,QRIS
+2026-03-12 20:08:44,INV-202603-0176,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-01-20 16:56:49,INV-202601-0177,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-20 16:56:49,INV-202601-0177,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-20 16:56:49,INV-202601-0177,Online,Citra Dewi,Americano,Minuman,2,18000,QRIS
+2026-04-02 19:50:34,INV-202604-0178,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-04-02 19:50:34,INV-202604-0178,Online,Maya Anggraini,Ayam Geprek,Makanan,1,27000,QRIS
+2026-08-07 13:21:57,INV-202608-0179,Offline,Wahyu Saputra,Mie Goreng,Makanan,3,25000,Cash
+2026-08-07 13:21:57,INV-202608-0179,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-08-07 13:21:57,INV-202608-0179,Offline,Wahyu Saputra,Brownies,Snack,3,22000,Cash
+2026-08-07 13:21:57,INV-202608-0179,Offline,Wahyu Saputra,Mie Goreng,Makanan,3,25000,Cash
+2026-01-24 17:16:05,INV-202601-0180,Online,Lukman Hakim,Cappuccino,Minuman,2,28000,QRIS
+2026-07-13 11:41:05,INV-202607-0181,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,Cash
+2026-04-24 07:44:21,INV-202604-0182,Offline,Dewi Lestari,Americano,Minuman,3,18000,QRIS
+2026-04-24 07:44:21,INV-202604-0182,Offline,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-04-05 20:08:24,INV-202604-0183,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,QRIS
+2026-02-12 13:46:13,INV-202602-0184,Offline,Vina Oktaviani,Americano,Minuman,1,18000,Transfer
+2026-02-12 13:46:13,INV-202602-0184,Offline,Vina Oktaviani,Lemon Tea,Minuman,1,15000,Transfer
+2026-02-12 13:46:13,INV-202602-0184,Offline,Vina Oktaviani,Donat,Snack,1,12000,Transfer
+2026-02-12 13:46:13,INV-202602-0184,Offline,Vina Oktaviani,Kopi Susu,Minuman,1,25000,Transfer
+2026-05-22 16:46:38,INV-202605-0185,Offline,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-05-22 16:46:38,INV-202605-0185,Offline,Joko Susilo,Brownies,Snack,3,22000,QRIS
+2026-05-22 16:46:38,INV-202605-0185,Offline,Joko Susilo,Brownies,Snack,4,22000,QRIS
+2026-05-07 12:15:31,INV-202605-0186,Online,Vina Oktaviani,Ayam Geprek,Makanan,1,27000,QRIS
+2026-08-09 19:26:23,INV-202608-0187,Online,Siti Aminah,Es Teh Manis,Minuman,1,10000,QRIS
+2026-02-25 08:03:50,INV-202602-0188,Online,Maya Anggraini,Croissant,Makanan,4,20000,QRIS
+2026-02-25 08:03:50,INV-202602-0188,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-02-25 08:03:50,INV-202602-0188,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-02-25 08:03:50,INV-202602-0188,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-07-15 19:43:41,INV-202607-0189,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-15 19:43:41,INV-202607-0189,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-03-21 17:42:47,INV-202603-0190,Online,Fajar Nugroho,Croissant,Makanan,2,20000,QRIS
+2026-07-20 19:16:10,INV-202607-0191,Online,Lukman Hakim,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-20 19:16:10,INV-202607-0191,Online,Lukman Hakim,Kopi Susu,Minuman,1,25000,QRIS
+2026-07-20 19:16:10,INV-202607-0191,Online,Lukman Hakim,Cappuccino,Minuman,2,28000,QRIS
+2026-05-28 16:31:29,INV-202605-0192,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-05-28 16:31:29,INV-202605-0192,Online,Rizky Ramadhan,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-12 19:00:15,INV-202601-0193,Online,Budi Santoso,Roti Bakar,Makanan,1,15500,QRIS
+2026-01-12 19:00:15,INV-202601-0193,Online,Budi Santoso,Brownies,Snack,1,22000,QRIS
+2026-08-23 18:17:52,INV-202608-0194,Online,Citra Dewi,Es Teh Manis,Minuman,4,10000,Cash
+2026-01-18 20:55:18,INV-202601-0195,Online,Joko Susilo,Donat,Snack,2,12000,QRIS
+2026-03-19 18:15:29,INV-202603-0196,Online,Lukman Hakim,Roti Bakar,Makanan,1,15500,QRIS
+2026-03-19 18:15:29,INV-202603-0196,Online,Lukman Hakim,Cappuccino,Minuman,2,28000,QRIS
+2026-06-12 19:56:00,INV-202606-0197,Online,Kartika Putri,Cappuccino,Minuman,2,28000,QRIS
+2026-06-12 19:56:00,INV-202606-0197,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-06-12 19:56:00,INV-202606-0197,Online,Kartika Putri,Lemon Tea,Minuman,4,15000,QRIS
+2026-08-18 19:26:44,INV-202608-0198,Online,Lukman Hakim,Lemon Tea,Minuman,3,15000,QRIS
+2026-01-20 15:03:27,INV-202601-0199,Offline,Wahyu Saputra,Donat,Snack,1,12000,Cash
+2026-01-20 15:03:27,INV-202601-0199,Offline,Wahyu Saputra,Ayam Geprek,Makanan,4,27000,Cash
+2026-01-20 15:03:27,INV-202601-0199,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-07-17 15:09:06,INV-202607-0200,Online,Fajar Nugroho,Croissant,Makanan,1,20000,QRIS
+2026-04-29 11:07:05,INV-202604-0201,Offline,Fajar Nugroho,Croissant,Makanan,1,20000,QRIS
+2026-07-02 11:22:25,INV-202607-0202,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-07-02 11:22:25,INV-202607-0202,Online,Rizky Ramadhan,Roti Bakar,Makanan,1,15500,QRIS
+2026-07-23 09:00:03,INV-202607-0203,Online,Hadi Kusuma,Americano,Minuman,1,18000,E-Wallet
+2026-07-23 09:00:03,INV-202607-0203,Online,Hadi Kusuma,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-07-23 09:00:03,INV-202607-0203,Online,Hadi Kusuma,Americano,Minuman,3,18000,E-Wallet
+2026-04-24 19:05:57,INV-202604-0204,Online,Kartika Putri,Cappuccino,Minuman,3,28000,Transfer
+2026-04-12 14:24:43,INV-202604-0205,Online,Nanda Pratama,Matcha Latte,Minuman,2,32000,Cash
+2026-04-12 14:24:43,INV-202604-0205,Online,Nanda Pratama,Matcha Latte,Minuman,2,32000,Cash
+2026-06-15 11:26:56,INV-202606-0206,Online,Siti Aminah,Es Teh Manis,Minuman,1,10000,Cash
+2026-06-15 11:26:56,INV-202606-0206,Online,Siti Aminah,Roti Bakar,Makanan,3,15500,Cash
+2026-06-15 11:26:56,INV-202606-0206,Online,Siti Aminah,Kopi Susu,Minuman,1,25000,Cash
+2026-06-15 11:26:56,INV-202606-0206,Online,Siti Aminah,Kentang Goreng,Makanan,2,18000,Cash
+2026-03-24 12:11:01,INV-202603-0207,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-03-24 12:11:01,INV-202603-0207,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-03-24 12:11:01,INV-202603-0207,Online,Kartika Putri,Es Teh Manis,Minuman,2,10000,Cash
+2026-07-22 20:03:48,INV-202607-0208,Online,Hadi Kusuma,Croissant,Makanan,2,20000,Transfer
+2026-07-22 20:03:48,INV-202607-0208,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,Transfer
+2026-07-22 20:03:48,INV-202607-0208,Online,Hadi Kusuma,Ayam Geprek,Makanan,2,27000,Transfer
+2026-07-22 20:03:48,INV-202607-0208,Online,Hadi Kusuma,Kopi Susu,Minuman,1,25000,Transfer
+2026-08-31 10:51:56,INV-202608-0209,Online,Putri Maharani,Nasi Goreng,Makanan,2,28000,Cash
+2026-01-06 14:00:21,INV-202601-0210,Online,Umi Kalsum,Ayam Geprek,Makanan,2,27000,Cash
+2026-01-06 14:00:21,INV-202601-0210,Online,Umi Kalsum,Kentang Goreng,Makanan,4,18000,Cash
+2026-07-18 09:33:55,INV-202607-0211,Offline,Lukman Hakim,Ayam Geprek,Makanan,2,27000,QRIS
+2026-07-18 09:33:55,INV-202607-0211,Offline,Lukman Hakim,Brownies,Snack,1,22000,QRIS
+2026-07-18 09:33:55,INV-202607-0211,Offline,Lukman Hakim,Brownies,Snack,4,22000,QRIS
+2026-07-18 09:33:55,INV-202607-0211,Offline,Lukman Hakim,Puding Cokelat,Dessert,2,16000,QRIS
+2026-08-26 16:22:14,INV-202608-0212,Online,Wahyu Saputra,Mie Goreng,Makanan,3,25000,Cash
+2026-08-26 16:22:14,INV-202608-0212,Online,Wahyu Saputra,Mie Goreng,Makanan,3,25000,Cash
+2026-08-26 16:22:14,INV-202608-0212,Online,Wahyu Saputra,Donat,Snack,2,12000,Cash
+2026-02-16 16:58:51,INV-202602-0213,Online,Umi Kalsum,Es Teh Manis,Minuman,3,10000,QRIS
+2026-02-16 16:58:51,INV-202602-0213,Online,Umi Kalsum,Mie Goreng,Makanan,2,25000,QRIS
+2026-02-16 16:58:51,INV-202602-0213,Online,Umi Kalsum,Cappuccino,Minuman,2,28000,QRIS
+2026-02-16 16:58:51,INV-202602-0213,Online,Umi Kalsum,Americano,Minuman,1,18000,QRIS
+2026-01-03 11:15:44,INV-202601-0214,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-02-12 20:31:56,INV-202602-0215,Online,Maya Anggraini,Roti Bakar,Makanan,1,15500,QRIS
+2026-02-12 20:31:56,INV-202602-0215,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-02-12 20:31:56,INV-202602-0215,Online,Maya Anggraini,Matcha Latte,Minuman,1,32000,QRIS
+2026-02-12 20:31:56,INV-202602-0215,Online,Maya Anggraini,Croissant,Makanan,3,20000,QRIS
+2026-02-11 18:35:57,INV-202602-0216,Online,Citra Dewi,Brownies,Snack,1,22000,Transfer
+2026-02-11 18:35:57,INV-202602-0216,Online,Citra Dewi,Cappuccino,Minuman,4,28000,Transfer
+2026-02-11 18:35:57,INV-202602-0216,Online,Citra Dewi,Brownies,Snack,1,22000,Transfer
+2026-02-11 18:35:57,INV-202602-0216,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,Transfer
+2026-08-25 18:16:42,INV-202608-0217,Online,Joko Susilo,Puding Cokelat,Dessert,2,16000,Cash
+2026-08-25 18:16:42,INV-202608-0217,Online,Joko Susilo,Donat,Snack,1,12000,Cash
+2026-08-25 18:16:42,INV-202608-0217,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,Cash
+2026-08-25 18:16:42,INV-202608-0217,Online,Joko Susilo,Brownies,Snack,1,22000,Cash
+2026-06-13 11:05:30,INV-202606-0218,Online,Dewi Lestari,Nasi Goreng,Makanan,1,28000,QRIS
+2026-06-13 11:05:30,INV-202606-0218,Online,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-06-13 11:05:30,INV-202606-0218,Online,Dewi Lestari,Mie Goreng,Makanan,1,25000,QRIS
+2026-06-13 11:05:30,INV-202606-0218,Online,Dewi Lestari,Kentang Goreng,Makanan,1,18000,QRIS
+2026-08-03 11:03:09,INV-202608-0219,Online,Yuni Astuti,Brownies,Snack,3,22000,Cash
+2026-08-03 11:03:09,INV-202608-0219,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,Cash
+2026-08-03 11:03:09,INV-202608-0219,Online,Yuni Astuti,Donat,Snack,2,12000,Cash
+2026-08-10 20:36:56,INV-202608-0220,Online,Hadi Kusuma,Ayam Geprek,Makanan,3,27000,Cash
+2026-06-23 22:09:07,INV-202606-0221,Online,Oki Setiawan,Lemon Tea,Minuman,4,15000,Transfer
+2026-06-23 22:09:07,INV-202606-0221,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,Transfer
+2026-07-30 16:53:38,INV-202607-0222,Online,Indah Sari,Roti Bakar,Makanan,1,15500,QRIS
+2026-03-25 19:33:29,INV-202603-0223,Offline,Ani Pratiwi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-03-25 19:33:29,INV-202603-0223,Offline,Ani Pratiwi,Kentang Goreng,Makanan,3,18000,QRIS
+2026-03-25 19:33:29,INV-202603-0223,Offline,Ani Pratiwi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-03-25 19:33:29,INV-202603-0223,Offline,Ani Pratiwi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-03-09 12:31:36,INV-202603-0224,Online,Umi Kalsum,Es Teh Manis,Minuman,2,10000,Cash
+2026-03-09 12:31:36,INV-202603-0224,Online,Umi Kalsum,Donat,Snack,4,12000,Cash
+2026-03-09 12:31:36,INV-202603-0224,Online,Umi Kalsum,Mie Goreng,Makanan,3,25000,Cash
+2026-03-09 12:31:36,INV-202603-0224,Online,Umi Kalsum,Matcha Latte,Minuman,1,32000,Cash
+2026-07-29 19:19:17,INV-202607-0225,Offline,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-07-29 19:19:17,INV-202607-0225,Offline,Putri Maharani,Ayam Geprek,Makanan,1,27000,QRIS
+2026-06-15 09:28:13,INV-202606-0226,Offline,Nanda Pratama,Cappuccino,Minuman,1,28000,QRIS
+2026-06-15 09:28:13,INV-202606-0226,Offline,Nanda Pratama,Matcha Latte,Minuman,3,32000,QRIS
+2026-06-15 09:28:13,INV-202606-0226,Offline,Nanda Pratama,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-15 11:29:03,INV-202601-0227,Offline,Lukman Hakim,Lemon Tea,Minuman,4,15000,QRIS
+2026-01-15 11:29:03,INV-202601-0227,Offline,Lukman Hakim,Kopi Susu,Minuman,1,25000,QRIS
+2026-01-15 11:29:03,INV-202601-0227,Offline,Lukman Hakim,Cappuccino,Minuman,2,28000,QRIS
+2026-01-15 11:29:03,INV-202601-0227,Offline,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-08-03 20:47:53,INV-202608-0228,Online,Yuni Astuti,Roti Bakar,Makanan,3,15500,Cash
+2026-06-15 11:13:17,INV-202606-0229,Online,Vina Oktaviani,Americano,Minuman,2,18000,Cash
+2026-06-03 19:14:16,INV-202606-0230,Offline,Umi Kalsum,Mie Goreng,Makanan,1,25000,QRIS
+2026-06-03 19:14:16,INV-202606-0230,Offline,Umi Kalsum,Cookies,Snack,2,15000,QRIS
+2026-06-03 19:14:16,INV-202606-0230,Offline,Umi Kalsum,Mie Goreng,Makanan,2,25000,QRIS
+2026-05-30 09:32:42,INV-202605-0231,Online,Lukman Hakim,Brownies,Snack,3,22000,QRIS
+2026-05-30 09:32:42,INV-202605-0231,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-05-30 09:32:42,INV-202605-0231,Online,Lukman Hakim,Ayam Geprek,Makanan,2,27000,QRIS
+2026-08-17 17:12:09,INV-202608-0232,Offline,Rizky Ramadhan,Lemon Tea,Minuman,1,15000,E-Wallet
+2026-08-17 17:12:09,INV-202608-0232,Offline,Rizky Ramadhan,Puding Cokelat,Dessert,1,16000,E-Wallet
+2026-08-17 17:12:09,INV-202608-0232,Offline,Rizky Ramadhan,Nasi Goreng,Makanan,2,28000,E-Wallet
+2026-08-17 17:12:09,INV-202608-0232,Offline,Rizky Ramadhan,Donat,Snack,2,12000,E-Wallet
+2026-02-18 12:45:14,INV-202602-0233,Online,Wahyu Saputra,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-18 12:45:14,INV-202602-0233,Online,Wahyu Saputra,Cappuccino,Minuman,1,28000,QRIS
+2026-02-18 12:45:14,INV-202602-0233,Online,Wahyu Saputra,Mie Goreng,Makanan,3,25000,QRIS
+2026-07-15 20:43:57,INV-202607-0234,Online,Kartika Putri,Mie Goreng,Makanan,1,25000,Cash
+2026-07-15 20:43:57,INV-202607-0234,Online,Kartika Putri,Cappuccino,Minuman,2,28000,Cash
+2026-04-29 19:30:03,INV-202604-0235,Online,Vina Oktaviani,Americano,Minuman,2,18000,Transfer
+2026-08-11 17:33:19,INV-202608-0236,Online,Nanda Pratama,Ayam Geprek,Makanan,1,27000,E-Wallet
+2026-08-11 17:33:19,INV-202608-0236,Online,Nanda Pratama,Matcha Latte,Minuman,3,32000,E-Wallet
+2026-02-16 19:31:21,INV-202602-0237,Offline,Vina Oktaviani,Kopi Susu,Minuman,1,25000,QRIS
+2026-07-18 10:48:10,INV-202607-0238,Offline,Putri Maharani,Brownies,Snack,1,22000,QRIS
+2026-07-18 10:48:10,INV-202607-0238,Offline,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-02-21 18:00:57,INV-202602-0239,Offline,Kartika Putri,Roti Bakar,Makanan,1,15500,QRIS
+2026-08-13 12:08:06,INV-202608-0240,Online,Maya Anggraini,Mie Goreng,Makanan,4,25000,QRIS
+2026-04-27 18:38:33,INV-202604-0241,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-04-27 18:38:33,INV-202604-0241,Online,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-07-27 12:14:14,INV-202607-0242,Offline,Zaki Abdullah,Cappuccino,Minuman,1,28000,Cash
+2026-07-02 17:02:24,INV-202607-0243,Online,Vina Oktaviani,Matcha Latte,Minuman,2,32000,QRIS
+2026-06-17 19:03:44,INV-202606-0244,Online,Dewi Lestari,Americano,Minuman,1,18000,QRIS
+2026-06-17 19:03:44,INV-202606-0244,Online,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-06-17 19:03:44,INV-202606-0244,Online,Dewi Lestari,Mie Goreng,Makanan,2,25000,QRIS
+2026-06-09 16:08:26,INV-202606-0245,Online,Dewi Lestari,Americano,Minuman,3,18000,QRIS
+2026-06-09 16:08:26,INV-202606-0245,Online,Dewi Lestari,Croissant,Makanan,4,20000,QRIS
+2026-06-09 16:08:26,INV-202606-0245,Online,Dewi Lestari,Mie Goreng,Makanan,1,25000,QRIS
+2026-04-15 11:02:35,INV-202604-0246,Offline,Putri Maharani,Nasi Goreng,Makanan,3,28000,QRIS
+2026-04-15 11:02:35,INV-202604-0246,Offline,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-04-15 11:02:35,INV-202604-0246,Offline,Putri Maharani,Puding Cokelat,Dessert,2,16000,QRIS
+2026-04-15 11:02:35,INV-202604-0246,Offline,Putri Maharani,Nasi Goreng,Makanan,3,28000,QRIS
+2026-06-14 11:18:16,INV-202606-0247,Online,Oki Setiawan,Kentang Goreng,Makanan,3,18000,QRIS
+2026-03-22 13:07:06,INV-202603-0248,Online,Budi Santoso,Es Teh Manis,Minuman,3,10000,Cash
+2026-03-22 13:07:06,INV-202603-0248,Online,Budi Santoso,Nasi Goreng,Makanan,1,28000,Cash
+2026-07-28 12:07:25,INV-202607-0249,Offline,Maya Anggraini,Puding Cokelat,Dessert,1,16000,Cash
+2026-07-28 12:07:25,INV-202607-0249,Offline,Maya Anggraini,Cappuccino,Minuman,3,28000,Cash
+2026-07-28 12:07:25,INV-202607-0249,Offline,Maya Anggraini,Croissant,Makanan,1,20000,Cash
+2026-07-28 12:07:25,INV-202607-0249,Offline,Maya Anggraini,Cappuccino,Minuman,2,28000,Cash
+2026-04-23 10:24:49,INV-202604-0250,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,E-Wallet
+2026-04-23 10:24:49,INV-202604-0250,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,E-Wallet
+2026-06-17 12:45:55,INV-202606-0251,Online,Wahyu Saputra,Ayam Geprek,Makanan,1,27000,QRIS
+2026-06-17 12:45:55,INV-202606-0251,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-05-04 12:43:41,INV-202605-0252,Online,Maya Anggraini,Croissant,Makanan,2,20000,E-Wallet
+2026-05-01 19:55:10,INV-202605-0253,Offline,Citra Dewi,Matcha Latte,Minuman,1,32000,QRIS
+2026-05-01 19:55:10,INV-202605-0253,Offline,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-01 19:55:10,INV-202605-0253,Offline,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-23 19:28:20,INV-202601-0254,Offline,Dewi Lestari,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-21 07:05:50,INV-202605-0255,Offline,Umi Kalsum,Cookies,Snack,3,15000,QRIS
+2026-05-21 07:05:50,INV-202605-0255,Offline,Umi Kalsum,Kentang Goreng,Makanan,3,18000,QRIS
+2026-08-05 13:35:49,INV-202608-0256,Online,Umi Kalsum,Es Teh Manis,Minuman,1,10000,QRIS
+2026-08-05 13:35:49,INV-202608-0256,Online,Umi Kalsum,Es Teh Manis,Minuman,2,10000,QRIS
+2026-08-05 13:35:49,INV-202608-0256,Online,Umi Kalsum,Mie Goreng,Makanan,3,25000,QRIS
+2026-05-21 14:44:06,INV-202605-0257,Offline,Budi Santoso,Roti Bakar,Makanan,3,15500,QRIS
+2026-05-21 14:44:06,INV-202605-0257,Offline,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-21 14:44:06,INV-202605-0257,Offline,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-05-21 14:44:06,INV-202605-0257,Offline,Budi Santoso,Es Teh Manis,Minuman,2,10000,QRIS
+2026-02-01 18:28:29,INV-202602-0258,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-02-01 18:28:29,INV-202602-0258,Online,Wahyu Saputra,Brownies,Snack,1,22000,QRIS
+2026-02-01 18:28:29,INV-202602-0258,Online,Wahyu Saputra,Puding Cokelat,Dessert,3,16000,QRIS
+2026-02-01 18:28:29,INV-202602-0258,Online,Wahyu Saputra,Cappuccino,Minuman,1,28000,QRIS
+2026-06-18 16:56:20,INV-202606-0259,Offline,Rizky Ramadhan,Cookies,Snack,3,15000,QRIS
+2026-06-18 16:56:20,INV-202606-0259,Offline,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-06-04 18:47:32,INV-202606-0260,Offline,Joko Susilo,Croissant,Makanan,4,20000,QRIS
+2026-06-04 18:47:32,INV-202606-0260,Offline,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-06-04 18:47:32,INV-202606-0260,Offline,Joko Susilo,Kentang Goreng,Makanan,2,18000,QRIS
+2026-02-15 14:44:40,INV-202602-0261,Offline,Kartika Putri,Brownies,Snack,1,22000,QRIS
+2026-02-15 14:44:40,INV-202602-0261,Offline,Kartika Putri,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-15 14:44:40,INV-202602-0261,Offline,Kartika Putri,Brownies,Snack,2,22000,QRIS
+2026-02-15 14:44:40,INV-202602-0261,Offline,Kartika Putri,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-12 19:18:43,INV-202607-0262,Online,Indah Sari,Roti Bakar,Makanan,2,15500,Cash
+2026-07-12 19:18:43,INV-202607-0262,Online,Indah Sari,Es Teh Manis,Minuman,3,10000,Cash
+2026-07-12 19:18:43,INV-202607-0262,Online,Indah Sari,Roti Bakar,Makanan,2,15500,Cash
+2026-05-24 12:32:50,INV-202605-0263,Online,Yuni Astuti,Roti Bakar,Makanan,3,15500,QRIS
+2026-05-24 12:32:50,INV-202605-0263,Online,Yuni Astuti,Matcha Latte,Minuman,3,32000,QRIS
+2026-05-24 12:32:50,INV-202605-0263,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,QRIS
+2026-05-24 12:32:50,INV-202605-0263,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,QRIS
+2026-07-13 15:47:38,INV-202607-0264,Offline,Gita Permata,Kopi Susu,Minuman,1,25000,Transfer
+2026-07-13 15:47:38,INV-202607-0264,Offline,Gita Permata,Kopi Susu,Minuman,1,25000,Transfer
+2026-07-13 15:47:38,INV-202607-0264,Offline,Gita Permata,Es Teh Manis,Minuman,2,10000,Transfer
+2026-02-03 10:54:16,INV-202602-0265,Online,Ani Pratiwi,Kopi Susu,Minuman,1,25000,QRIS
+2026-02-03 10:54:16,INV-202602-0265,Online,Ani Pratiwi,Mie Goreng,Makanan,2,25000,QRIS
+2026-04-02 08:45:20,INV-202604-0266,Online,Rizky Ramadhan,Cappuccino,Minuman,1,28000,Cash
+2026-05-18 12:22:14,INV-202605-0267,Online,Gita Permata,Kopi Susu,Minuman,1,25000,QRIS
+2026-05-18 12:22:14,INV-202605-0267,Online,Gita Permata,Kopi Susu,Minuman,3,25000,QRIS
+2026-05-18 12:22:14,INV-202605-0267,Online,Gita Permata,Kopi Susu,Minuman,2,25000,QRIS
+2026-06-09 11:02:43,INV-202606-0268,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-05-13 19:23:32,INV-202605-0269,Online,Rizky Ramadhan,Cookies,Snack,4,15000,Cash
+2026-05-13 19:23:32,INV-202605-0269,Online,Rizky Ramadhan,Cappuccino,Minuman,3,28000,Cash
+2026-05-17 07:04:13,INV-202605-0270,Online,Wahyu Saputra,Croissant,Makanan,1,20000,Cash
+2026-05-17 07:04:13,INV-202605-0270,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,Cash
+2026-05-17 07:04:13,INV-202605-0270,Online,Wahyu Saputra,Americano,Minuman,1,18000,Cash
+2026-05-17 07:04:13,INV-202605-0270,Online,Wahyu Saputra,Lemon Tea,Minuman,1,15000,Cash
+2026-02-15 19:35:04,INV-202602-0271,Offline,Taufik Hidayat,Mie Goreng,Makanan,3,25000,Transfer
+2026-02-15 19:35:04,INV-202602-0271,Offline,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-02-15 19:35:04,INV-202602-0271,Offline,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-02-15 19:35:04,INV-202602-0271,Offline,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Transfer
+2026-08-26 14:18:50,INV-202608-0272,Online,Wahyu Saputra,Mie Goreng,Makanan,4,25000,Cash
+2026-08-26 14:18:50,INV-202608-0272,Online,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-08-26 14:18:50,INV-202608-0272,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,Cash
+2026-08-26 14:18:50,INV-202608-0272,Online,Wahyu Saputra,Mie Goreng,Makanan,3,25000,Cash
+2026-07-23 20:41:23,INV-202607-0273,Online,Ani Pratiwi,Kentang Goreng,Makanan,2,18000,QRIS
+2026-05-18 14:05:19,INV-202605-0274,Offline,Gita Permata,Kopi Susu,Minuman,1,25000,E-Wallet
+2026-05-18 14:05:19,INV-202605-0274,Offline,Gita Permata,Kopi Susu,Minuman,1,25000,E-Wallet
+2026-05-18 14:05:19,INV-202605-0274,Offline,Gita Permata,Nasi Goreng,Makanan,3,28000,E-Wallet
+2026-08-07 08:48:59,INV-202608-0275,Online,Siti Aminah,Nasi Goreng,Makanan,1,28000,QRIS
+2026-08-07 08:48:59,INV-202608-0275,Online,Siti Aminah,Croissant,Makanan,2,20000,QRIS
+2026-08-07 08:48:59,INV-202608-0275,Online,Siti Aminah,Ayam Geprek,Makanan,1,27000,QRIS
+2026-03-14 16:57:12,INV-202603-0276,Online,Kartika Putri,Lemon Tea,Minuman,1,15000,QRIS
+2026-03-14 16:57:12,INV-202603-0276,Online,Kartika Putri,Kentang Goreng,Makanan,1,18000,QRIS
+2026-03-14 16:57:12,INV-202603-0276,Online,Kartika Putri,Brownies,Snack,3,22000,QRIS
+2026-07-02 18:27:17,INV-202607-0277,Online,Lukman Hakim,Cappuccino,Minuman,3,28000,QRIS
+2026-07-02 18:27:17,INV-202607-0277,Online,Lukman Hakim,Puding Cokelat,Dessert,3,16000,QRIS
+2026-07-02 18:27:17,INV-202607-0277,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-07-02 18:27:17,INV-202607-0277,Online,Lukman Hakim,Americano,Minuman,2,18000,QRIS
+2026-03-09 18:40:04,INV-202603-0278,Online,Zaki Abdullah,Donat,Snack,3,12000,Cash
+2026-02-24 20:35:16,INV-202602-0279,Offline,Siti Aminah,Es Teh Manis,Minuman,1,10000,QRIS
+2026-02-24 20:35:16,INV-202602-0279,Offline,Siti Aminah,Mie Goreng,Makanan,2,25000,QRIS
+2026-01-24 12:32:00,INV-202601-0280,Online,Wahyu Saputra,Lemon Tea,Minuman,2,15000,Transfer
+2026-01-24 12:32:00,INV-202601-0280,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,Transfer
+2026-08-12 21:47:46,INV-202608-0281,Offline,Putri Maharani,Donat,Snack,3,12000,Cash
+2026-08-12 21:47:46,INV-202608-0281,Offline,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-08-12 21:47:46,INV-202608-0281,Offline,Putri Maharani,Kentang Goreng,Makanan,2,18000,Cash
+2026-08-12 21:47:46,INV-202608-0281,Offline,Putri Maharani,Donat,Snack,1,12000,Cash
+2026-05-14 16:17:53,INV-202605-0282,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-05-14 16:17:53,INV-202605-0282,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-08-21 11:25:22,INV-202608-0283,Online,Lukman Hakim,Brownies,Snack,1,22000,QRIS
+2026-02-28 08:41:17,INV-202602-0284,Online,Gita Permata,Brownies,Snack,3,22000,Cash
+2026-07-04 09:43:30,INV-202607-0285,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-07-04 09:43:30,INV-202607-0285,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-07-04 09:43:30,INV-202607-0285,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-07-04 09:43:30,INV-202607-0285,Online,Putri Maharani,Lemon Tea,Minuman,4,15000,Cash
+2026-06-03 21:40:01,INV-202606-0286,Offline,Zaki Abdullah,Donat,Snack,3,12000,E-Wallet
+2026-02-13 11:26:38,INV-202602-0287,Offline,Eko Wijaya,Nasi Goreng,Makanan,4,28000,E-Wallet
+2026-02-13 11:26:38,INV-202602-0287,Offline,Eko Wijaya,Kopi Susu,Minuman,2,25000,E-Wallet
+2026-01-18 11:24:08,INV-202601-0288,Online,Dewi Lestari,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-18 11:24:08,INV-202601-0288,Online,Dewi Lestari,Croissant,Makanan,2,20000,QRIS
+2026-01-18 11:24:08,INV-202601-0288,Online,Dewi Lestari,Es Teh Manis,Minuman,3,10000,QRIS
+2026-01-18 11:24:08,INV-202601-0288,Online,Dewi Lestari,Croissant,Makanan,3,20000,QRIS
+2026-07-18 17:27:33,INV-202607-0289,Online,Nanda Pratama,Matcha Latte,Minuman,1,32000,Cash
+2026-07-18 17:27:33,INV-202607-0289,Online,Nanda Pratama,Donat,Snack,1,12000,Cash
+2026-07-18 17:27:33,INV-202607-0289,Online,Nanda Pratama,Es Teh Manis,Minuman,3,10000,Cash
+2026-07-18 17:27:33,INV-202607-0289,Online,Nanda Pratama,Matcha Latte,Minuman,1,32000,Cash
+2026-08-13 14:16:12,INV-202608-0290,Offline,Ani Pratiwi,Kopi Susu,Minuman,2,25000,QRIS
+2026-06-26 19:26:23,INV-202606-0291,Online,Dewi Lestari,Croissant,Makanan,3,20000,QRIS
+2026-06-26 19:26:23,INV-202606-0291,Online,Dewi Lestari,Mie Goreng,Makanan,1,25000,QRIS
+2026-06-26 19:26:23,INV-202606-0291,Online,Dewi Lestari,Donat,Snack,3,12000,QRIS
+2026-05-04 10:35:35,INV-202605-0292,Online,Putri Maharani,Donat,Snack,3,12000,QRIS
+2026-05-04 10:35:35,INV-202605-0292,Online,Putri Maharani,Es Teh Manis,Minuman,4,10000,QRIS
+2026-05-04 10:35:35,INV-202605-0292,Online,Putri Maharani,Cookies,Snack,1,15000,QRIS
+2026-05-11 12:21:51,INV-202605-0293,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-01-24 19:30:59,INV-202601-0294,Online,Umi Kalsum,Es Teh Manis,Minuman,4,10000,Cash
+2026-01-24 19:30:59,INV-202601-0294,Online,Umi Kalsum,Mie Goreng,Makanan,1,25000,Cash
+2026-06-17 14:45:38,INV-202606-0295,Offline,Budi Santoso,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-06-17 14:45:38,INV-202606-0295,Offline,Budi Santoso,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-06-17 14:45:38,INV-202606-0295,Offline,Budi Santoso,Roti Bakar,Makanan,4,15500,E-Wallet
+2026-06-17 14:45:38,INV-202606-0295,Offline,Budi Santoso,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-03-12 19:22:42,INV-202603-0296,Online,Maya Anggraini,Americano,Minuman,4,18000,Cash
+2026-05-21 11:53:35,INV-202605-0297,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,Transfer
+2026-05-21 11:53:35,INV-202605-0297,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-05-21 11:53:35,INV-202605-0297,Online,Taufik Hidayat,Nasi Goreng,Makanan,2,28000,Transfer
+2026-05-09 11:07:51,INV-202605-0298,Offline,Rizky Ramadhan,Donat,Snack,2,12000,E-Wallet
+2026-05-09 11:07:51,INV-202605-0298,Offline,Rizky Ramadhan,Roti Bakar,Makanan,3,15500,E-Wallet
+2026-05-09 11:07:51,INV-202605-0298,Offline,Rizky Ramadhan,Cookies,Snack,3,15000,E-Wallet
+2026-05-04 09:04:24,INV-202605-0299,Offline,Vina Oktaviani,Brownies,Snack,2,22000,Cash
+2026-05-04 09:04:24,INV-202605-0299,Offline,Vina Oktaviani,Kopi Susu,Minuman,1,25000,Cash
+2026-03-15 09:43:47,INV-202603-0300,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Transfer
+2026-03-15 09:43:47,INV-202603-0300,Online,Kartika Putri,Nasi Goreng,Makanan,1,28000,Transfer
+2026-03-15 09:43:47,INV-202603-0300,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Transfer
+2026-03-15 09:43:47,INV-202603-0300,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Transfer
+2026-08-02 11:39:22,INV-202608-0301,Offline,Eko Wijaya,Puding Cokelat,Dessert,2,16000,Cash
+2026-07-15 19:02:54,INV-202607-0302,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-07-15 19:02:54,INV-202607-0302,Online,Putri Maharani,Nasi Goreng,Makanan,2,28000,QRIS
+2026-07-15 19:02:54,INV-202607-0302,Online,Putri Maharani,Donat,Snack,2,12000,QRIS
+2026-04-11 19:49:11,INV-202604-0303,Offline,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-11 19:49:11,INV-202604-0303,Offline,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-11 19:49:11,INV-202604-0303,Offline,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-11 19:49:11,INV-202604-0303,Offline,Oki Setiawan,Cappuccino,Minuman,4,28000,QRIS
+2026-03-29 12:31:27,INV-202603-0304,Online,Gita Permata,Nasi Goreng,Makanan,3,28000,QRIS
+2026-03-29 12:31:27,INV-202603-0304,Online,Gita Permata,Kopi Susu,Minuman,2,25000,QRIS
+2026-03-29 12:31:27,INV-202603-0304,Online,Gita Permata,Roti Bakar,Makanan,3,15500,QRIS
+2026-05-23 13:24:12,INV-202605-0305,Offline,Eko Wijaya,Cappuccino,Minuman,1,28000,QRIS
+2026-05-23 13:24:12,INV-202605-0305,Offline,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-05-23 13:24:12,INV-202605-0305,Offline,Eko Wijaya,Ayam Geprek,Makanan,1,27000,QRIS
+2026-05-23 13:24:12,INV-202605-0305,Offline,Eko Wijaya,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-11 08:52:16,INV-202602-0306,Offline,Putri Maharani,Donat,Snack,1,12000,Cash
+2026-02-11 08:52:16,INV-202602-0306,Offline,Putri Maharani,Nasi Goreng,Makanan,3,28000,Cash
+2026-02-11 08:52:16,INV-202602-0306,Offline,Putri Maharani,Donat,Snack,4,12000,Cash
+2026-02-20 15:41:41,INV-202602-0307,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-02-20 15:41:41,INV-202602-0307,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-02-20 15:41:41,INV-202602-0307,Online,Siti Aminah,Es Teh Manis,Minuman,2,10000,QRIS
+2026-02-07 20:40:51,INV-202602-0308,Online,Kartika Putri,Americano,Minuman,2,18000,QRIS
+2026-02-07 20:40:51,INV-202602-0308,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-02-07 20:40:51,INV-202602-0308,Online,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-02-07 20:40:51,INV-202602-0308,Online,Kartika Putri,Nasi Goreng,Makanan,3,28000,QRIS
+2026-08-29 12:37:33,INV-202608-0309,Online,Oki Setiawan,Es Teh Manis,Minuman,2,10000,Cash
+2026-08-29 18:47:05,INV-202608-0310,Online,Gita Permata,Puding Cokelat,Dessert,2,16000,Cash
+2026-01-07 18:33:48,INV-202601-0311,Online,Citra Dewi,Donat,Snack,1,12000,QRIS
+2026-03-05 18:28:40,INV-202603-0312,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,E-Wallet
+2026-03-25 19:29:55,INV-202603-0313,Offline,Siti Aminah,Cappuccino,Minuman,2,28000,QRIS
+2026-03-25 19:29:55,INV-202603-0313,Offline,Siti Aminah,Cookies,Snack,2,15000,QRIS
+2026-05-25 13:40:40,INV-202605-0314,Online,Siti Aminah,Cookies,Snack,1,15000,QRIS
+2026-05-25 13:40:40,INV-202605-0314,Online,Siti Aminah,Cookies,Snack,1,15000,QRIS
+2026-01-01 14:48:54,INV-202601-0315,Online,Eko Wijaya,Puding Cokelat,Dessert,4,16000,QRIS
+2026-05-03 11:49:27,INV-202605-0316,Online,Joko Susilo,Brownies,Snack,2,22000,QRIS
+2026-05-03 11:49:27,INV-202605-0316,Online,Joko Susilo,Nasi Goreng,Makanan,3,28000,QRIS
+2026-05-03 11:49:27,INV-202605-0316,Online,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-01-21 13:15:33,INV-202601-0317,Offline,Umi Kalsum,Nasi Goreng,Makanan,1,28000,QRIS
+2026-01-21 13:15:33,INV-202601-0317,Offline,Umi Kalsum,Kentang Goreng,Makanan,1,18000,QRIS
+2026-01-21 13:15:33,INV-202601-0317,Offline,Umi Kalsum,Mie Goreng,Makanan,1,25000,QRIS
+2026-06-29 16:12:20,INV-202606-0318,Online,Ani Pratiwi,Es Teh Manis,Minuman,1,10000,Transfer
+2026-02-02 18:46:00,INV-202602-0319,Online,Hadi Kusuma,Kentang Goreng,Makanan,4,18000,Cash
+2026-02-02 18:46:00,INV-202602-0319,Online,Hadi Kusuma,Puding Cokelat,Dessert,1,16000,Cash
+2026-07-22 08:05:53,INV-202607-0320,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-04 11:24:53,INV-202608-0321,Online,Ani Pratiwi,Kopi Susu,Minuman,1,25000,QRIS
+2026-08-04 11:24:53,INV-202608-0321,Online,Ani Pratiwi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-25 14:13:30,INV-202601-0322,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-01-25 14:13:30,INV-202601-0322,Online,Maya Anggraini,Es Teh Manis,Minuman,3,10000,QRIS
+2026-01-25 14:13:30,INV-202601-0322,Online,Maya Anggraini,Croissant,Makanan,3,20000,QRIS
+2026-02-25 21:15:40,INV-202602-0323,Online,Nanda Pratama,Donat,Snack,2,12000,Cash
+2026-02-25 21:15:40,INV-202602-0323,Online,Nanda Pratama,Kopi Susu,Minuman,1,25000,Cash
+2026-02-25 21:15:40,INV-202602-0323,Online,Nanda Pratama,Puding Cokelat,Dessert,3,16000,Cash
+2026-03-05 10:05:43,INV-202603-0324,Online,Umi Kalsum,Es Teh Manis,Minuman,1,10000,Transfer
+2026-05-18 19:08:31,INV-202605-0325,Online,Hadi Kusuma,Cookies,Snack,2,15000,QRIS
+2026-05-18 19:08:31,INV-202605-0325,Online,Hadi Kusuma,Kopi Susu,Minuman,1,25000,QRIS
+2026-05-18 19:08:31,INV-202605-0325,Online,Hadi Kusuma,Kentang Goreng,Makanan,1,18000,QRIS
+2026-06-30 13:18:34,INV-202606-0326,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-06-30 13:18:34,INV-202606-0326,Online,Yuni Astuti,Roti Bakar,Makanan,3,15500,QRIS
+2026-06-30 13:18:34,INV-202606-0326,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,QRIS
+2026-04-27 07:40:32,INV-202604-0327,Offline,Maya Anggraini,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-04-27 07:40:32,INV-202604-0327,Offline,Maya Anggraini,Croissant,Makanan,2,20000,E-Wallet
+2026-04-27 07:40:32,INV-202604-0327,Offline,Maya Anggraini,Donat,Snack,3,12000,E-Wallet
+2026-02-09 16:20:26,INV-202602-0328,Online,Vina Oktaviani,Americano,Minuman,1,18000,Cash
+2026-01-09 10:31:12,INV-202601-0329,Online,Dewi Lestari,Nasi Goreng,Makanan,2,28000,QRIS
+2026-01-09 10:31:12,INV-202601-0329,Online,Dewi Lestari,Americano,Minuman,4,18000,QRIS
+2026-01-09 10:31:12,INV-202601-0329,Online,Dewi Lestari,Americano,Minuman,3,18000,QRIS
+2026-01-09 10:31:12,INV-202601-0329,Online,Dewi Lestari,Americano,Minuman,1,18000,QRIS
+2026-06-13 08:35:47,INV-202606-0330,Offline,Nanda Pratama,Nasi Goreng,Makanan,2,28000,QRIS
+2026-07-07 08:19:04,INV-202607-0331,Offline,Gita Permata,Kopi Susu,Minuman,2,25000,Cash
+2026-07-07 08:19:04,INV-202607-0331,Offline,Gita Permata,Kopi Susu,Minuman,4,25000,Cash
+2026-05-23 18:26:47,INV-202605-0332,Offline,Dewi Lestari,Brownies,Snack,1,22000,QRIS
+2026-05-23 18:26:47,INV-202605-0332,Offline,Dewi Lestari,Cappuccino,Minuman,4,28000,QRIS
+2026-05-23 18:26:47,INV-202605-0332,Offline,Dewi Lestari,Donat,Snack,1,12000,QRIS
+2026-05-23 18:26:47,INV-202605-0332,Offline,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-03-22 15:20:54,INV-202603-0333,Online,Lukman Hakim,Croissant,Makanan,1,20000,QRIS
+2026-03-22 15:20:54,INV-202603-0333,Online,Lukman Hakim,Lemon Tea,Minuman,1,15000,QRIS
+2026-03-22 15:20:54,INV-202603-0333,Online,Lukman Hakim,Nasi Goreng,Makanan,4,28000,QRIS
+2026-01-01 18:18:38,INV-202601-0334,Online,Ani Pratiwi,Es Teh Manis,Minuman,3,10000,Transfer
+2026-01-01 18:18:38,INV-202601-0334,Online,Ani Pratiwi,Kopi Susu,Minuman,4,25000,Transfer
+2026-01-01 18:18:38,INV-202601-0334,Online,Ani Pratiwi,Kentang Goreng,Makanan,2,18000,Transfer
+2026-05-27 20:09:06,INV-202605-0335,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,Cash
+2026-05-27 20:09:06,INV-202605-0335,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,Cash
+2026-05-27 20:09:06,INV-202605-0335,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,Cash
+2026-03-25 19:11:31,INV-202603-0336,Offline,Yuni Astuti,Mie Goreng,Makanan,1,25000,E-Wallet
+2026-07-26 15:05:49,INV-202607-0337,Offline,Budi Santoso,Roti Bakar,Makanan,1,15500,QRIS
+2026-07-26 15:05:49,INV-202607-0337,Offline,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-07-26 15:05:49,INV-202607-0337,Offline,Budi Santoso,Kopi Susu,Minuman,1,25000,QRIS
+2026-07-26 15:05:49,INV-202607-0337,Offline,Budi Santoso,Donat,Snack,2,12000,QRIS
+2026-03-25 14:14:09,INV-202603-0338,Online,Budi Santoso,Americano,Minuman,1,18000,Transfer
+2026-03-25 14:14:09,INV-202603-0338,Online,Budi Santoso,Es Teh Manis,Minuman,2,10000,Transfer
+2026-03-25 14:14:09,INV-202603-0338,Online,Budi Santoso,Lemon Tea,Minuman,2,15000,Transfer
+2026-03-25 14:14:09,INV-202603-0338,Online,Budi Santoso,Roti Bakar,Makanan,1,15500,Transfer
+2026-04-13 14:49:44,INV-202604-0339,Offline,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-04-13 14:49:44,INV-202604-0339,Offline,Eko Wijaya,Roti Bakar,Makanan,1,15500,QRIS
+2026-04-21 12:59:36,INV-202604-0340,Online,Citra Dewi,Es Teh Manis,Minuman,4,10000,QRIS
+2026-04-21 12:59:36,INV-202604-0340,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-04-21 12:59:36,INV-202604-0340,Online,Citra Dewi,Cappuccino,Minuman,4,28000,QRIS
+2026-04-24 16:28:02,INV-202604-0341,Online,Hadi Kusuma,Croissant,Makanan,1,20000,QRIS
+2026-06-08 20:55:53,INV-202606-0342,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-02-23 18:13:13,INV-202602-0343,Online,Siti Aminah,Lemon Tea,Minuman,1,15000,Cash
+2026-02-23 18:13:13,INV-202602-0343,Online,Siti Aminah,Kopi Susu,Minuman,1,25000,Cash
+2026-02-23 18:13:13,INV-202602-0343,Online,Siti Aminah,Croissant,Makanan,3,20000,Cash
+2026-02-23 18:13:13,INV-202602-0343,Online,Siti Aminah,Cookies,Snack,2,15000,Cash
+2026-01-14 13:00:04,INV-202601-0344,Online,Maya Anggraini,Kopi Susu,Minuman,2,25000,QRIS
+2026-01-14 13:00:04,INV-202601-0344,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-01-14 13:00:04,INV-202601-0344,Online,Maya Anggraini,Croissant,Makanan,3,20000,QRIS
+2026-05-05 20:34:05,INV-202605-0345,Online,Fajar Nugroho,Croissant,Makanan,1,20000,Transfer
+2026-04-11 18:01:22,INV-202604-0346,Online,Wahyu Saputra,Nasi Goreng,Makanan,3,28000,QRIS
+2026-04-11 18:01:22,INV-202604-0346,Online,Wahyu Saputra,Nasi Goreng,Makanan,3,28000,QRIS
+2026-07-28 22:35:17,INV-202607-0347,Online,Hadi Kusuma,Kentang Goreng,Makanan,2,18000,E-Wallet
+2026-07-28 22:35:17,INV-202607-0347,Online,Hadi Kusuma,Ayam Geprek,Makanan,2,27000,E-Wallet
+2026-02-28 13:36:09,INV-202602-0348,Offline,Nanda Pratama,Es Teh Manis,Minuman,3,10000,Transfer
+2026-02-28 13:36:09,INV-202602-0348,Offline,Nanda Pratama,Es Teh Manis,Minuman,1,10000,Transfer
+2026-02-28 13:36:09,INV-202602-0348,Offline,Nanda Pratama,Croissant,Makanan,2,20000,Transfer
+2026-05-15 20:27:58,INV-202605-0349,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,QRIS
+2026-05-15 20:27:58,INV-202605-0349,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-08-14 21:26:19,INV-202608-0350,Offline,Oki Setiawan,Es Teh Manis,Minuman,2,10000,E-Wallet
+2026-08-14 21:26:19,INV-202608-0350,Offline,Oki Setiawan,Es Teh Manis,Minuman,2,10000,E-Wallet
+2026-08-14 21:26:19,INV-202608-0350,Offline,Oki Setiawan,Cappuccino,Minuman,2,28000,E-Wallet
+2026-03-01 17:22:05,INV-202603-0351,Offline,Yuni Astuti,Kentang Goreng,Makanan,1,18000,Cash
+2026-03-01 17:22:05,INV-202603-0351,Offline,Yuni Astuti,Roti Bakar,Makanan,3,15500,Cash
+2026-03-01 17:22:05,INV-202603-0351,Offline,Yuni Astuti,Roti Bakar,Makanan,1,15500,Cash
+2026-03-01 17:22:05,INV-202603-0351,Offline,Yuni Astuti,Roti Bakar,Makanan,1,15500,Cash
+2026-04-16 11:42:12,INV-202604-0352,Online,Gita Permata,Puding Cokelat,Dessert,2,16000,Transfer
+2026-04-16 11:42:12,INV-202604-0352,Online,Gita Permata,Cookies,Snack,3,15000,Transfer
+2026-04-16 11:42:12,INV-202604-0352,Online,Gita Permata,Brownies,Snack,2,22000,Transfer
+2026-04-16 11:42:12,INV-202604-0352,Online,Gita Permata,Kopi Susu,Minuman,1,25000,Transfer
+2026-08-29 18:38:34,INV-202608-0353,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-08-13 08:15:33,INV-202608-0354,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-08-13 08:15:33,INV-202608-0354,Online,Siti Aminah,Croissant,Makanan,1,20000,QRIS
+2026-08-13 08:15:33,INV-202608-0354,Online,Siti Aminah,Cookies,Snack,2,15000,QRIS
+2026-08-13 08:15:33,INV-202608-0354,Online,Siti Aminah,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-13 20:29:53,INV-202605-0355,Online,Vina Oktaviani,Ayam Geprek,Makanan,4,27000,QRIS
+2026-06-28 14:25:26,INV-202606-0356,Online,Kartika Putri,Americano,Minuman,2,18000,Cash
+2026-06-28 14:25:26,INV-202606-0356,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-01-30 18:40:23,INV-202601-0357,Online,Citra Dewi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-01-30 18:40:23,INV-202601-0357,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-06-18 19:10:55,INV-202606-0358,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,QRIS
+2026-06-18 19:10:55,INV-202606-0358,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-06-18 19:10:55,INV-202606-0358,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-06-18 19:10:55,INV-202606-0358,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-05-20 19:38:56,INV-202605-0359,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-05-20 19:38:56,INV-202605-0359,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-05-20 19:38:56,INV-202605-0359,Online,Putri Maharani,Donat,Snack,2,12000,QRIS
+2026-05-20 19:38:56,INV-202605-0359,Online,Putri Maharani,Croissant,Makanan,1,20000,QRIS
+2026-08-07 08:36:53,INV-202608-0360,Online,Umi Kalsum,Kentang Goreng,Makanan,1,18000,Transfer
+2026-03-14 16:44:44,INV-202603-0361,Online,Umi Kalsum,Kentang Goreng,Makanan,3,18000,QRIS
+2026-03-14 16:44:44,INV-202603-0361,Online,Umi Kalsum,Americano,Minuman,3,18000,QRIS
+2026-03-14 16:44:44,INV-202603-0361,Online,Umi Kalsum,Ayam Geprek,Makanan,3,27000,QRIS
+2026-03-14 16:44:44,INV-202603-0361,Online,Umi Kalsum,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-01 09:44:55,INV-202605-0362,Online,Indah Sari,Matcha Latte,Minuman,4,32000,QRIS
+2026-05-01 09:44:55,INV-202605-0362,Online,Indah Sari,Roti Bakar,Makanan,2,15500,QRIS
+2026-01-23 13:44:38,INV-202601-0363,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-01-23 13:44:38,INV-202601-0363,Online,Yuni Astuti,Puding Cokelat,Dessert,1,16000,QRIS
+2026-01-23 13:44:38,INV-202601-0363,Online,Yuni Astuti,Roti Bakar,Makanan,2,15500,QRIS
+2026-07-01 11:12:00,INV-202607-0364,Online,Dewi Lestari,Croissant,Makanan,3,20000,QRIS
+2026-04-17 13:21:22,INV-202604-0365,Offline,Siti Aminah,Nasi Goreng,Makanan,1,28000,Cash
+2026-04-17 13:21:22,INV-202604-0365,Offline,Siti Aminah,Mie Goreng,Makanan,2,25000,Cash
+2026-07-16 07:43:21,INV-202607-0366,Online,Kartika Putri,Croissant,Makanan,1,20000,QRIS
+2026-03-28 20:30:58,INV-202603-0367,Offline,Putri Maharani,Donat,Snack,3,12000,QRIS
+2026-03-28 20:30:58,INV-202603-0367,Offline,Putri Maharani,Ayam Geprek,Makanan,1,27000,QRIS
+2026-03-28 20:30:58,INV-202603-0367,Offline,Putri Maharani,Donat,Snack,2,12000,QRIS
+2026-03-28 20:30:58,INV-202603-0367,Offline,Putri Maharani,Matcha Latte,Minuman,1,32000,QRIS
+2026-05-18 07:36:43,INV-202605-0368,Offline,Kartika Putri,Cappuccino,Minuman,2,28000,E-Wallet
+2026-05-18 07:36:43,INV-202605-0368,Offline,Kartika Putri,Cappuccino,Minuman,3,28000,E-Wallet
+2026-05-18 07:36:43,INV-202605-0368,Offline,Kartika Putri,Cappuccino,Minuman,2,28000,E-Wallet
+2026-04-10 10:07:55,INV-202604-0369,Offline,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-03-02 12:53:19,INV-202603-0370,Online,Gita Permata,Croissant,Makanan,3,20000,Cash
+2026-03-02 12:53:19,INV-202603-0370,Online,Gita Permata,Cookies,Snack,1,15000,Cash
+2026-03-02 12:53:19,INV-202603-0370,Online,Gita Permata,Kopi Susu,Minuman,1,25000,Cash
+2026-05-04 18:33:19,INV-202605-0371,Online,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-05-04 18:33:19,INV-202605-0371,Online,Kartika Putri,Cappuccino,Minuman,4,28000,E-Wallet
+2026-06-25 19:55:05,INV-202606-0372,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-06-25 19:55:05,INV-202606-0372,Online,Kartika Putri,Croissant,Makanan,2,20000,Cash
+2026-06-25 19:55:05,INV-202606-0372,Online,Kartika Putri,Cappuccino,Minuman,3,28000,Cash
+2026-06-21 09:09:10,INV-202606-0373,Online,Indah Sari,Es Teh Manis,Minuman,2,10000,Transfer
+2026-03-11 09:45:51,INV-202603-0374,Online,Joko Susilo,Ayam Geprek,Makanan,3,27000,Cash
+2026-03-11 09:45:51,INV-202603-0374,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,Cash
+2026-03-11 09:45:51,INV-202603-0374,Online,Joko Susilo,Donat,Snack,1,12000,Cash
+2026-01-23 13:11:45,INV-202601-0375,Offline,Umi Kalsum,Mie Goreng,Makanan,2,25000,QRIS
+2026-01-23 13:11:45,INV-202601-0375,Offline,Umi Kalsum,Kentang Goreng,Makanan,1,18000,QRIS
+2026-01-23 13:11:45,INV-202601-0375,Offline,Umi Kalsum,Americano,Minuman,3,18000,QRIS
+2026-01-23 13:11:45,INV-202601-0375,Offline,Umi Kalsum,Cookies,Snack,2,15000,QRIS
+2026-01-25 13:43:41,INV-202601-0376,Offline,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-01-25 13:43:41,INV-202601-0376,Offline,Yuni Astuti,Donat,Snack,4,12000,QRIS
+2026-03-26 19:56:20,INV-202603-0377,Online,Oki Setiawan,Cappuccino,Minuman,3,28000,Cash
+2026-03-14 18:38:36,INV-202603-0378,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-05-17 13:37:26,INV-202605-0379,Online,Hadi Kusuma,Kentang Goreng,Makanan,2,18000,QRIS
+2026-05-17 13:37:26,INV-202605-0379,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-05-17 13:37:26,INV-202605-0379,Online,Hadi Kusuma,Brownies,Snack,2,22000,QRIS
+2026-05-17 13:37:26,INV-202605-0379,Online,Hadi Kusuma,Ayam Geprek,Makanan,1,27000,QRIS
+2026-08-27 18:53:31,INV-202608-0380,Online,Dewi Lestari,Cappuccino,Minuman,1,28000,QRIS
+2026-04-14 08:06:43,INV-202604-0381,Offline,Umi Kalsum,Matcha Latte,Minuman,1,32000,QRIS
+2026-04-14 08:06:43,INV-202604-0381,Offline,Umi Kalsum,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-14 08:06:43,INV-202604-0381,Offline,Umi Kalsum,Kopi Susu,Minuman,2,25000,QRIS
+2026-04-14 08:06:43,INV-202604-0381,Offline,Umi Kalsum,Lemon Tea,Minuman,1,15000,QRIS
+2026-02-22 17:20:19,INV-202602-0382,Offline,Taufik Hidayat,Kentang Goreng,Makanan,1,18000,QRIS
+2026-02-22 17:20:19,INV-202602-0382,Offline,Taufik Hidayat,Kopi Susu,Minuman,3,25000,QRIS
+2026-02-22 17:20:19,INV-202602-0382,Offline,Taufik Hidayat,Donat,Snack,4,12000,QRIS
+2026-02-22 17:20:19,INV-202602-0382,Offline,Taufik Hidayat,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-24 19:22:07,INV-202605-0383,Offline,Joko Susilo,Donat,Snack,1,12000,Cash
+2026-05-24 19:22:07,INV-202605-0383,Offline,Joko Susilo,Donat,Snack,1,12000,Cash
+2026-05-24 19:22:07,INV-202605-0383,Offline,Joko Susilo,Brownies,Snack,4,22000,Cash
+2026-05-24 19:22:07,INV-202605-0383,Offline,Joko Susilo,Nasi Goreng,Makanan,3,28000,Cash
+2026-02-09 11:55:42,INV-202602-0384,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,Cash
+2026-02-04 09:41:51,INV-202602-0385,Offline,Nanda Pratama,Cookies,Snack,2,15000,E-Wallet
+2026-02-04 09:41:51,INV-202602-0385,Offline,Nanda Pratama,Matcha Latte,Minuman,3,32000,E-Wallet
+2026-02-04 09:41:51,INV-202602-0385,Offline,Nanda Pratama,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-02-04 09:41:51,INV-202602-0385,Offline,Nanda Pratama,Es Teh Manis,Minuman,2,10000,E-Wallet
+2026-04-16 20:36:23,INV-202604-0386,Offline,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-16 20:36:23,INV-202604-0386,Offline,Budi Santoso,Americano,Minuman,1,18000,QRIS
+2026-04-16 20:36:23,INV-202604-0386,Offline,Budi Santoso,Es Teh Manis,Minuman,3,10000,QRIS
+2026-01-23 11:40:47,INV-202601-0387,Offline,Wahyu Saputra,Ayam Geprek,Makanan,2,27000,Cash
+2026-01-23 11:40:47,INV-202601-0387,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-01-23 11:40:47,INV-202601-0387,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-07-24 11:10:02,INV-202607-0388,Offline,Yuni Astuti,Roti Bakar,Makanan,3,15500,QRIS
+2026-07-24 11:10:02,INV-202607-0388,Offline,Yuni Astuti,Matcha Latte,Minuman,2,32000,QRIS
+2026-07-24 11:10:02,INV-202607-0388,Offline,Yuni Astuti,Mie Goreng,Makanan,1,25000,QRIS
+2026-01-22 09:04:54,INV-202601-0389,Online,Indah Sari,Kopi Susu,Minuman,2,25000,QRIS
+2026-01-22 09:04:54,INV-202601-0389,Online,Indah Sari,Cappuccino,Minuman,1,28000,QRIS
+2026-01-22 09:04:54,INV-202601-0389,Online,Indah Sari,Lemon Tea,Minuman,1,15000,QRIS
+2026-07-20 18:31:11,INV-202607-0390,Offline,Rizky Ramadhan,Lemon Tea,Minuman,3,15000,QRIS
+2026-07-12 22:49:24,INV-202607-0391,Online,Hadi Kusuma,Ayam Geprek,Makanan,2,27000,QRIS
+2026-07-12 22:49:24,INV-202607-0391,Online,Hadi Kusuma,Matcha Latte,Minuman,3,32000,QRIS
+2026-01-30 08:29:25,INV-202601-0392,Online,Putri Maharani,Donat,Snack,2,12000,QRIS
+2026-01-30 08:29:25,INV-202601-0392,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-03-15 20:28:24,INV-202603-0393,Online,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-04-21 16:41:54,INV-202604-0394,Online,Indah Sari,Roti Bakar,Makanan,1,15500,Cash
+2026-07-17 17:15:46,INV-202607-0395,Online,Wahyu Saputra,Cappuccino,Minuman,1,28000,Cash
+2026-07-17 17:15:46,INV-202607-0395,Online,Wahyu Saputra,Mie Goreng,Makanan,1,25000,Cash
+2026-07-17 17:15:46,INV-202607-0395,Online,Wahyu Saputra,Americano,Minuman,1,18000,Cash
+2026-04-25 12:46:18,INV-202604-0396,Online,Indah Sari,Roti Bakar,Makanan,2,15500,Cash
+2026-08-02 11:38:40,INV-202608-0397,Offline,Dewi Lestari,Croissant,Makanan,3,20000,Cash
+2026-08-02 11:38:40,INV-202608-0397,Offline,Dewi Lestari,Cappuccino,Minuman,2,28000,Cash
+2026-03-06 11:42:59,INV-202603-0398,Online,Citra Dewi,Ayam Geprek,Makanan,1,27000,Transfer
+2026-03-06 11:42:59,INV-202603-0398,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,Transfer
+2026-03-06 11:42:59,INV-202603-0398,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,Transfer
+2026-07-28 11:28:04,INV-202607-0399,Offline,Putri Maharani,Donat,Snack,1,12000,Cash
+2026-07-28 11:28:04,INV-202607-0399,Offline,Putri Maharani,Donat,Snack,1,12000,Cash
+2026-07-28 11:28:04,INV-202607-0399,Offline,Putri Maharani,Nasi Goreng,Makanan,2,28000,Cash
+2026-07-28 11:28:04,INV-202607-0399,Offline,Putri Maharani,Nasi Goreng,Makanan,1,28000,Cash
+2026-04-25 07:31:09,INV-202604-0400,Online,Vina Oktaviani,Ayam Geprek,Makanan,3,27000,Transfer
+2026-04-25 07:31:09,INV-202604-0400,Online,Vina Oktaviani,Kopi Susu,Minuman,3,25000,Transfer
+2026-04-25 07:31:09,INV-202604-0400,Online,Vina Oktaviani,Puding Cokelat,Dessert,3,16000,Transfer
+2026-04-25 07:31:09,INV-202604-0400,Online,Vina Oktaviani,Kopi Susu,Minuman,2,25000,Transfer
+2026-01-01 12:44:52,INV-202601-0401,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-01-01 12:44:52,INV-202601-0401,Online,Putri Maharani,Nasi Goreng,Makanan,1,28000,QRIS
+2026-01-01 12:44:52,INV-202601-0401,Online,Putri Maharani,Donat,Snack,3,12000,QRIS
+2026-06-15 10:35:02,INV-202606-0402,Online,Maya Anggraini,Kentang Goreng,Makanan,2,18000,QRIS
+2026-06-15 10:35:02,INV-202606-0402,Online,Maya Anggraini,Croissant,Makanan,2,20000,QRIS
+2026-06-15 10:35:02,INV-202606-0402,Online,Maya Anggraini,Lemon Tea,Minuman,1,15000,QRIS
+2026-06-15 10:35:02,INV-202606-0402,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-05-19 17:31:34,INV-202605-0403,Offline,Oki Setiawan,Es Teh Manis,Minuman,4,10000,Cash
+2026-05-19 17:31:34,INV-202605-0403,Offline,Oki Setiawan,Es Teh Manis,Minuman,3,10000,Cash
+2026-05-19 17:31:34,INV-202605-0403,Offline,Oki Setiawan,Cookies,Snack,2,15000,Cash
+2026-07-09 15:59:04,INV-202607-0404,Offline,Budi Santoso,Roti Bakar,Makanan,1,15500,QRIS
+2026-06-16 09:11:40,INV-202606-0405,Offline,Budi Santoso,Roti Bakar,Makanan,3,15500,E-Wallet
+2026-01-17 19:06:07,INV-202601-0406,Online,Putri Maharani,Brownies,Snack,1,22000,QRIS
+2026-08-02 22:43:25,INV-202608-0407,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-08-02 22:43:25,INV-202608-0407,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-02-06 18:10:44,INV-202602-0408,Online,Lukman Hakim,Lemon Tea,Minuman,2,15000,QRIS
+2026-07-19 10:56:31,INV-202607-0409,Online,Citra Dewi,Mie Goreng,Makanan,1,25000,Cash
+2026-07-26 19:30:44,INV-202607-0410,Online,Eko Wijaya,Kopi Susu,Minuman,2,25000,QRIS
+2026-07-26 19:30:44,INV-202607-0410,Online,Eko Wijaya,Matcha Latte,Minuman,3,32000,QRIS
+2026-07-26 19:30:44,INV-202607-0410,Online,Eko Wijaya,Puding Cokelat,Dessert,1,16000,QRIS
+2026-07-26 19:30:44,INV-202607-0410,Online,Eko Wijaya,Americano,Minuman,1,18000,QRIS
+2026-03-02 10:33:06,INV-202603-0411,Online,Umi Kalsum,Es Teh Manis,Minuman,1,10000,QRIS
+2026-03-02 10:33:06,INV-202603-0411,Online,Umi Kalsum,Nasi Goreng,Makanan,1,28000,QRIS
+2026-02-08 17:58:30,INV-202602-0412,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-04-22 11:39:51,INV-202604-0413,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-22 11:39:51,INV-202604-0413,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-24 15:20:26,INV-202604-0414,Offline,Gita Permata,Ayam Geprek,Makanan,2,27000,E-Wallet
+2026-04-24 15:20:26,INV-202604-0414,Offline,Gita Permata,Kopi Susu,Minuman,3,25000,E-Wallet
+2026-04-07 20:04:30,INV-202604-0415,Online,Taufik Hidayat,Mie Goreng,Makanan,1,25000,E-Wallet
+2026-04-07 20:04:30,INV-202604-0415,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-06-11 12:17:12,INV-202606-0416,Online,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-04-28 13:48:21,INV-202604-0417,Offline,Hadi Kusuma,Roti Bakar,Makanan,1,15500,QRIS
+2026-04-28 13:48:21,INV-202604-0417,Offline,Hadi Kusuma,Ayam Geprek,Makanan,4,27000,QRIS
+2026-06-01 13:29:17,INV-202606-0418,Offline,Ani Pratiwi,Kopi Susu,Minuman,3,25000,QRIS
+2026-06-01 13:29:17,INV-202606-0418,Offline,Ani Pratiwi,Lemon Tea,Minuman,3,15000,QRIS
+2026-04-17 21:02:30,INV-202604-0419,Offline,Zaki Abdullah,Donat,Snack,4,12000,Cash
+2026-04-17 21:02:30,INV-202604-0419,Offline,Zaki Abdullah,Donat,Snack,1,12000,Cash
+2026-04-17 21:02:30,INV-202604-0419,Offline,Zaki Abdullah,Donat,Snack,1,12000,Cash
+2026-04-17 21:02:30,INV-202604-0419,Offline,Zaki Abdullah,Brownies,Snack,2,22000,Cash
+2026-01-24 07:42:19,INV-202601-0420,Offline,Fajar Nugroho,Cookies,Snack,3,15000,E-Wallet
+2026-08-12 18:11:50,INV-202608-0421,Online,Lukman Hakim,Americano,Minuman,1,18000,QRIS
+2026-06-26 12:02:18,INV-202606-0422,Offline,Nanda Pratama,Americano,Minuman,2,18000,QRIS
+2026-06-26 12:02:18,INV-202606-0422,Offline,Nanda Pratama,Ayam Geprek,Makanan,1,27000,QRIS
+2026-08-31 20:23:56,INV-202608-0423,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-06-30 08:45:49,INV-202606-0424,Online,Gita Permata,Croissant,Makanan,3,20000,QRIS
+2026-07-14 11:22:57,INV-202607-0425,Online,Indah Sari,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-09 14:07:30,INV-202605-0426,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-05-09 14:07:30,INV-202605-0426,Online,Yuni Astuti,Americano,Minuman,1,18000,E-Wallet
+2026-05-09 14:07:30,INV-202605-0426,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,E-Wallet
+2026-01-20 09:17:07,INV-202601-0427,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,Cash
+2026-01-20 09:17:07,INV-202601-0427,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,Cash
+2026-07-08 17:18:12,INV-202607-0428,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-08 17:18:12,INV-202607-0428,Online,Citra Dewi,Ayam Geprek,Makanan,2,27000,QRIS
+2026-07-08 17:18:12,INV-202607-0428,Online,Citra Dewi,Es Teh Manis,Minuman,3,10000,QRIS
+2026-03-20 10:16:14,INV-202603-0429,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-02-12 16:10:45,INV-202602-0430,Online,Siti Aminah,Es Teh Manis,Minuman,2,10000,Transfer
+2026-02-12 16:10:45,INV-202602-0430,Online,Siti Aminah,Cookies,Snack,1,15000,Transfer
+2026-04-05 10:35:45,INV-202604-0431,Online,Budi Santoso,Roti Bakar,Makanan,4,15500,Transfer
+2026-04-05 10:35:45,INV-202604-0431,Online,Budi Santoso,Roti Bakar,Makanan,1,15500,Transfer
+2026-05-08 18:29:59,INV-202605-0432,Online,Kartika Putri,Mie Goreng,Makanan,3,25000,Transfer
+2026-05-08 18:29:59,INV-202605-0432,Online,Kartika Putri,Cappuccino,Minuman,2,28000,Transfer
+2026-05-08 18:29:59,INV-202605-0432,Online,Kartika Putri,Lemon Tea,Minuman,4,15000,Transfer
+2026-03-28 17:46:30,INV-202603-0433,Online,Budi Santoso,Roti Bakar,Makanan,2,15500,QRIS
+2026-03-28 17:46:30,INV-202603-0433,Online,Budi Santoso,Roti Bakar,Makanan,1,15500,QRIS
+2026-03-28 17:46:30,INV-202603-0433,Online,Budi Santoso,Roti Bakar,Makanan,4,15500,QRIS
+2026-03-13 10:05:34,INV-202603-0434,Online,Oki Setiawan,Cappuccino,Minuman,1,28000,Transfer
+2026-03-13 10:05:34,INV-202603-0434,Online,Oki Setiawan,Matcha Latte,Minuman,1,32000,Transfer
+2026-03-13 10:05:34,INV-202603-0434,Online,Oki Setiawan,Kentang Goreng,Makanan,1,18000,Transfer
+2026-03-13 10:05:34,INV-202603-0434,Online,Oki Setiawan,Cappuccino,Minuman,1,28000,Transfer
+2026-04-25 20:05:13,INV-202604-0435,Offline,Zaki Abdullah,Mie Goreng,Makanan,1,25000,QRIS
+2026-04-25 20:05:13,INV-202604-0435,Offline,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-04-25 20:05:13,INV-202604-0435,Offline,Zaki Abdullah,Brownies,Snack,4,22000,QRIS
+2026-04-25 20:05:13,INV-202604-0435,Offline,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-03-27 08:37:48,INV-202603-0436,Online,Maya Anggraini,Croissant,Makanan,1,20000,QRIS
+2026-03-27 08:37:48,INV-202603-0436,Online,Maya Anggraini,Lemon Tea,Minuman,1,15000,QRIS
+2026-03-27 08:37:48,INV-202603-0436,Online,Maya Anggraini,Croissant,Makanan,3,20000,QRIS
+2026-03-19 19:19:31,INV-202603-0437,Offline,Siti Aminah,Cookies,Snack,4,15000,Cash
+2026-08-02 16:07:41,INV-202608-0438,Offline,Wahyu Saputra,Roti Bakar,Makanan,2,15500,QRIS
+2026-08-02 16:07:41,INV-202608-0438,Offline,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-08-02 16:07:41,INV-202608-0438,Offline,Wahyu Saputra,Mie Goreng,Makanan,3,25000,QRIS
+2026-08-02 16:07:41,INV-202608-0438,Offline,Wahyu Saputra,Kentang Goreng,Makanan,2,18000,QRIS
+2026-05-02 21:52:07,INV-202605-0439,Online,Lukman Hakim,Brownies,Snack,1,22000,QRIS
+2026-05-02 21:52:07,INV-202605-0439,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-05-02 21:52:07,INV-202605-0439,Online,Lukman Hakim,Lemon Tea,Minuman,1,15000,QRIS
+2026-06-12 20:22:03,INV-202606-0440,Online,Joko Susilo,Brownies,Snack,1,22000,QRIS
+2026-01-25 16:10:34,INV-202601-0441,Offline,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-01-25 16:10:34,INV-202601-0441,Offline,Kartika Putri,Cappuccino,Minuman,1,28000,E-Wallet
+2026-01-25 16:10:34,INV-202601-0441,Offline,Kartika Putri,Kopi Susu,Minuman,3,25000,E-Wallet
+2026-04-16 12:58:10,INV-202604-0442,Online,Dewi Lestari,Es Teh Manis,Minuman,1,10000,QRIS
+2026-04-16 12:58:10,INV-202604-0442,Online,Dewi Lestari,Americano,Minuman,1,18000,QRIS
+2026-01-05 13:19:44,INV-202601-0443,Online,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-01-05 13:19:44,INV-202601-0443,Online,Lukman Hakim,Brownies,Snack,1,22000,QRIS
+2026-01-05 13:19:44,INV-202601-0443,Online,Lukman Hakim,Lemon Tea,Minuman,1,15000,QRIS
+2026-02-03 21:27:44,INV-202602-0444,Online,Dewi Lestari,Americano,Minuman,1,18000,QRIS
+2026-02-03 21:27:44,INV-202602-0444,Online,Dewi Lestari,Croissant,Makanan,1,20000,QRIS
+2026-02-03 21:27:44,INV-202602-0444,Online,Dewi Lestari,Americano,Minuman,1,18000,QRIS
+2026-02-03 21:27:44,INV-202602-0444,Online,Dewi Lestari,Mie Goreng,Makanan,1,25000,QRIS
+2026-02-01 20:13:37,INV-202602-0445,Online,Gita Permata,Kopi Susu,Minuman,4,25000,QRIS
+2026-03-31 12:54:32,INV-202603-0446,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-07-03 10:18:10,INV-202607-0447,Online,Siti Aminah,Puding Cokelat,Dessert,1,16000,QRIS
+2026-07-03 10:18:10,INV-202607-0447,Online,Siti Aminah,Croissant,Makanan,2,20000,QRIS
+2026-01-28 10:22:24,INV-202601-0448,Online,Nanda Pratama,Ayam Geprek,Makanan,1,27000,Cash
+2026-01-29 14:31:48,INV-202601-0449,Offline,Lukman Hakim,Cappuccino,Minuman,1,28000,QRIS
+2026-03-14 13:47:19,INV-202603-0450,Offline,Wahyu Saputra,Mie Goreng,Makanan,1,25000,QRIS
+2026-03-14 13:47:19,INV-202603-0450,Offline,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-03-14 13:47:19,INV-202603-0450,Offline,Wahyu Saputra,Puding Cokelat,Dessert,1,16000,QRIS
+2026-03-14 13:47:19,INV-202603-0450,Offline,Wahyu Saputra,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-23 14:43:05,INV-202604-0451,Online,Dewi Lestari,Cappuccino,Minuman,1,28000,QRIS
+2026-02-20 12:38:54,INV-202602-0452,Online,Maya Anggraini,Croissant,Makanan,1,20000,E-Wallet
+2026-02-20 12:38:54,INV-202602-0452,Online,Maya Anggraini,Donat,Snack,1,12000,E-Wallet
+2026-02-20 12:38:54,INV-202602-0452,Online,Maya Anggraini,Croissant,Makanan,1,20000,E-Wallet
+2026-02-20 12:38:54,INV-202602-0452,Online,Maya Anggraini,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-03-01 16:08:01,INV-202603-0453,Offline,Dewi Lestari,Cappuccino,Minuman,3,28000,E-Wallet
+2026-03-01 16:08:01,INV-202603-0453,Offline,Dewi Lestari,Croissant,Makanan,2,20000,E-Wallet
+2026-03-01 16:08:01,INV-202603-0453,Offline,Dewi Lestari,Mie Goreng,Makanan,2,25000,E-Wallet
+2026-03-01 16:08:01,INV-202603-0453,Offline,Dewi Lestari,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-04-30 10:42:31,INV-202604-0454,Online,Putri Maharani,Matcha Latte,Minuman,4,32000,QRIS
+2026-08-14 20:24:28,INV-202608-0455,Offline,Kartika Putri,Cappuccino,Minuman,3,28000,QRIS
+2026-02-12 14:08:19,INV-202602-0456,Online,Yuni Astuti,Puding Cokelat,Dessert,2,16000,QRIS
+2026-02-12 14:08:19,INV-202602-0456,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-02-12 14:08:19,INV-202602-0456,Online,Yuni Astuti,Roti Bakar,Makanan,4,15500,QRIS
+2026-02-12 14:08:19,INV-202602-0456,Online,Yuni Astuti,Roti Bakar,Makanan,1,15500,QRIS
+2026-01-08 15:08:53,INV-202601-0457,Online,Lukman Hakim,Ayam Geprek,Makanan,1,27000,QRIS
+2026-04-20 12:22:26,INV-202604-0458,Online,Lukman Hakim,Americano,Minuman,3,18000,Cash
+2026-04-20 12:22:26,INV-202604-0458,Online,Lukman Hakim,Americano,Minuman,1,18000,Cash
+2026-02-13 07:20:02,INV-202602-0459,Online,Oki Setiawan,Cappuccino,Minuman,3,28000,QRIS
+2026-02-13 07:20:02,INV-202602-0459,Online,Oki Setiawan,Ayam Geprek,Makanan,1,27000,QRIS
+2026-02-13 07:20:02,INV-202602-0459,Online,Oki Setiawan,Cappuccino,Minuman,2,28000,QRIS
+2026-02-13 07:20:02,INV-202602-0459,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-09 19:42:21,INV-202605-0460,Online,Fajar Nugroho,Croissant,Makanan,3,20000,QRIS
+2026-05-09 19:42:21,INV-202605-0460,Online,Fajar Nugroho,Croissant,Makanan,2,20000,QRIS
+2026-05-09 19:42:21,INV-202605-0460,Online,Fajar Nugroho,Croissant,Makanan,4,20000,QRIS
+2026-05-09 19:42:21,INV-202605-0460,Online,Fajar Nugroho,Croissant,Makanan,2,20000,QRIS
+2026-05-29 09:21:17,INV-202605-0461,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-05-29 09:21:17,INV-202605-0461,Online,Citra Dewi,Mie Goreng,Makanan,1,25000,QRIS
+2026-05-29 09:21:17,INV-202605-0461,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-05-29 09:21:17,INV-202605-0461,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-15 14:56:01,INV-202607-0462,Offline,Vina Oktaviani,Ayam Geprek,Makanan,2,27000,E-Wallet
+2026-07-15 14:56:01,INV-202607-0462,Offline,Vina Oktaviani,Nasi Goreng,Makanan,1,28000,E-Wallet
+2026-07-15 14:56:01,INV-202607-0462,Offline,Vina Oktaviani,Brownies,Snack,1,22000,E-Wallet
+2026-07-15 14:56:01,INV-202607-0462,Offline,Vina Oktaviani,Matcha Latte,Minuman,1,32000,E-Wallet
+2026-06-25 18:54:27,INV-202606-0463,Online,Nanda Pratama,Brownies,Snack,1,22000,E-Wallet
+2026-03-15 17:16:43,INV-202603-0464,Online,Umi Kalsum,Kentang Goreng,Makanan,1,18000,Cash
+2026-03-15 17:16:43,INV-202603-0464,Online,Umi Kalsum,Mie Goreng,Makanan,2,25000,Cash
+2026-04-22 13:57:02,INV-202604-0465,Online,Gita Permata,Nasi Goreng,Makanan,4,28000,Cash
+2026-04-22 13:57:02,INV-202604-0465,Online,Gita Permata,Cappuccino,Minuman,1,28000,Cash
+2026-04-22 13:57:02,INV-202604-0465,Online,Gita Permata,Matcha Latte,Minuman,1,32000,Cash
+2026-08-09 20:20:38,INV-202608-0466,Offline,Joko Susilo,Americano,Minuman,2,18000,E-Wallet
+2026-08-09 20:20:38,INV-202608-0466,Offline,Joko Susilo,Brownies,Snack,1,22000,E-Wallet
+2026-08-09 20:20:38,INV-202608-0466,Offline,Joko Susilo,Roti Bakar,Makanan,2,15500,E-Wallet
+2026-08-09 20:20:38,INV-202608-0466,Offline,Joko Susilo,Brownies,Snack,2,22000,E-Wallet
+2026-07-18 20:16:31,INV-202607-0467,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,Cash
+2026-07-18 20:16:31,INV-202607-0467,Online,Citra Dewi,Roti Bakar,Makanan,1,15500,Cash
+2026-07-18 20:16:31,INV-202607-0467,Online,Citra Dewi,Croissant,Makanan,4,20000,Cash
+2026-04-23 13:55:37,INV-202604-0468,Online,Budi Santoso,Es Teh Manis,Minuman,1,10000,QRIS
+2026-03-05 21:56:50,INV-202603-0469,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-03-05 21:56:50,INV-202603-0469,Online,Eko Wijaya,Matcha Latte,Minuman,1,32000,QRIS
+2026-03-05 21:56:50,INV-202603-0469,Online,Eko Wijaya,Roti Bakar,Makanan,2,15500,QRIS
+2026-06-29 12:51:43,INV-202606-0470,Online,Dewi Lestari,Mie Goreng,Makanan,3,25000,Cash
+2026-06-29 12:51:43,INV-202606-0470,Online,Dewi Lestari,Nasi Goreng,Makanan,2,28000,Cash
+2026-06-29 12:51:43,INV-202606-0470,Online,Dewi Lestari,Americano,Minuman,3,18000,Cash
+2026-06-29 12:51:43,INV-202606-0470,Online,Dewi Lestari,Americano,Minuman,3,18000,Cash
+2026-04-15 19:17:55,INV-202604-0471,Offline,Citra Dewi,Ayam Geprek,Makanan,1,27000,Transfer
+2026-04-15 19:17:55,INV-202604-0471,Offline,Citra Dewi,Es Teh Manis,Minuman,2,10000,Transfer
+2026-04-15 19:17:55,INV-202604-0471,Offline,Citra Dewi,Nasi Goreng,Makanan,2,28000,Transfer
+2026-04-15 19:17:55,INV-202604-0471,Offline,Citra Dewi,Es Teh Manis,Minuman,1,10000,Transfer
+2026-06-27 08:03:41,INV-202606-0472,Online,Vina Oktaviani,Americano,Minuman,2,18000,QRIS
+2026-06-27 08:03:41,INV-202606-0472,Online,Vina Oktaviani,Ayam Geprek,Makanan,1,27000,QRIS
+2026-03-05 14:49:53,INV-202603-0473,Offline,Vina Oktaviani,Ayam Geprek,Makanan,3,27000,E-Wallet
+2026-03-05 14:49:53,INV-202603-0473,Offline,Vina Oktaviani,Ayam Geprek,Makanan,1,27000,E-Wallet
+2026-03-05 14:49:53,INV-202603-0473,Offline,Vina Oktaviani,Americano,Minuman,1,18000,E-Wallet
+2026-03-05 14:49:53,INV-202603-0473,Offline,Vina Oktaviani,Ayam Geprek,Makanan,1,27000,E-Wallet
+2026-08-13 12:53:56,INV-202608-0474,Online,Taufik Hidayat,Cookies,Snack,1,15000,Transfer
+2026-08-13 12:53:56,INV-202608-0474,Online,Taufik Hidayat,Mie Goreng,Makanan,2,25000,Transfer
+2026-06-03 11:05:23,INV-202606-0475,Offline,Fajar Nugroho,Cookies,Snack,1,15000,Cash
+2026-06-03 11:05:23,INV-202606-0475,Offline,Fajar Nugroho,Puding Cokelat,Dessert,1,16000,Cash
+2026-06-03 11:05:23,INV-202606-0475,Offline,Fajar Nugroho,Croissant,Makanan,1,20000,Cash
+2026-06-03 11:05:23,INV-202606-0475,Offline,Fajar Nugroho,Croissant,Makanan,3,20000,Cash
+2026-06-03 10:52:18,INV-202606-0476,Online,Zaki Abdullah,Kopi Susu,Minuman,2,25000,QRIS
+2026-06-03 10:52:18,INV-202606-0476,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-06-03 10:52:18,INV-202606-0476,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-06-03 10:52:18,INV-202606-0476,Online,Zaki Abdullah,Kentang Goreng,Makanan,1,18000,QRIS
+2026-08-12 12:44:25,INV-202608-0477,Online,Wahyu Saputra,Nasi Goreng,Makanan,4,28000,QRIS
+2026-08-12 12:44:25,INV-202608-0477,Online,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-08-12 12:44:25,INV-202608-0477,Online,Wahyu Saputra,Mie Goreng,Makanan,4,25000,QRIS
+2026-08-12 12:44:25,INV-202608-0477,Online,Wahyu Saputra,Mie Goreng,Makanan,2,25000,QRIS
+2026-07-11 19:00:16,INV-202607-0478,Online,Rizky Ramadhan,Lemon Tea,Minuman,4,15000,QRIS
+2026-07-11 19:00:16,INV-202607-0478,Online,Rizky Ramadhan,Matcha Latte,Minuman,3,32000,QRIS
+2026-07-11 19:00:16,INV-202607-0478,Online,Rizky Ramadhan,Nasi Goreng,Makanan,1,28000,QRIS
+2026-07-11 19:00:16,INV-202607-0478,Online,Rizky Ramadhan,Cookies,Snack,1,15000,QRIS
+2026-05-16 13:16:07,INV-202605-0479,Online,Kartika Putri,Brownies,Snack,2,22000,Cash
+2026-05-16 13:16:07,INV-202605-0479,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-05-16 13:16:07,INV-202605-0479,Online,Kartika Putri,Nasi Goreng,Makanan,1,28000,Cash
+2026-07-08 22:48:09,INV-202607-0480,Offline,Siti Aminah,Es Teh Manis,Minuman,1,10000,QRIS
+2026-07-08 22:48:09,INV-202607-0480,Offline,Siti Aminah,Es Teh Manis,Minuman,4,10000,QRIS
+2026-07-08 22:48:09,INV-202607-0480,Offline,Siti Aminah,Cookies,Snack,4,15000,QRIS
+2026-07-08 22:48:09,INV-202607-0480,Offline,Siti Aminah,Cookies,Snack,1,15000,QRIS
+2026-04-02 22:35:31,INV-202604-0481,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-04-02 22:35:31,INV-202604-0481,Online,Oki Setiawan,Cappuccino,Minuman,1,28000,E-Wallet
+2026-05-11 19:36:57,INV-202605-0482,Online,Wahyu Saputra,Mie Goreng,Makanan,1,25000,QRIS
+2026-01-20 11:31:43,INV-202601-0483,Offline,Dewi Lestari,Croissant,Makanan,4,20000,Cash
+2026-01-28 19:09:01,INV-202601-0484,Online,Citra Dewi,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-28 19:09:01,INV-202601-0484,Online,Citra Dewi,Kopi Susu,Minuman,2,25000,QRIS
+2026-01-28 19:09:01,INV-202601-0484,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,QRIS
+2026-01-28 19:09:01,INV-202601-0484,Online,Citra Dewi,Cookies,Snack,4,15000,QRIS
+2026-05-26 09:55:03,INV-202605-0485,Online,Vina Oktaviani,Ayam Geprek,Makanan,1,27000,QRIS
+2026-04-13 11:15:49,INV-202604-0486,Online,Maya Anggraini,Croissant,Makanan,1,20000,E-Wallet
+2026-04-13 11:15:49,INV-202604-0486,Online,Maya Anggraini,Croissant,Makanan,1,20000,E-Wallet
+2026-04-21 18:58:19,INV-202604-0487,Online,Wahyu Saputra,Croissant,Makanan,1,20000,QRIS
+2026-08-15 12:17:36,INV-202608-0488,Online,Umi Kalsum,Brownies,Snack,4,22000,QRIS
+2026-08-15 12:17:36,INV-202608-0488,Online,Umi Kalsum,Americano,Minuman,2,18000,QRIS
+2026-08-15 12:17:36,INV-202608-0488,Online,Umi Kalsum,Mie Goreng,Makanan,2,25000,QRIS
+2026-07-02 10:31:33,INV-202607-0489,Online,Vina Oktaviani,Kopi Susu,Minuman,1,25000,Cash
+2026-07-02 10:31:33,INV-202607-0489,Online,Vina Oktaviani,Americano,Minuman,1,18000,Cash
+2026-07-02 10:31:33,INV-202607-0489,Online,Vina Oktaviani,Mie Goreng,Makanan,1,25000,Cash
+2026-07-02 10:31:33,INV-202607-0489,Online,Vina Oktaviani,Brownies,Snack,1,22000,Cash
+2026-01-28 14:26:06,INV-202601-0490,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,QRIS
+2026-01-28 14:26:06,INV-202601-0490,Online,Oki Setiawan,Kopi Susu,Minuman,1,25000,QRIS
+2026-01-28 14:26:06,INV-202601-0490,Online,Oki Setiawan,Cappuccino,Minuman,1,28000,QRIS
+2026-01-22 13:45:19,INV-202601-0491,Online,Kartika Putri,Nasi Goreng,Makanan,3,28000,QRIS
+2026-01-22 13:45:19,INV-202601-0491,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-01-22 13:45:19,INV-202601-0491,Online,Kartika Putri,Cappuccino,Minuman,2,28000,QRIS
+2026-01-22 13:45:19,INV-202601-0491,Online,Kartika Putri,Nasi Goreng,Makanan,1,28000,QRIS
+2026-01-30 07:41:30,INV-202601-0492,Online,Oki Setiawan,Cappuccino,Minuman,1,28000,E-Wallet
+2026-01-30 07:41:30,INV-202601-0492,Online,Oki Setiawan,Donat,Snack,3,12000,E-Wallet
+2026-01-30 07:41:30,INV-202601-0492,Online,Oki Setiawan,Americano,Minuman,2,18000,E-Wallet
+2026-01-30 07:41:30,INV-202601-0492,Online,Oki Setiawan,Es Teh Manis,Minuman,1,10000,E-Wallet
+2026-01-07 10:41:09,INV-202601-0493,Online,Vina Oktaviani,Kopi Susu,Minuman,1,25000,E-Wallet
+2026-01-07 10:41:09,INV-202601-0493,Online,Vina Oktaviani,Kopi Susu,Minuman,1,25000,E-Wallet
+2026-02-09 18:28:31,INV-202602-0494,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-02-09 18:28:31,INV-202602-0494,Online,Putri Maharani,Nasi Goreng,Makanan,3,28000,QRIS
+2026-04-21 21:54:31,INV-202604-0495,Online,Zaki Abdullah,Donat,Snack,2,12000,QRIS
+2026-04-21 21:54:31,INV-202604-0495,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-04-21 21:54:31,INV-202604-0495,Online,Zaki Abdullah,Donat,Snack,1,12000,QRIS
+2026-01-17 11:41:26,INV-202601-0496,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-01-17 11:41:26,INV-202601-0496,Online,Putri Maharani,Donat,Snack,1,12000,QRIS
+2026-01-17 11:41:26,INV-202601-0496,Online,Putri Maharani,Puding Cokelat,Dessert,1,16000,QRIS
+2026-08-21 17:58:38,INV-202608-0497,Online,Yuni Astuti,Donat,Snack,2,12000,Cash
+2026-08-21 17:58:38,INV-202608-0497,Online,Yuni Astuti,Kentang Goreng,Makanan,1,18000,Cash
+2026-08-21 17:58:38,INV-202608-0497,Online,Yuni Astuti,Cappuccino,Minuman,2,28000,Cash
+2026-06-20 13:11:12,INV-202606-0498,Online,Fajar Nugroho,Puding Cokelat,Dessert,1,16000,Cash
+2026-06-20 13:11:12,INV-202606-0498,Online,Fajar Nugroho,Croissant,Makanan,1,20000,Cash
+2026-06-20 13:11:12,INV-202606-0498,Online,Fajar Nugroho,Kopi Susu,Minuman,3,25000,Cash
+2026-06-20 13:11:12,INV-202606-0498,Online,Fajar Nugroho,Croissant,Makanan,3,20000,Cash
+2026-01-09 19:21:27,INV-202601-0499,Online,Dewi Lestari,Mie Goreng,Makanan,3,25000,Cash
+2026-01-09 19:21:27,INV-202601-0499,Online,Dewi Lestari,Matcha Latte,Minuman,2,32000,Cash
+2026-08-18 10:44:55,INV-202608-0500,Online,Rizky Ramadhan,Cookies,Snack,3,15000,Cash
+2026-08-04 18:06:50,INV-202608-0501,Online,Umi Kalsum,Matcha Latte,Minuman,2,32000,E-Wallet
+2026-02-12 16:55:13,INV-202602-0502,Online,Lukman Hakim,Puding Cokelat,Dessert,1,16000,QRIS
+2026-02-12 16:55:13,INV-202602-0502,Online,Lukman Hakim,Es Teh Manis,Minuman,1,10000,QRIS
+2026-02-12 16:55:13,INV-202602-0502,Online,Lukman Hakim,Cappuccino,Minuman,4,28000,QRIS
+2026-02-12 16:55:13,INV-202602-0502,Online,Lukman Hakim,Brownies,Snack,3,22000,QRIS
+2026-01-02 11:51:30,INV-202601-0503,Online,Kartika Putri,Cappuccino,Minuman,3,28000,Cash
+2026-01-02 11:51:30,INV-202601-0503,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-01-02 11:51:30,INV-202601-0503,Online,Kartika Putri,Cappuccino,Minuman,1,28000,Cash
+2026-08-24 13:29:54,INV-202608-0504,Offline,Rizky Ramadhan,Cookies,Snack,2,15000,QRIS
+2026-05-13 21:05:21,INV-202605-0505,Online,Kartika Putri,Cappuccino,Minuman,1,28000,QRIS
+2026-05-13 21:05:21,INV-202605-0505,Online,Kartika Putri,Lemon Tea,Minuman,3,15000,QRIS
+2026-05-13 21:05:21,INV-202605-0505,Online,Kartika Putri,Matcha Latte,Minuman,2,32000,QRIS
+2026-05-13 21:05:21,INV-202605-0505,Online,Kartika Putri,Mie Goreng,Makanan,3,25000,QRIS
+2026-07-04 18:58:22,INV-202607-0506,Offline,Ani Pratiwi,Cookies,Snack,2,15000,E-Wallet
+2026-07-04 18:58:22,INV-202607-0506,Offline,Ani Pratiwi,Cookies,Snack,3,15000,E-Wallet
+2026-07-20 17:49:12,INV-202607-0507,Online,Joko Susilo,Lemon Tea,Minuman,2,15000,QRIS
+2026-07-20 17:49:12,INV-202607-0507,Online,Joko Susilo,Brownies,Snack,3,22000,QRIS
+2026-07-20 17:49:12,INV-202607-0507,Online,Joko Susilo,Nasi Goreng,Makanan,1,28000,QRIS
+2026-07-20 17:49:12,INV-202607-0507,Online,Joko Susilo,Donat,Snack,1,12000,QRIS
+2026-07-23 14:16:15,INV-202607-0508,Offline,Joko Susilo,Kentang Goreng,Makanan,1,18000,Transfer
+2026-05-10 12:03:48,INV-202605-0509,Offline,Vina Oktaviani,Americano,Minuman,3,18000,QRIS
+2026-05-29 15:57:40,INV-202605-0510,Online,Wahyu Saputra,Mie Goreng,Makanan,3,25000,QRIS
+2026-05-29 15:57:40,INV-202605-0510,Online,Wahyu Saputra,Roti Bakar,Makanan,1,15500,QRIS
+2026-05-29 15:57:40,INV-202605-0510,Online,Wahyu Saputra,Mie Goreng,Makanan,1,25000,QRIS
+2026-07-02 13:26:05,INV-202607-0511,Online,Citra Dewi,Es Teh Manis,Minuman,2,10000,E-Wallet
+2026-07-02 13:26:05,INV-202607-0511,Online,Citra Dewi,Es Teh Manis,Minuman,4,10000,E-Wallet
+2026-07-02 13:26:05,INV-202607-0511,Online,Citra Dewi,Donat,Snack,2,12000,E-Wallet
+2026-07-02 13:26:05,INV-202607-0511,Online,Citra Dewi,Puding Cokelat,Dessert,4,16000,E-Wallet
+2026-07-07 21:52:10,INV-202607-0512,Online,Eko Wijaya,Kopi Susu,Minuman,4,25000,QRIS
+2026-07-07 21:52:10,INV-202607-0512,Online,Eko Wijaya,Cookies,Snack,1,15000,QRIS
+2026-07-07 21:52:10,INV-202607-0512,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-07-07 21:52:10,INV-202607-0512,Online,Eko Wijaya,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-05 15:02:33,INV-202604-0513,Online,Eko Wijaya,Kopi Susu,Minuman,1,25000,QRIS
+2026-04-05 15:02:33,INV-202604-0513,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-04-05 15:02:33,INV-202604-0513,Online,Eko Wijaya,Kopi Susu,Minuman,3,25000,QRIS
+2026-02-25 10:47:31,INV-202602-0514,Online,Ani Pratiwi,Kentang Goreng,Makanan,1,18000,QRIS
+2026-04-26 20:50:24,INV-202604-0515,Offline,Putri Maharani,Cookies,Snack,1,15000,E-Wallet
+2026-04-26 20:50:24,INV-202604-0515,Offline,Putri Maharani,Cookies,Snack,2,15000,E-Wallet
+2026-01-23 19:42:39,INV-202601-0516,Online,Nanda Pratama,Matcha Latte,Minuman,2,32000,E-Wallet
+2026-01-23 19:42:39,INV-202601-0516,Online,Nanda Pratama,Americano,Minuman,3,18000,E-Wallet
+2026-01-23 19:42:39,INV-202601-0516,Online,Nanda Pratama,Kopi Susu,Minuman,2,25000,E-Wallet
+2026-05-24 17:41:35,INV-202605-0517,Online,Citra Dewi,Croissant,Makanan,3,20000,QRIS
+2026-05-09 20:07:42,INV-202605-0518,Online,Siti Aminah,Croissant,Makanan,1,20000,Cash
+2026-05-09 20:07:42,INV-202605-0518,Online,Siti Aminah,Cookies,Snack,2,15000,Cash
+2026-03-24 12:02:31,INV-202603-0519,Online,Ani Pratiwi,Ayam Geprek,Makanan,1,27000,Cash
+2026-01-24 09:06:34,INV-202601-0520,Online,Fajar Nugroho,Croissant,Makanan,2,20000,Cash

@@ -11,6 +11,13 @@ from darts.dataprocessing.transformers import Scaler
 from darts.utils.timeseries_generation import datetime_attribute_timeseries
 from darts.utils.timeseries_generation import holidays_timeseries
 from darts.metrics import mape
+from genbi.ui import render_page as render_genbi
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
 st.set_page_config(layout="wide", page_title="Dashboard Group 15", page_icon="📊")
 st.title("Adashboard By Group 15")
@@ -25,8 +32,38 @@ if "df" not in st.session_state:
     st.session_state.df = None
 if "column_mapping" not in st.session_state:
     st.session_state.column_mapping = {}
+
+def render_nav():
+    with st.sidebar:
+        st.markdown("### Navigation")
+        if st.session_state.df is not None:
+            if st.button("📊 Dashboard", use_container_width=True, key="nav_dashboard"):
+                st.session_state.page = "Dashboard"
+                st.rerun()
+        else:
+            st.caption("The dashboard needs a CSV.")
+        if st.button("✨ Gen BI", use_container_width=True, key="nav_genbi"):
+            if st.session_state.page == "Dashboard" and st.session_state.df is not None:
+                st.session_state.genbi_source = "CSV upload"
+            st.session_state.page = "genbi"
+            st.rerun()
+        if st.button("📤 Upload again", use_container_width=True, key="nav_upload"):
+            st.session_state.page = "upload"
+            st.session_state.df = None
+            st.session_state.genbi_source = "CSV upload"
+            st.session_state.genbi_spec = None
+            st.session_state.genbi_schema = None
+            st.session_state.genbi_schema_key = None
+            st.rerun()
+
 #drop page
 if st.session_state.page == "upload":
+    with st.sidebar:
+        st.markdown("### Navigation")
+        if st.button("✨ Gen BI (OpenSearch)", use_container_width=True, key="upload_genbi"):
+            st.session_state.genbi_source = "OpenSearch"
+            st.session_state.page = "genbi"
+            st.rerun()
     #Drag and drop Feature
     uppath = st.file_uploader("Drop your file please")
     if uppath is None:  
@@ -55,6 +92,7 @@ if st.session_state.page == "upload":
         st.session_state.df=prepro.clean_data(st.session_state.df)
         st.rerun()
 elif st.session_state.page == "Dashboard":
+    render_nav()
     salesVsTime = prepro.prep_sales(st.session_state.df)
     groupByCustomer = prepro.prep_customer(st.session_state.df)
     groupByHour = prepro.prep_grouphour(st.session_state.df)
@@ -68,7 +106,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number+delta",
                     value=salesVsTime['nominal_transaksi'].mean(),
-                    title={"text": "Rata-Rata Pemasukan Harian"},
+                    title={"text": "Average Daily Income"},
                     delta={"reference": salesVsTime['nominal_transaksi'].mean() - (salesVsTime["nominal_transaksi"].iloc[-1] - salesVsTime["nominal_transaksi"].iloc[-2]), "relative": False, "increasing": {"color": "green"}, "decreasing": {"color": "red"}},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
@@ -82,7 +120,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number+delta",
                     value=salesVsTime['banyak_produk'].mean(),
-                    title={"text": "Rata-Rata Produk Harian"},
+                    title={"text": "Average Daily Products"},
                     delta={"reference": salesVsTime['banyak_produk'].mean() - (salesVsTime["banyak_produk"].iloc[-1] - salesVsTime["banyak_produk"].iloc[-2]), "relative": False, "increasing": {"color": "green"}, "decreasing": {"color": "red"}},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
@@ -96,7 +134,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number+delta",
                     value=salesVsTime['banyak_transaksi'].mean(),
-                    title={"text": "Rata-Rata Transaksi Dalam Harian"},
+                    title={"text": "Average Daily Transactions"},
                     delta={"reference": salesVsTime['banyak_transaksi'].mean() - (salesVsTime["banyak_transaksi"].iloc[-1] - salesVsTime["banyak_transaksi"].iloc[-2]), "relative": False, "increasing": {"color": "green"}, "decreasing": {"color": "red"}},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
@@ -108,16 +146,16 @@ elif st.session_state.page == "Dashboard":
         with st.container():
             col1, col2= st.columns(2)
             with col1:
-                fig = px.line(salesVsTime, x="Tanggal & Waktu", y="banyak_transaksi", title="Banyak Transaksi Seiring Waktu")
+                fig = px.line(salesVsTime, x="Tanggal & Waktu", y="banyak_transaksi", title="Transactions Over Time")
                 st.plotly_chart(fig, use_container_width=True)
 
             with col2:
-                fig = px.line(groupByHour, x="Jam", y="Jumlah_produk", title="Rata-rata Banyak Produk yang dipesan dalam Seharian")
+                fig = px.line(groupByHour, x="Jam", y="Jumlah_produk", title="Average Products Ordered Across the Day")
                 st.plotly_chart(fig, use_container_width=True)                
         with st.container():
             col1, col2 = st.columns(2)
             with col1:
-                fig = px.line(salesVsTime, x="Tanggal & Waktu", y="banyak_jenis_produk", title="Banyak Ragam Produk Seiring Waktu")
+                fig = px.line(salesVsTime, x="Tanggal & Waktu", y="banyak_jenis_produk", title="Product Variety Over Time")
                 st.plotly_chart(fig)
             with col2:
                  loaded_model = NBEATSModel.load("forecasting_model20.pth")
@@ -142,9 +180,9 @@ elif st.session_state.page == "Dashboard":
                       line=dict(color='red', dash='dash')
                       ))
                  fig.update_layout(
-                      title='Prediksi Total Penjualan 7 Hari ke Depan',
-                      xaxis_title='Tanggal',
-                      yaxis_title='Total Penjualan'
+                      title='7-Day Sales Forecast',
+                      xaxis_title='Date',
+                      yaxis_title='Total Sales'
                       )
                  st.plotly_chart(fig)
     #Product Dashboard             
@@ -155,24 +193,24 @@ elif st.session_state.page == "Dashboard":
             other_total = groupByProduct.loc[~groupByProduct["Nama Produk"].isin(top_5["Nama Produk"]), "Jumlah_produk"].sum()
             other_row = pd.DataFrame([{"Nama Produk": "Other", "Jumlah_produk": other_total}])
             top_5 = pd.concat([top_5, other_row], ignore_index=True)
-            fig = px.pie(top_5, names="Nama Produk", values="Jumlah_produk", hole=0.4, title="Donut chart Produk")
+            fig = px.pie(top_5, names="Nama Produk", values="Jumlah_produk", hole=0.4, title="Product Donut Chart")
             st.plotly_chart(fig)
         with col22 : 
-            fig = px.line(st.session_state.df, x="Tanggal & Waktu", y="Jumlah Produk", color="Kategori", title="Line Chart dengan Banyak Garis Berdasarkan Kategori")
+            fig = px.line(st.session_state.df, x="Tanggal & Waktu", y="Jumlah Produk", color="Kategori", title="Line Chart by Category")
             st.plotly_chart(fig)
         col31, col32 = st.columns(2)
         with col31 :
-            fig = px.bar(groupByKategori, x="Kategori", y="Total_omset", title="Bar Plot Berdasarkan Kategori", color="Kategori")
+            fig = px.bar(groupByKategori, x="Kategori", y="Total_omset", title="Bar Plot by Category", color="Kategori")
             st.plotly_chart(fig)
         with col32 : 
-            fig = px.scatter(st.session_state.df, x="Jumlah Produk", y="Harga Produk", color="Kategori", title="Scatter Plot Berdasarkan Kategori", size_max=10, symbol="Kategori")
+            fig = px.scatter(st.session_state.df, x="Jumlah Produk", y="Harga Produk", color="Kategori", title="Scatter Plot by Category", size_max=10, symbol="Kategori")
             st.plotly_chart(fig)
     #customer segmentation dashboard
     groupByCustomer = prepro.customer_segmentation(groupByCustomer)
     with st.container() :     
         valueCCount= groupByCustomer["cluster"].value_counts().reset_index()
         valueCCount.columns = ["cluster", "count"]
-        fig = px.bar(valueCCount, x="cluster", y="count", color="cluster", title="Bar Chart Jumlah Produk per Kategori")
+        fig = px.bar(valueCCount, x="cluster", y="count", color="cluster", title="Bar Chart of Products per Category")
         fig.update_layout(
                     width=800,  
                     height=400  
@@ -190,7 +228,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number",
                     value=clusteringmask['totSpen'].mean(),
-                    title={"text": "Rata-Rata Pengeluaran customer"},
+                    title={"text": "Average Customer Spend"},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
                 fig.update_layout(
@@ -203,7 +241,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number",
                     value=clusteringmask['totJum'].mean(),
-                    title={"text": "Rata-Rata Jumlah produk"},
+                    title={"text": "Average Number of Products"},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
                 fig.update_layout(
@@ -216,7 +254,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number",
                     value=clusteringmask['totJenPro'].mean(),
-                    title={"text": "Rata-Rata jumlah jenis produk"},
+                    title={"text": "Average Number of Product Types"},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
                 fig.update_layout(
@@ -229,7 +267,7 @@ elif st.session_state.page == "Dashboard":
                 fig.add_trace(go.Indicator(
                     mode="number",
                     value=clusteringmask['totKat'].mean(),
-                    title={"text": "Rata-Rata jumlah Kategori pesanan"},
+                    title={"text": "Average Number of Categories per Order"},
                     number={"font": {"size": 60, "color": "#1F2A44"}}
                 ))
                 fig.update_layout(
@@ -257,4 +295,7 @@ elif st.session_state.page == "Dashboard":
                     response = client.generate(model=model, prompt=(user_input))
                     st.markdown(response.response)
             st.session_state.messages.append({"role": "assistant", "content": response.response})
+elif st.session_state.page == "genbi":
+    render_nav()
+    render_genbi(st.session_state.df)
 
