@@ -21,7 +21,7 @@ from langgraph.types import Command, Send, interrupt
 from backend import rag
 from backend.chat import config as cfg
 from backend.chat import prompts
-from backend.chat.models import agent_middleware, with_fallback
+from backend.chat.models import agent_middleware, answer_language, with_fallback
 from backend.chat.schemas import Plan, SpecialistOutput, Verdict
 from backend.chat.tools import TOOLS
 
@@ -67,6 +67,7 @@ def text_of(message) -> str:
         elif isinstance(part, dict) and part.get("type", "text") == "text":
             parts.append(str(part.get("text", "")))
     return "".join(parts)
+
 
 
 def last_question(state: MultiTaskState) -> str:
@@ -123,6 +124,17 @@ def planner_messages(state: MultiTaskState) -> list:
     return msgs
 
 
+def with_version(old: dict, new: dict) -> dict:
+    """``new`` carrying ``old`` (and its earlier versions) in ``versions``, but only if the steps changed."""
+    def key(p):
+        return [(s["specialist"], s["task"], s["depends_on"]) for s in p["steps"]]
+
+    earlier = old.get("versions", [])
+    if key(old) == key(new):
+        return {**new, "versions": earlier}
+    return {**new, "versions": [*earlier, {"goal": old["goal"], "steps": old["steps"]}]}
+
+
 def make_planner(model):
     structured = with_fallback(model, Plan)
 
@@ -130,16 +142,19 @@ def make_planner(model):
         question = last_question(state)
         try:
             plan = structured.invoke(planner_messages(state))
-            steps, goal = clean_steps([s.model_dump() for s in plan.steps]), plan.goal[:300]
+            steps, goal, language = clean_steps([s.model_dump() for s in plan.steps]), plan.goal[:300], plan.language.strip()[:30] or answer_language(question)
         except Exception:  # noqa: BLE001 - fall back to one step for the whole question
             kind = "sop" if rag.is_sop_question(question, rag.search(question)) else "bi"
-            steps, goal = clean_steps([{"id": 1, "specialist": kind, "task": question}]), question[:300]
+            steps, goal, language = clean_steps([{"id": 1, "specialist": kind, "task": question}]), question[:300], answer_language(question)
         plan = {
             "goal": goal,
+            "language": language,
             "steps": steps,
             "estimated_cost": f"about {len(steps) + 2} LLM calls",
             "status": "pending_approval",
         }
+        if state.get("feedback") and state.get("plan"):  # a revision of this turn's plan, not a new question
+            plan = with_version(state["plan"], plan)
         return {"plan": plan, "feedback": None}  # clear the note so the next turn does not reuse it
 
     return planner
@@ -158,7 +173,14 @@ def approval(state: MultiTaskState) -> Command[Literal["start_round", "planner",
     decision = interrupt({"type": "plan_approval", "plan": state["plan"]})
     action = decision.get("action")
     if action == "approve":
-        return Command(goto="start_round")
+        steps = decision.get("steps")
+        if not steps:
+            return Command(goto="start_round")
+        # The user edited the plan: renumber and re-check it like a planner plan (a pure transform,
+        # safe to re-run when the node restarts after the interrupt).
+        edited = clean_steps(steps)
+        plan = with_version(state["plan"], {**state["plan"], "steps": edited, "estimated_cost": f"about {len(edited) + 2} LLM calls"})
+        return Command(goto="start_round", update={"plan": plan})
     if action == "revise":
         return Command(goto="planner", update={"feedback": str(decision.get("notes", ""))[:1000]})
     rejected = {**state["plan"], "status": "rejected"}
@@ -189,7 +211,7 @@ def next_wave(state: MultiTaskState):
     if not ready:
         return "synthesizer"
     return [
-        Send(s["specialist"], {"step": s, "round": rnd, "context": {d: latest[d] for d in s["depends_on"] if d in latest}})
+        Send(s["specialist"], {"step": s, "round": rnd, "language": state["plan"].get("language") or answer_language(last_question(state)), "context": {d: latest[d] for d in s["depends_on"] if d in latest}})
         for s in ready
     ]
 
@@ -209,6 +231,8 @@ def make_specialist(name: str, agent, fallback=None):
     def node(payload: dict) -> dict:  # payload comes from Send, not the whole state
         step = payload["step"]
         prompt = step["task"] + format_context(payload["context"])
+        if payload.get("language"):  # specialists never see the chat, so tell them which language to answer in
+            prompt += f"\n\nWrite your whole answer in {payload['language']} (the language of the user question), whatever language the data or tools use."
         request = {"messages": [{"role": "user", "content": prompt}]}
         try:
             try:
@@ -223,6 +247,9 @@ def make_specialist(name: str, agent, fallback=None):
             else:  # model ignored the output format: keep its text rather than lose the work
                 res = {"answer": text_of(out["messages"][-1]), "sources": [], "confidence": 0.3, "status": "partial"}
             res["artifacts"] = artifacts_of(out["messages"])
+            from backend.chat.events import build_steps  # late import: events imports this module
+
+            res["steps"] = build_steps(out["messages"])
         except Exception as exc:  # noqa: BLE001 - a failed specialist is not a failed graph
             res = {"answer": "", "sources": [], "confidence": 0.0, "status": "failed", "artifacts": [], "error": str(exc)[:300]}
         return {"results": [{**res, "step_id": step["id"], "specialist": name, "round": payload["round"]}]}
@@ -242,7 +269,7 @@ def make_synthesizer(model):
             reply = with_fallback(model).invoke(
                 [
                     SystemMessage(prompts.SYNTH_PROMPT),
-                    HumanMessage(f"QUESTION: {last_question(state)}\n\nRESULTS:\n{material(results)}"),
+                    HumanMessage(f"QUESTION: {last_question(state)}\n\nRESULTS:\n{material(results)}\n\nWrite the whole answer in {state["plan"].get("language") or answer_language(last_question(state))} (the language of the QUESTION), whatever language the RESULTS use."),
                 ]
             )
             return {"draft": text_of(reply).strip()}
@@ -299,7 +326,7 @@ def finalize(state: MultiTaskState):
         "plan": state["plan"],
         "verdict": verdict,
         "artifacts": [a for r in results for a in r.get("artifacts", [])],
-        "results": [{"step": r["step_id"], "specialist": r["specialist"], "status": r["status"]} for r in results],
+        "results": [{"step": r["step_id"], "specialist": r["specialist"], "status": r["status"], "steps": r.get("steps", [])} for r in results],
     }
     return {"messages": [AIMessage(text, additional_kwargs=extra)]}
 
@@ -327,9 +354,11 @@ def build_plain_specialists(model) -> dict:
     }
 
 
-def build_multitask(model, specialists: dict | None = None):
-    fallbacks = {} if specialists else build_plain_specialists(model)
-    specialists = specialists or build_specialists(model)
+def build_multitask(model, specialists: dict | None = None, worker=None):
+    """``model`` plans; ``worker`` (default ``model``) runs specialists, synthesizer and verifier."""
+    worker = worker or model
+    fallbacks = {} if specialists else build_plain_specialists(worker)
+    specialists = specialists or build_specialists(worker)
     b = StateGraph(MultiTaskState)
     b.add_node("planner", make_planner(model))
     b.add_node("approval", approval)
@@ -337,8 +366,8 @@ def build_multitask(model, specialists: dict | None = None):
     b.add_node("collect", lambda state: {})  # join point after a wave
     for name in SPECIALISTS:
         b.add_node(name, make_specialist(name, specialists[name], fallbacks.get(name)))
-    b.add_node("synthesizer", make_synthesizer(model))
-    b.add_node("verifier", make_verifier(model))
+    b.add_node("synthesizer", make_synthesizer(worker))
+    b.add_node("verifier", make_verifier(worker))
     b.add_node("prepare_revision", prepare_revision)
     b.add_node("finalize", finalize)
 

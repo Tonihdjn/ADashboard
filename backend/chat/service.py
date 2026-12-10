@@ -15,7 +15,7 @@ from backend.chat.checkpoint import shared_checkpointer
 from backend.chat.config import LIMITS, MODES
 from backend.chat.events import history_turns, stream_events
 from backend.chat.graphs.root import build_root
-from backend.chat.models import get_chat_model, resolve, with_fallback
+from backend.chat.models import get_chat_model, mode_models, resolve, with_fallback
 from backend.chat.schemas import ModeSuggestion
 
 _graphs: dict[tuple[str, str], object] = {}
@@ -25,7 +25,7 @@ _lock = threading.Lock()
 def get_graph(provider: str, model: str):
     with _lock:
         if (provider, model) not in _graphs:
-            _graphs[(provider, model)] = build_root(get_chat_model(provider, model), shared_checkpointer())
+            _graphs[(provider, model)] = build_root(get_chat_model(provider, model), shared_checkpointer(), mode_models(provider))
         return _graphs[(provider, model)]
 
 
@@ -73,7 +73,7 @@ def chat(question: str, mode: str, session_id: str | None, request: dict) -> Ite
     return run()
 
 
-def resume(thread_id: str, action: str, notes: str, request: dict) -> Iterator[dict]:
+def resume(thread_id: str, action: str, notes: str, request: dict, steps: list[dict] | None = None) -> Iterator[dict]:
     """Continue a plan waiting at the approval gate. LookupError (raised now) if none is."""
     if sessions.owner(thread_id) not in (None, request.get("user_id") or "local"):
         raise LookupError("No plan is waiting for approval in this conversation.")
@@ -81,7 +81,7 @@ def resume(thread_id: str, action: str, notes: str, request: dict) -> Iterator[d
     graph = get_graph(config["configurable"]["provider"], config["configurable"]["model"])
     if not graph.get_state(config).next:
         raise LookupError("No plan is waiting for approval in this conversation.")
-    events = stream_events(graph, Command(resume={"action": action, "notes": notes}), config)
+    events = stream_events(graph, Command(resume={"action": action, "notes": notes, **({"steps": steps} if steps else {})}), config)
     return _with_session(events, thread_id)
 
 

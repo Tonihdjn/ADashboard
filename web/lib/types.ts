@@ -148,11 +148,15 @@ export type PlanStep = {
   data_access: string[];
 };
 
+/** A step as edited by the user before approving; depends_on counts steps by position (1-based). */
+export type EditedStep = { specialist: PlanStep["specialist"]; task: string; depends_on: number[] };
+
 export type Plan = {
   goal: string;
   steps: PlanStep[];
   estimated_cost: string;
   status: "pending_approval" | "approved" | "rejected";
+  versions?: { goal: string; steps: PlanStep[] }[]; // earlier versions, only when the plan was revised or edited
 };
 
 export type ReactStep = {
@@ -181,6 +185,6 @@ export type ChatResult = {
   plan?: Plan;
   steps?: ReactStep[];
   artifacts?: ChatArtifact[];
-  results?: { step: number; specialist: string; status: "ok" | "partial" | "failed" }[];
+  results?: { step: number; specialist: string; status: "ok" | "partial" | "failed"; steps?: ReactStep[] }[];
   verdict?: { verdict: "pass" | "revise" | "fail"; issues: string[] };
 };

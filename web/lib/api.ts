@@ -11,6 +11,7 @@ import type {
   PanelResult,
   PublishInput,
   PublishOptions,
+  EditedStep,
   Artifact,
   Spec,
 } from "./types";
@@ -179,6 +180,8 @@ export const api = {
     decision: {
       action: "approve" | "revise" | "reject";
       notes?: string;
+      /** Edited plan steps; only sent with an approval. */
+      steps?: EditedStep[];
       dataset_id?: string | null;
       provider?: string;
       model?: string;

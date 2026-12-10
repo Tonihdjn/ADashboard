@@ -1,4 +1,4 @@
-﻿"""Chatbot graphs (standard, deepdive, multitask) with a scripted chat model."""
+"""Chatbot graphs (standard, deepdive, multitask) with a scripted chat model."""
 import json
 import unittest
 import uuid
@@ -178,6 +178,19 @@ class ChatGraphTests(ChatFixture):
         self.assertEqual({r["status"] for r in done["results"]}, {"ok"})
         self.assertIn("Step 1 (bi): ok", progress)
 
+    def test_approval_with_edited_steps_runs_the_edited_plan(self):
+        _, pending = self.ask("multitask", "compare")
+        edited = [
+            {"id": 1, "specialist": "sop", "task": "only the SOP part", "depends_on": []},
+            {"id": 2, "specialist": "bi", "task": "then the numbers", "depends_on": [1, 2, 9]},  # self and unknown ids are dropped
+        ]
+        _, done = self.run_events(service.resume(pending["session_id"], "approve", "", {"provider": "ollama", "model": "m"}, edited))
+        steps = done["plan"]["steps"]
+        self.assertEqual([(s["id"], s["specialist"], s["depends_on"]) for s in steps], [(1, "sop", []), (2, "bi", [1])])
+        self.assertEqual(steps[0]["task"], "only the SOP part")
+        self.assertEqual(done["plan"]["status"], "approved")
+        self.assertEqual({r["step"] for r in done["results"]}, {1, 2})
+
     def test_reject_runs_no_specialist(self):
         _, pending = self.ask("multitask")
         _, done = self.run_events(service.resume(pending["session_id"], "reject", "", {}))
@@ -255,6 +268,19 @@ class ChatApiTests(ChatFixture):
         # decided: nothing is waiting any more
         self.assertEqual(self.client.post(url, json={"action": "approve"}).status_code, 409)
         self.assertEqual(self.client.post("/api/chat/never-started/resume", json={"action": "approve"}).status_code, 409)
+
+    def test_edited_steps_are_validated_over_http(self):
+        _, pending = self.ask("multitask", "compare")
+        url = f"/api/chat/{pending['session_id']}/resume"
+        too_many = [{"specialist": "bi", "task": f"t{n}"} for n in range(6)]
+        self.assertEqual(self.client.post(url, json={"action": "approve", "steps": too_many}).status_code, 422)
+        self.assertEqual(self.client.post(url, json={"action": "approve", "steps": [{"specialist": "bi", "task": "   "}]}).status_code, 422)
+        self.assertEqual(self.client.post(url, json={"action": "approve", "steps": [{"specialist": "x", "task": "t"}]}).status_code, 422)
+        only_approve = {"action": "reject", "steps": [{"specialist": "bi", "task": "t"}]}
+        self.assertEqual(self.client.post(url, json=only_approve).status_code, 422)
+        edited = {"action": "approve", "provider": "ollama", "model": "m", "steps": [{"specialist": "bi", "task": "just revenue"}]}
+        done = self.client.post(url, json=edited).json()
+        self.assertEqual([s["task"] for s in done["plan"]["steps"]], ["just revenue"])
 
     def test_model_failure_is_a_clean_502(self):
         self.model.handler = lambda messages: (_ for _ in ()).throw(RuntimeError("no api key"))

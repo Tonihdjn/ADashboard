@@ -1,4 +1,4 @@
-﻿"""LLM-backed planner: natural language -> validated dashboard spec.
+"""LLM-backed planner: natural language -> validated dashboard spec.
 
 Gemini is the default provider (``google-genai``); Ollama is supported as an
 optional local provider. Either way, the LLM is treated as an untrusted
@@ -23,9 +23,10 @@ DEFAULT_PROVIDER = "gemini"
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
 DEFAULT_OLLAMA_MODEL = "granite3-dense:2b"
 DEFAULT_OPENAI_MODEL = "gpt-4o-mini"
+DEFAULT_ANTHROPIC_MODEL = "claude-sonnet-4-6"
 # openai2 = the same OpenAI-compatible API with a second key (OPENAI_API_KEY_2), e.g. another
 # Groq account whose quota is still free. OPENAI_BASE_URL_2 defaults to OPENAI_BASE_URL.
-PROVIDERS = {"gemini", "ollama", "openai", "openai2"}
+PROVIDERS = {"gemini", "ollama", "openai", "openai2", "anthropic"}
 
 # Backwards-compatible alias (the default planner used to be Ollama).
 DEFAULT_MODEL = DEFAULT_GEMINI_MODEL
@@ -296,6 +297,8 @@ def default_model(provider: str | None = None) -> str:
         return os.getenv("GENBI_GEMINI_MODEL") or DEFAULT_GEMINI_MODEL
     if name in ("openai", "openai2"):
         return os.getenv("GENBI_OPENAI_MODEL") or DEFAULT_OPENAI_MODEL
+    if name == "anthropic":
+        return os.getenv("GENBI_ANTHROPIC_MODEL") or DEFAULT_ANTHROPIC_MODEL
     return (
         os.getenv("GENBI_OLLAMA_MODEL")
         or os.getenv("GENBI_MODEL")
@@ -439,6 +442,42 @@ def _openai_chat(messages: list[dict], model: str, force_json: bool = True, prov
     return str(text)
 
 
+def anthropic_key() -> str:
+    key = (os.getenv("ANTHROPIC_API_KEY") or "").strip()
+    if not key:
+        raise LLMError("ANTHROPIC_API_KEY is not set. Add ANTHROPIC_API_KEY=... to .env (console.anthropic.com).")
+    return key
+
+
+def _anthropic_chat(messages: list[dict], model: str, force_json: bool = True) -> str:
+    import httpx
+
+    # force_json is unused: the Messages API has no JSON mode, the prompt asks for JSON and parse_json copes.
+    system = "\n\n".join(m["content"] for m in messages if m["role"] == "system")
+    body = {
+        "model": model,
+        "max_tokens": 4096,
+        "messages": [{"role": m["role"], "content": m["content"]} for m in messages if m["role"] != "system"],
+        **({"system": system} if system else {}),
+    }
+    try:
+        resp = httpx.post(
+            "https://api.anthropic.com/v1/messages",
+            headers={"x-api-key": anthropic_key(), "anthropic-version": "2023-06-01"},
+            json=body,
+            timeout=120,
+        )
+        resp.raise_for_status()
+        text = "".join(b.get("text", "") for b in resp.json()["content"] if b.get("type") == "text")
+    except LLMError:
+        raise
+    except Exception as exc:  # pragma: no cover - network/model errors
+        raise LLMError(f"Anthropic API failed for model {model!r}. Details: {exc}") from exc
+    if not text:
+        raise LLMError("The model returned an empty response.")
+    return text
+
+
 def _chat_once(
     messages: list[dict],
     model: str,
@@ -472,6 +511,8 @@ def _chat_raw(
         return _gemini_chat(messages, model, force_json)
     if name in ("openai", "openai2"):
         return _openai_chat(messages, model, force_json, name)
+    if name == "anthropic":
+        return _anthropic_chat(messages, model, force_json)
     return _ollama_chat(messages, model, force_json)
 
 

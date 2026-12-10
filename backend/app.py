@@ -38,6 +38,7 @@ else:
 
 from backend import artifact_store, auth, db, rag
 from backend.chat import service as chat_service
+from backend.chat.schemas import EditedStep
 from backend.db import jsonable
 from genbi import fallback
 from genbi.engine import (
@@ -453,6 +454,8 @@ class ChatRequest(GenerateRequest):
 class PlanDecision(BaseModel):
     action: Literal["approve", "revise", "reject"]
     notes: str = Field(default="", max_length=1000)
+    # Edited plan steps; only an approval may carry them (1 to 5 steps).
+    steps: list[EditedStep] | None = Field(default=None, min_length=1, max_length=5)
     # The same request context as the chat turn that produced the plan.
     dataset_id: str | None = None
     source: Literal["csv", "opensearch"] = "csv"
@@ -643,10 +646,14 @@ def chat_resume(
 ):
     if decision.action == "revise" and not decision.notes.strip():
         raise HTTPException(status_code=422, detail="A revision note is required.")
-    context = decision.model_dump(exclude={"action", "notes"})
+    if decision.steps and decision.action != "approve":
+        raise HTTPException(status_code=422, detail="Only an approval can carry edited steps.")
+    context = decision.model_dump(exclude={"action", "notes", "steps"})
     context["user_id"] = http.state.user["username"]
+    # depends_on counts steps by their 1-based position in the list; the client ids are ignored.
+    steps = [{**s.model_dump(), "id": n} for n, s in enumerate(decision.steps, start=1)] if decision.steps else None
     try:
-        events = chat_service.resume(thread_id, decision.action, decision.notes, context)
+        events = chat_service.resume(thread_id, decision.action, decision.notes, context, steps)
     except LookupError as exc:
         raise HTTPException(status_code=409, detail=str(exc)) from exc
     except Exception as exc:  # noqa: BLE001 - e.g. the model cannot be created (missing API key)

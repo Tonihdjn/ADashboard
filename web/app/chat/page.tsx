@@ -26,12 +26,13 @@ import { SopAnswerCard } from "@/components/sop";
 import { Badge, Card, buttonClass } from "@/components/ui";
 import { api, StreamLost, type SessionSummary } from "@/lib/api";
 import { currentSession, loadDatasetOrGold, setCurrentSession, type StoredDataset } from "@/lib/storage";
-import type { ChatMode, ChatResult, GenerateResponse, Plan, PublishInput, ReactStep, SopAnswer, Spec } from "@/lib/types";
+import type { ChatMode, ChatResult, EditedStep, GenerateResponse, Plan, PublishInput, ReactStep, SopAnswer, Spec } from "@/lib/types";
 
 const DEFAULT_MODELS: Record<string, string> = {
   gemini: "gemma-4-31b-it",
   ollama: "granite3-dense:2b",
   openai: "genfity/claude-sonnet-4.6",
+  anthropic: "claude-sonnet-4-6",
 };
 
 type Message =
@@ -50,7 +51,8 @@ type Message =
       sourcesOnly?: boolean; // show only the sources; the answer is already in the text above
       suggest?: { mode: "deepdive" | "multitask"; question: string };
       plan?: Plan;
-      planOpen?: boolean;
+      ran?: { plan: Plan; results: NonNullable<ChatResult["results"]> }; // the plan as run, shown with the final answer
+  planOpen?: boolean;
       planBusy?: boolean;
     };
 
@@ -61,6 +63,80 @@ const MODES: { id: Mode; label: string; hint: string; ready: boolean }[] = [
   { id: "multitask", label: "Multitask", hint: "Drafts a plan, asks for approval, then runs it", ready: true },
   { id: "deepdive", label: "Deepdive", hint: "Digs step by step: Thought, Action, Observation", ready: true },
 ];
+
+/** Thought, action, input and output per tool call (Deep Dive and each multitask step). */
+function StepList({ steps }: { steps: ReactStep[] }) {
+  return (
+    <ol className="mt-3 space-y-3">
+      {steps.map((s, i) => (
+        <li key={i} className="space-y-1">
+          {s.thought ? <p><span className="text-muted">Thought:</span> {s.thought}</p> : null}
+          {s.action !== "finish" ? (
+            <>
+              <p><span className="text-muted">Action:</span> {s.action}{s.status === "failed" ? " (failed)" : ""}</p>
+              {s.input ? (
+                <div>
+                  <span className="text-muted">Input</span>
+                  <pre className="mt-0.5 max-h-40 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.input}</pre>
+                </div>
+              ) : null}
+              <div>
+                <span className="text-muted">Output</span>
+                <pre className="mt-0.5 max-h-56 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.observation}</pre>
+              </div>
+            </>
+          ) : null}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** The plan as run. v1, v2, ... buttons appear only when the plan was revised or edited. */
+function RanPlan({ ran }: { ran: NonNullable<Extract<Message, { role: "assistant" }>["ran"]> }) {
+  const versions = [...(ran.plan.versions ?? []), ran.plan];
+  const [shown, setShown] = useState(versions.length - 1);
+  const plan = versions[shown] ?? ran.plan;
+  const latest = shown === versions.length - 1;
+  return (
+    <details className="rounded-2xl border border-line bg-white px-4 py-3 text-[12px]">
+      <summary className="cursor-pointer font-medium">Plan ({ran.plan.steps.length} steps)</summary>
+      {versions.length > 1 ? (
+        <div className="mt-2 flex gap-1">
+          {versions.map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              aria-pressed={i === shown}
+              onClick={() => setShown(i)}
+              className={`rounded-md border px-2 py-0.5 ${i === shown ? "border-accent text-accent" : "border-line text-muted"}`}
+            >
+              v{i + 1}
+            </button>
+          ))}
+        </div>
+      ) : null}
+      <p className="mt-2">{plan.goal}</p>
+      <ol className="mt-2 space-y-2">
+        {plan.steps.map((s) => {
+          const result = latest ? ran.results.find((r) => r.step === s.id) : undefined; // only the last version ran
+          return (
+            <li key={s.id}>
+              <span className="text-muted">{s.id}. {s.specialist}{s.depends_on.length ? ` (after ${s.depends_on.join(", ")})` : ""}</span> {s.task}
+              {result ? ` [${result.status}]` : ""}
+              {result?.steps?.length ? (
+                <details className="ml-4 mt-1">
+                  <summary className="cursor-pointer text-muted">Steps taken ({result.steps.length})</summary>
+                  <StepList steps={result.steps} />
+                </details>
+              ) : null}
+            </li>
+          );
+        })}
+      </ol>
+    </details>
+  );
+}
 
 function PublishButton({
   message,
@@ -190,7 +266,7 @@ function resultMessages(result: ChatResult): Message[] {
     return [{ role: "assistant", plan: result.plan, planOpen: true }];
   }
   const issues = result.verdict && result.verdict.verdict !== "pass" ? result.verdict.issues : undefined;
-  const out: Message[] = [{ role: "assistant", text: result.answer ?? "", steps: result.steps, issues, mode: result.mode }];
+  const out: Message[] = [{ role: "assistant", text: result.answer ?? "", steps: result.steps, issues, mode: result.mode, ran: result.plan ? { plan: result.plan, results: result.results ?? [] } : undefined }];
   const seen = new Set<number>();
   const sources = (result.artifacts ?? [])
     .flatMap((a) => (a.kind === "sop" ? a.sources : []))
@@ -347,7 +423,7 @@ export default function ChatPage() {
     [dataset?.dataset_id, loading, messages, mode, model, provider, sessionId],
   );
 
-  const decide = async (index: number, plan: Plan, action: "approve" | "revise" | "reject", notes = "") => {
+  const decide = async (index: number, plan: Plan, action: "approve" | "revise" | "reject", notes = "", steps?: EditedStep[]) => {
     if (!sessionId) return;
     patch(index, { planBusy: true });
     setProgress([]);
@@ -356,7 +432,7 @@ export default function ChatPage() {
       try {
         result = await api.resume(
           sessionId,
-          { action, notes, dataset_id: dataset?.dataset_id, provider, model },
+          { action, notes, steps, dataset_id: dataset?.dataset_id, provider, model },
           (line) => setProgress((prev) => [...prev, line]),
         );
       } catch (err) {
@@ -571,7 +647,7 @@ export default function ChatPage() {
                   plan={message.plan}
                   open={!!message.planOpen}
                   busy={!!message.planBusy}
-                  onDecide={(action, notes) => void decide(index, message.plan!, action, notes)}
+                  onDecide={(action, notes, steps) => void decide(index, message.plan!, action, notes, steps)}
                 />
               ) : null}
               {message.suggest ? (
@@ -586,31 +662,11 @@ export default function ChatPage() {
                   This question looks complex. Try {MODES.find((m) => m.id === message.suggest!.mode)?.label}?
                 </button>
               ) : null}
+              {message.ran ? <RanPlan ran={message.ran} /> : null}
               {message.steps?.length ? (
                 <details open className="rounded-2xl border border-line bg-white px-4 py-3 text-[12px]">
                   <summary className="cursor-pointer font-medium">Steps taken ({message.steps.length})</summary>
-                  <ol className="mt-3 space-y-3">
-                    {message.steps.map((s, i) => (
-                      <li key={i} className="space-y-1">
-                        {s.thought ? <p><span className="text-muted">Thought:</span> {s.thought}</p> : null}
-                        {s.action !== "finish" ? (
-                          <>
-                            <p><span className="text-muted">Action:</span> {s.action}{s.status === "failed" ? " (failed)" : ""}</p>
-                            {s.input ? (
-                              <div>
-                                <span className="text-muted">Input</span>
-                                <pre className="mt-0.5 max-h-40 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.input}</pre>
-                              </div>
-                            ) : null}
-                            <div>
-                              <span className="text-muted">Output</span>
-                              <pre className="mt-0.5 max-h-56 overflow-auto whitespace-pre-wrap rounded-lg bg-black/[0.04] p-2 font-mono text-[11px]">{s.observation}</pre>
-                            </div>
-                          </>
-                        ) : null}
-                      </li>
-                    ))}
-                  </ol>
+                  <StepList steps={message.steps} />
                 </details>
               ) : null}
               {message.text !== undefined ? (
@@ -764,6 +820,7 @@ export default function ChatPage() {
             <option value="gemini">Gemini</option>
             <option value="ollama">Ollama</option>
             <option value="openai">OpenAI-compatible</option>
+            <option value="anthropic">Anthropic (Claude)</option>
           </select>
           <input
             value={model}

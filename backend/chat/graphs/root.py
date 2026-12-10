@@ -1,4 +1,4 @@
-﻿"""Root graph: routes each turn to one mode. ``messages`` is shared, so the user can switch
+"""Root graph: routes each turn to one mode. ``messages`` is shared, so the user can switch
 mode in the middle of a conversation; the checkpointer lives here and subgraphs inherit it."""
 from __future__ import annotations
 
@@ -21,11 +21,13 @@ def route_mode(state: RootState) -> str:
     return state["mode"]
 
 
-def build_root(model, checkpointer):
+def build_root(model, checkpointer, by_mode: dict | None = None):
+    """``by_mode`` optionally gives a different chat model to each mode; ``model`` is the default."""
+    by_mode = by_mode or {}
     root = StateGraph(RootState)
-    root.add_node("standard", build_standard(model))
-    root.add_node("deepdive", build_deepdive(model))
-    root.add_node("multitask", build_multitask(model))
+    root.add_node("standard", build_standard(by_mode.get("standard", model)))
+    root.add_node("deepdive", build_deepdive(by_mode.get("deepdive", model)))
+    root.add_node("multitask", build_multitask(by_mode.get("multitask", model), worker=by_mode.get("worker")))
     root.add_conditional_edges(
         START, route_mode, {"standard": "standard", "deepdive": "deepdive", "multitask": "multitask"}
     )
