@@ -136,7 +136,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen bg-canvas p-3 sm:p-5">
-      <div className="mx-auto flex max-w-[1500px] items-start gap-4">
+      <div className="flex w-full items-start gap-4">
         <Sidebar user={user} />
         <main className="min-w-0 flex-1 animate-fade-up">{children}</main>
       </div>
