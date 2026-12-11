@@ -16,6 +16,7 @@ python-dotenv>=1.0,<2
 pypdf>=4.0,<8
 langgraph>=1.0,<2
 langchain>=1.0,<2
+langchain-anthropic>=1.0,<2
 langchain-google-genai>=3.0,<5
 langchain-ollama>=1.0,<2
 langgraph-checkpoint-postgres>=2.0,<4
