@@ -396,6 +396,51 @@ def upload_history(pipeline: str | None = None, limit: int = 20) -> dict:
     return {"runs": rows}
 
 
+@app.get("/api/customers")
+def customers(limit: int = 100, offset: int = 0) -> dict:
+    """Customers from ``dim_pelanggan``, sorted by total spend."""
+    if not db.is_enabled():
+        return {"customers": [], "total": 0}
+    limit = max(1, min(limit, 500))
+    url, key = db.config()
+    with db._use(None) as http:
+        resp = http.get(
+            f"{url}/rest/v1/dim_pelanggan",
+            headers={**db._headers(key), "Prefer": "count=exact"},
+            params={
+                "select": "id_pelanggan,nama_pelanggan,kontak,kota,tanggal_daftar,jumlah_transaksi,total_belanja,pertama_beli,terakhir_beli",
+                "order": "total_belanja.desc",
+                "limit": str(limit),
+                "offset": str(offset),
+            },
+        )
+        db._raise(resp, "Fetching customers")
+        total = int(resp.headers.get("content-range", "*/0").split("/")[-1] or 0)
+    return {"customers": resp.json(), "total": total}
+
+
+@app.get("/api/reports/summary")
+def reports_summary() -> dict:
+    """Aggregate data for the reports page: category breakdown + daily totals."""
+    if not db.is_enabled():
+        return {"categories": [], "daily": []}
+    url, key = db.config()
+    with db._use(None) as http:
+        r_cat = http.get(
+            f"{url}/rest/v1/gold_ringkasan_kategori",
+            headers=db._headers(key),
+            params={"select": "kategori,jumlah_produk,total_omset", "order": "total_omset.desc"},
+        )
+        db._raise(r_cat, "Fetching category summary")
+        r_daily = http.get(
+            f"{url}/rest/v1/gold_penjualan_harian",
+            headers=db._headers(key),
+            params={"select": "tanggal,nominal_transaksi,banyak_transaksi", "order": "tanggal.asc"},
+        )
+        db._raise(r_daily, "Fetching daily summary")
+    return {"categories": r_cat.json(), "daily": r_daily.json()}
+
+
 @app.get("/api/schema")
 def schema(
     dataset_id: str | None = None,

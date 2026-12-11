@@ -2,6 +2,9 @@ import type {
   ChatArtifact,
   ChatMode,
   ChatResult,
+  CategorySummary,
+  CustomerRow,
+  DailySummary,
   Dataset,
   FeedUpload,
   IngestRun,
@@ -115,6 +118,12 @@ export const sopFileUrl = (id: string) => `${BASE}/api/sop/${id}/file?token=${en
 
 export const uploadHistory = (pipeline?: string) =>
   request<{ runs: IngestRun[] }>(`/api/upload/history${pipeline ? `?pipeline=${pipeline}` : ""}`);
+
+export const fetchCustomers = (limit = 100, offset = 0) =>
+  request<{ customers: CustomerRow[]; total: number }>(`/api/customers?limit=${limit}&offset=${offset}`);
+
+export const fetchReportsSummary = () =>
+  request<{ categories: CategorySummary[]; daily: DailySummary[] }>("/api/reports/summary");
 
 export type SessionSummary = { id: string; title: string; updated_at: number };
 export type SessionTurn = { question: string; response: ChatResult };

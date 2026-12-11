@@ -206,3 +206,26 @@ export type ChatResult = {
   results?: { step: number; specialist: string; status: "ok" | "partial" | "failed"; steps?: ReactStep[] }[];
   verdict?: { verdict: "pass" | "revise" | "fail"; issues: string[] };
 };
+export type CustomerRow = {
+  id_pelanggan: string;
+  nama_pelanggan: string;
+  kontak: string | null;
+  kota: string | null;
+  tanggal_daftar: string | null;
+  jumlah_transaksi: number;
+  total_belanja: number;
+  pertama_beli: string | null;
+  terakhir_beli: string | null;
+};
+
+export type CategorySummary = {
+  kategori: string;
+  jumlah_produk: number;
+  total_omset: number;
+};
+
+export type DailySummary = {
+  tanggal: string;
+  nominal_transaksi: number;
+  banyak_transaksi: number;
+};
