@@ -1,7 +1,10 @@
 "use client";
 
-import { AlertTriangle, FileText, Loader2, Sparkles, Trash2, UploadCloud } from "lucide-react";
+import { AlertTriangle, CheckCircle2, FileText, FileUp, Loader2, Sparkles, Trash2, UploadCloud, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
+import clsx from "clsx";
 
 import {
   Dropzone,
@@ -10,9 +13,9 @@ import {
   UploadCta,
   UploadHistory,
 } from "@/components/upload";
-import { Badge, Card, buttonClass } from "@/components/ui";
-import type { Dataset, FeedUpload, Jenis, SopDoc } from "@/lib/types";
-import { api, sopFileUrl } from "@/lib/api";
+import { Badge, Card, SectionHeading, buttonClass } from "@/components/ui";
+import type { Dataset, FeedUpload, Jenis } from "@/lib/types";
+import { api } from "@/lib/api";
 import {
   clearDataset,
   loadDataset,
@@ -101,14 +104,22 @@ function CsvTab() {
         </Card>
       ) : null}
 
-      {feed ? (
-        <Card className="space-y-3">
-          <div className="flex items-center gap-2">
-            <h2 className="text-[15px] font-semibold">{feed.jenis} data loaded</h2>
-            <Badge tone="success">{feed.run.rows_ok} of {feed.run.rows_in} rows valid</Badge>
-            {feed.run.rows_rejected ? <Badge tone="neutral">{feed.run.rows_rejected} rejected</Badge> : null}
-          </div>
-          <div className="overflow-x-auto">
+      <section className="grid gap-4 lg:grid-cols-2">
+        <div className="flex flex-col gap-4">
+          <Dropzone file={file} onFile={setFile} loading={loading} onUpload={upload} />
+          {dataset ? (
+            <button type="button" onClick={reset} className={buttonClass({ variant: "outline", size: "sm", className: "self-start" })}>
+              <Trash2 className="h-3.5 w-3.5" /> Remove data
+            </button>
+          ) : null}
+        </div>
+        {feed ? (
+          <Card className="space-y-3 overflow-x-auto">
+            <div className="flex items-center gap-2">
+              <h2 className="text-[15px] font-semibold capitalize">{feed.jenis} data loaded</h2>
+              <Badge tone="success">{feed.run.rows_ok} of {feed.run.rows_in} rows valid</Badge>
+              {feed.run.rows_rejected ? <Badge tone="neutral">{feed.run.rows_rejected} rejected</Badge> : null}
+            </div>
             <table className="w-full text-left text-[11.5px]">
               <thead><tr className="text-muted">
                 {Object.keys(feed.preview[0] ?? {}).filter((k) => k !== "row_no" && k !== "extra")
@@ -123,20 +134,8 @@ function CsvTab() {
                 ))}
               </tbody>
             </table>
-          </div>
-        </Card>
-      ) : null}
-
-      <section className="grid gap-4 lg:grid-cols-2">
-        <div className="flex flex-col gap-4">
-          <Dropzone file={file} onFile={setFile} loading={loading} onUpload={upload} />
-          {dataset ? (
-            <button type="button" onClick={reset} className={buttonClass({ variant: "outline", size: "sm", className: "self-start" })}>
-              <Trash2 className="h-3.5 w-3.5" /> Remove data
-            </button>
-          ) : null}
-        </div>
-        {dataset ? <SchemaCard dataset={dataset} /> : (
+          </Card>
+        ) : dataset ? <SchemaCard dataset={dataset} /> : (
           <Card className="flex h-full flex-col items-center justify-center gap-3 px-6 py-12 text-center">
             <AlertTriangle className="h-6 w-6 text-ink/40" />
             <h2 className="text-[15px] font-semibold">No data yet</h2>
@@ -159,7 +158,7 @@ function CsvTab() {
 
       {dataset ? <><PreviewCard dataset={dataset} /><UploadCta /></> : null}
 
-      <UploadHistory pipeline="sales" refreshKey={historyKey} />
+      <UploadHistory refreshKey={historyKey} />
     </div>
   );
 }
@@ -167,87 +166,125 @@ function CsvTab() {
 // ---- SOP tab -------------------------------------------------------------------
 
 function SopTab() {
-  const [docs, setDocs] = useState<SopDoc[]>([]);
-  const [selected, setSelected] = useState<string | null>(null);
+  const [file, setFile] = useState<File | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState<{ filename: string; pages: number } | null>(null);
   const [historyKey, setHistoryKey] = useState(0);
-  const input = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const [dragging, setDragging] = useState(false);
 
-  const refresh = async () => {
-    try { const { documents } = await api.sopList(); setDocs(documents); setSelected((c) => c ?? documents[0]?.id ?? null); }
-    catch (e) { setError(e instanceof Error ? e.message : "The backend did not respond."); }
-  };
-
-  useEffect(() => { void refresh(); }, []);
-
-  const upload = async (file: File | undefined) => {
+  const upload = async () => {
     if (!file) return;
     setBusy(true);
     setError("");
+    setSuccess(null);
     try {
       const { document } = await api.sopUpload(file);
-      await refresh();
-      setSelected(document.id);
+      setSuccess({ filename: document.filename, pages: document.pages });
+      setFile(null);
       setHistoryKey((k) => k + 1);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Upload failed.");
       setHistoryKey((k) => k + 1);
     } finally {
       setBusy(false);
-      if (input.current) input.current.value = "";
+      if (inputRef.current) inputRef.current.value = "";
     }
-  };
-
-  const remove = async (id: string) => {
-    if (!window.confirm("Delete this SOP document?")) return;
-    try { await api.sopDelete(id); setSelected(null); await refresh(); }
-    catch (e) { setError(e instanceof Error ? e.message : "Could not delete."); }
   };
 
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between">
-        <p className="text-[12.5px] text-muted">Upload SOP PDFs, review them, then ask about them in the Chatbot.</p>
-        <div>
-          <input ref={input} type="file" accept="application/pdf,.pdf" hidden onChange={(e) => upload(e.target.files?.[0])} />
-          <button type="button" disabled={busy} onClick={() => input.current?.click()} className={buttonClass({ variant: "primary" })}>
-            {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <UploadCloud className="h-4 w-4" />}
-            Upload PDF
-          </button>
-        </div>
-      </div>
+      <Card className="flex flex-col">
+        <SectionHeading
+          title="Upload SOP document"
+          subtitle="PDF processed automatically, then available in the Chatbot."
+          action={<Badge tone="neutral">PDF</Badge>}
+        />
 
-      {error ? <p className="rounded-2xl bg-red-50 px-3.5 py-2.5 text-[11.5px] text-red-500">{error}</p> : null}
-
-      <div className="grid gap-4 lg:grid-cols-[300px_1fr]">
-        <Card className="space-y-2">
-          {docs.length === 0 ? (
-            <p className="text-[12px] text-muted">No documents yet.</p>
-          ) : docs.map((doc) => (
-            <div key={doc.id} className={`flex items-center gap-2 rounded-2xl border px-3 py-2.5 ${doc.id === selected ? "border-accent/50 bg-accent-soft" : "border-line"}`}>
-              <button type="button" onClick={() => setSelected(doc.id)} className="flex min-w-0 flex-1 items-start gap-2 text-left">
-                <FileText className="mt-0.5 h-4 w-4 shrink-0" />
-                <span className="min-w-0">
-                  <span className="block truncate text-[12px] font-medium">{doc.filename}</span>
-                  <Badge tone="neutral">{doc.pages} pages</Badge>
-                </span>
-              </button>
-              <button type="button" aria-label={`Delete ${doc.filename}`} onClick={() => remove(doc.id)} className="text-muted hover:text-red-500">
-                <Trash2 className="h-4 w-4" />
-              </button>
-            </div>
-          ))}
-        </Card>
-
-        <Card className="p-0">
-          {selected ? (
-            <iframe key={selected} src={sopFileUrl(selected)} title="SOP review" className="h-[70vh] w-full rounded-3xl" />
-          ) : (
-            <p className="p-8 text-center text-[12px] text-muted">Select a document to review.</p>
+        <button
+          type="button"
+          onClick={() => inputRef.current?.click()}
+          onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
+          onDragLeave={() => setDragging(false)}
+          onDrop={(e) => {
+            e.preventDefault();
+            setDragging(false);
+            const dropped = e.dataTransfer.files?.[0];
+            if (dropped) setFile(dropped);
+          }}
+          className={clsx(
+            "mt-5 flex flex-1 flex-col items-center justify-center gap-3 rounded-2xl border-2 border-dashed px-6 py-10 text-center transition-colors",
+            dragging
+              ? "border-accent bg-accent-soft/60"
+              : "border-line bg-black/[0.015] hover:border-accent/40 hover:bg-accent-soft/30",
           )}
+        >
+          <span className="grid h-14 w-14 place-items-center rounded-2xl bg-accent text-white shadow-[0_6px_20px_rgba(255,90,31,0.16)]">
+            <UploadCloud className="h-6 w-6" />
+          </span>
+          <span className="text-[13.5px] font-semibold">Drag & drop a PDF here</span>
+          <span className="text-[11.5px] text-muted">or click to choose a file · max. 50 MB</span>
+        </button>
+
+        <input
+          ref={inputRef}
+          type="file"
+          accept="application/pdf,.pdf"
+          className="hidden"
+          onChange={(e) => setFile(e.target.files?.[0] ?? null)}
+        />
+
+        {file ? (
+          <div className="mt-4 flex items-center gap-3 rounded-2xl border border-line bg-white p-3">
+            <span className="grid h-9 w-9 place-items-center rounded-full bg-accent-soft text-accent">
+              <FileText className="h-4 w-4" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-[12.5px] font-medium">{file.name}</p>
+              <p className="text-[10.5px] text-muted">{(file.size / 1024).toFixed(1)} KB</p>
+            </div>
+            <button type="button" onClick={() => setFile(null)} aria-label="Remove file"
+              className="grid h-7 w-7 place-items-center rounded-full text-muted hover:bg-black/[0.05] hover:text-ink">
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        ) : null}
+
+        <button
+          type="button"
+          onClick={upload}
+          disabled={!file || busy}
+          className={buttonClass({ variant: "primary", className: "mt-4 w-full" })}
+        >
+          {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <FileUp className="h-4 w-4" />}
+          {busy ? "Processing..." : "Upload & process"}
+        </button>
+      </Card>
+
+      {success ? (
+        <Card className="border-green-200 bg-green-50/60">
+          <div className="flex items-center gap-3">
+            <CheckCircle2 className="h-5 w-5 text-success shrink-0" />
+            <div>
+              <p className="text-[12.5px] font-semibold text-green-800">{success.filename} uploaded</p>
+              <p className="text-[11.5px] text-green-700">{success.pages} page{success.pages !== 1 ? "s" : ""} · indexed and ready in the Chatbot</p>
+            </div>
+          </div>
         </Card>
-      </div>
+      ) : null}
+
+      {error ? (
+        <Card className="border-amber-200 bg-amber-50/70">
+          <div className="flex items-start gap-3">
+            <AlertTriangle className="mt-0.5 h-4 w-4 text-amber-700" />
+            <div>
+              <p className="text-[12.5px] font-semibold text-amber-800">Upload failed</p>
+              <p className="mt-0.5 text-[11.5px] text-amber-700">{error}</p>
+            </div>
+          </div>
+        </Card>
+      ) : null}
 
       <UploadHistory pipeline="sop" refreshKey={historyKey} />
     </div>
@@ -256,8 +293,9 @@ function SopTab() {
 
 // ---- Page shell ----------------------------------------------------------------
 
-export default function UploadPage() {
-  const [tab, setTab] = useState<Tab>("csv");
+function UploadPageInner() {
+  const params = useSearchParams();
+  const [tab, setTab] = useState<Tab>((params.get("tab") as Tab) === "sop" ? "sop" : "csv");
 
   return (
     <div className="space-y-4">
@@ -289,5 +327,13 @@ export default function UploadPage() {
 
       {tab === "csv" ? <CsvTab /> : <SopTab />}
     </div>
+  );
+}
+
+export default function UploadPage() {
+  return (
+    <Suspense fallback={null}>
+      <UploadPageInner />
+    </Suspense>
   );
 }

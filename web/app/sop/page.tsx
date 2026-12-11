@@ -1,7 +1,8 @@
 "use client";
 
-import { FileText, Loader2, Trash2, UploadCloud } from "lucide-react";
-import { Suspense, useCallback, useEffect, useRef, useState } from "react";
+import { FileText, Trash2, UploadCloud } from "lucide-react";
+import Link from "next/link";
+import { Suspense, useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 
 import { Badge, Card, buttonClass } from "@/components/ui";
@@ -12,9 +13,7 @@ function SopPage() {
   const params = useSearchParams();
   const [docs, setDocs] = useState<SopDoc[]>([]);
   const [selected, setSelected] = useState<string | null>(params.get("doc"));
-  const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const input = useRef<HTMLInputElement>(null);
 
   const refresh = useCallback(async () => {
     try {
@@ -26,25 +25,7 @@ function SopPage() {
     }
   }, []);
 
-  useEffect(() => {
-    void refresh();
-  }, [refresh]);
-
-  const upload = async (file: File | undefined) => {
-    if (!file) return;
-    setBusy(true);
-    setError("");
-    try {
-      const { document } = await api.sopUpload(file);
-      await refresh();
-      setSelected(document.id);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : "Upload failed.");
-    } finally {
-      setBusy(false);
-      if (input.current) input.current.value = "";
-    }
-  };
+  useEffect(() => { void refresh(); }, [refresh]);
 
   const remove = async (id: string) => {
     if (!window.confirm("Delete this SOP document?")) return;
@@ -65,27 +46,16 @@ function SopPage() {
             SOP documents
           </h1>
           <p className="mt-1 text-[12.5px] text-muted">
-            Upload SOP PDFs, review them, then ask about them on the Chatbot page.
+            Review SOP PDFs and ask about them in the Chatbot.
           </p>
         </div>
-        <div>
-          <input
-            ref={input}
-            type="file"
-            accept="application/pdf,.pdf"
-            hidden
-            onChange={(event) => upload(event.target.files?.[0])}
-          />
-          <button
-            type="button"
-            disabled={busy}
-            onClick={() => input.current?.click()}
-            className={buttonClass({ variant: "primary" })}
-          >
-            {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <UploadCloud className="h-4 w-4" />}
-            Upload PDF
-          </button>
-        </div>
+        <Link
+          href="/upload?tab=sop"
+          className={buttonClass({ variant: "primary" })}
+        >
+          <UploadCloud className="h-4 w-4" />
+          Upload PDF
+        </Link>
       </section>
 
       {error ? (

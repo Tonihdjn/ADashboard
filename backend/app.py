@@ -384,8 +384,15 @@ def upload_history(pipeline: str | None = None, limit: int = 20) -> dict:
     params: dict = {"select": "*", "order": "started_at.desc", "limit": str(limit)}
     if pipeline:
         params["pipeline"] = f"eq.{pipeline}"
+    url, key = db.config()
     with db._use(None) as http:
-        rows = select_all(http, "ingest_runs", params)
+        resp = http.get(
+            f"{url}/rest/v1/ingest_runs",
+            headers=db._headers(key),
+            params=params,
+        )
+        db._raise(resp, "Listing ingest runs")
+        rows = resp.json()
     return {"runs": rows}
 
 

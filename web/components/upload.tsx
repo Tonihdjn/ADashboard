@@ -134,7 +134,7 @@ export function Dropzone({
         ) : (
           <FileUp className="h-4 w-4" />
         )}
-        {loading ? "Processing data..." : "Upload & validate"}
+        {loading ? "Processing data..." : "Upload & process"}
       </button>
 
       <details className="mt-4 rounded-2xl bg-black/[0.02] px-4 py-3">

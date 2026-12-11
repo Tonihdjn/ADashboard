@@ -1,0 +1,1507 @@
+Tanggal & Waktu,ID Struk,Tipe Penjualan,Nama Pelanggan,Nama Produk,Kategori,Jumlah Produk,Harga Produk,Metode Pembayaran
+2026-01-01 23:45:49,INV-202601-0005,Online,Qori Fauzan,Buku Pelajaran SD,Buku,3,65000,Transfer Bank
+2026-01-01 23:45:49,INV-202601-0005,Online,Qori Fauzan,Krayon 24 Warna,Seni,2,55000,Transfer Bank
+2026-01-01 23:45:49,INV-202601-0005,Online,Qori Fauzan,Mug Kucing Baca,Aksesoris,3,75000,Transfer Bank
+2026-01-01 23:45:49,INV-202601-0005,Online,Qori Fauzan,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-01-03 23:04:35,INV-202601-0025,Offline,Mario Setiawan,Origami 100 Sheet,Seni,3,30000,Debit
+2026-01-03 23:04:35,INV-202601-0025,Offline,Mario Setiawan,Krayon 24 Warna,Seni,3,55000,Debit
+2026-01-03 23:04:35,INV-202601-0025,Offline,Mario Setiawan,Kuas Set 12pc,Seni,1,65000,Debit
+2026-01-03 23:39:40,INV-202601-0020,Offline,Irfan Maulana,Sticky Notes Set,ATK,2,22000,QRIS
+2026-01-03 23:39:40,INV-202601-0020,Offline,Irfan Maulana,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-01-03 23:39:40,INV-202601-0020,Offline,Irfan Maulana,Penggaris 30cm,ATK,2,12000,QRIS
+2026-01-03 23:39:40,INV-202601-0020,Offline,Irfan Maulana,Novel Fiksi,Buku,3,85000,QRIS
+2026-01-04 08:02:52,INV-202601-0012,Offline,Priska Tanoto,Sketch Book A4,Seni,3,40000,QRIS
+2026-01-04 08:02:52,INV-202601-0012,Offline,Priska Tanoto,Tas Totebag Buku,Aksesoris,1,85000,QRIS
+2026-01-04 11:28:42,INV-202601-0009,Offline,Surya Prabowo,Binder A5,ATK,3,45000,Debit
+2026-01-04 11:28:42,INV-202601-0009,Offline,Surya Prabowo,Cat Air Sakura,Seni,1,78000,Debit
+2026-01-04 11:28:42,INV-202601-0009,Offline,Surya Prabowo,Stiker Aesthetic,Aksesoris,3,8000,Debit
+2026-01-04 13:31:15,INV-202601-0041,Offline,Priska Tanoto,Kuas Set 12pc,Seni,2,65000,Transfer Bank
+2026-01-04 22:22:34,INV-202601-0019,Offline,Julia Anggraini,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-01-04 22:22:34,INV-202601-0019,Offline,Julia Anggraini,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-01-04 22:22:34,INV-202601-0019,Offline,Julia Anggraini,Pembatas Buku Lucu,Aksesoris,3,10000,Transfer Bank
+2026-01-04 22:49:34,INV-202601-0002,Offline,Oscar Wijaya,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-01-04 22:49:34,INV-202601-0002,Offline,Oscar Wijaya,Sticky Notes Set,ATK,2,22000,Cash
+2026-01-07 02:30:29,INV-202601-0010,Online,Layla Hasanah,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-01-08 17:49:22,INV-202601-0046,Offline,Julia Anggraini,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-01-08 17:49:22,INV-202601-0046,Offline,Julia Anggraini,Buku Pelajaran SMP,Buku,3,75000,QRIS
+2026-01-08 17:49:22,INV-202601-0046,Offline,Julia Anggraini,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-01-08 17:49:22,INV-202601-0046,Offline,Julia Anggraini,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-01-10 17:37:26,INV-202601-0045,Online,Julia Anggraini,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-01-10 17:37:26,INV-202601-0045,Online,Julia Anggraini,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-01-10 17:37:26,INV-202601-0045,Online,Julia Anggraini,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-01-10 17:37:26,INV-202601-0045,Online,Julia Anggraini,Novel Non-Fiksi,Buku,2,95000,Transfer Bank
+2026-01-10 19:39:40,INV-202601-0006,Online,Bella Kusumawati,Origami 100 Sheet,Seni,2,30000,Debit
+2026-01-11 10:55:28,INV-202601-0032,Online,Kevin Pratama,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-01-11 10:55:28,INV-202601-0032,Online,Kevin Pratama,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-01-11 10:55:28,INV-202601-0032,Online,Kevin Pratama,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-01-12 01:15:20,INV-202601-0004,Offline,Dina Puspitasari,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-01-12 01:15:20,INV-202601-0004,Offline,Dina Puspitasari,Buku Pelajaran SMP,Buku,3,75000,QRIS
+2026-01-12 01:15:20,INV-202601-0004,Offline,Dina Puspitasari,Kuas Set 12pc,Seni,2,65000,QRIS
+2026-01-12 12:35:12,INV-202601-0036,Offline,Erlan Santoso,Kuas Set 12pc,Seni,2,65000,Debit
+2026-01-13 04:52:10,INV-202601-0034,Offline,Hesti Wulandari,Pulpen Pilot,ATK,2,15000,Debit
+2026-01-13 04:52:10,INV-202601-0034,Offline,Hesti Wulandari,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-01-13 04:52:10,INV-202601-0034,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-01-13 04:52:10,INV-202601-0034,Offline,Hesti Wulandari,Cat Air Sakura,Seni,3,78000,Debit
+2026-01-13 07:38:33,INV-202601-0027,Offline,Hesti Wulandari,Binder A5,ATK,1,45000,Cash
+2026-01-13 07:38:33,INV-202601-0027,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,2,85000,Cash
+2026-01-13 07:38:33,INV-202601-0027,Offline,Hesti Wulandari,Penggaris 30cm,ATK,3,12000,Cash
+2026-01-14 19:04:53,INV-202601-0043,Offline,Julia Anggraini,Novel Fiksi,Buku,1,85000,QRIS
+2026-01-14 19:04:53,INV-202601-0043,Offline,Julia Anggraini,Penggaris 30cm,ATK,2,12000,QRIS
+2026-01-14 19:04:53,INV-202601-0043,Offline,Julia Anggraini,Binder A5,ATK,1,45000,QRIS
+2026-01-14 20:20:59,INV-202601-0018,Offline,Erlan Santoso,Cat Air Sakura,Seni,3,78000,QRIS
+2026-01-14 20:20:59,INV-202601-0018,Offline,Erlan Santoso,Sketch Book A4,Seni,1,40000,QRIS
+2026-01-14 20:20:59,INV-202601-0018,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-01-15 07:48:23,INV-202601-0003,Online,Layla Hasanah,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-01-15 07:48:23,INV-202601-0003,Online,Layla Hasanah,Penggaris 30cm,ATK,1,12000,Debit
+2026-01-15 16:42:50,INV-202601-0017,Online,Julia Anggraini,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-01-15 16:42:50,INV-202601-0017,Online,Julia Anggraini,Krayon 24 Warna,Seni,3,55000,Cash
+2026-01-17 07:50:47,INV-202601-0044,Online,Kevin Pratama,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-01-17 07:50:47,INV-202601-0044,Online,Kevin Pratama,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-01-18 05:46:12,INV-202601-0016,Offline,Mario Setiawan,Cat Air Sakura,Seni,1,78000,Transfer Bank
+2026-01-19 04:05:07,INV-202601-0029,Offline,Mario Setiawan,Penggaris 30cm,ATK,3,12000,Debit
+2026-01-19 04:05:07,INV-202601-0029,Offline,Mario Setiawan,Krayon 24 Warna,Seni,2,55000,Debit
+2026-01-19 04:05:07,INV-202601-0029,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,1,65000,Debit
+2026-01-19 04:29:35,INV-202601-0037,Offline,Chandra Irawan,Pembatas Buku Lucu,Aksesoris,3,10000,Transfer Bank
+2026-01-19 09:59:20,INV-202601-0022,Offline,Chandra Irawan,Krayon 24 Warna,Seni,1,55000,Cash
+2026-01-19 09:59:20,INV-202601-0022,Offline,Chandra Irawan,Novel Fiksi,Buku,3,85000,Cash
+2026-01-20 08:15:10,INV-202601-0030,Offline,Julia Anggraini,Sketch Book A4,Seni,2,40000,QRIS
+2026-01-20 23:31:02,INV-202601-0001,Offline,Risa Amalia,Pulpen Pilot,ATK,2,15000,Cash
+2026-01-20 23:31:02,INV-202601-0001,Offline,Risa Amalia,Kuas Set 12pc,Seni,2,65000,Cash
+2026-01-20 23:58:39,INV-202601-0031,Offline,Fitri Rahayu,Novel Fiksi,Buku,2,85000,Debit
+2026-01-20 23:58:39,INV-202601-0031,Offline,Fitri Rahayu,Sketch Book A4,Seni,1,40000,Debit
+2026-01-20 23:58:39,INV-202601-0031,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,1,65000,Debit
+2026-01-20 23:58:39,INV-202601-0031,Offline,Fitri Rahayu,Pulpen Pilot,ATK,2,15000,Debit
+2026-01-21 13:28:22,INV-202601-0007,Online,Layla Hasanah,Novel Fiksi,Buku,1,85000,Cash
+2026-01-21 14:21:03,INV-202601-0015,Offline,Priska Tanoto,Penggaris 30cm,ATK,1,12000,Cash
+2026-01-21 16:04:55,INV-202601-0014,Offline,Kevin Pratama,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-01-21 16:23:39,INV-202601-0011,Offline,Erlan Santoso,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-01-22 04:18:19,INV-202601-0035,Offline,Surya Prabowo,Pembatas Buku Lucu,Aksesoris,3,10000,Debit
+2026-01-22 04:18:19,INV-202601-0035,Offline,Surya Prabowo,Buku Pelajaran SMP,Buku,2,75000,Debit
+2026-01-22 04:29:13,INV-202601-0023,Offline,Dina Puspitasari,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-01-23 01:08:15,INV-202601-0040,Offline,Fitri Rahayu,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-01-23 01:08:15,INV-202601-0040,Offline,Fitri Rahayu,Mug Kucing Baca,Aksesoris,1,75000,QRIS
+2026-01-23 01:08:15,INV-202601-0040,Offline,Fitri Rahayu,Novel Fiksi,Buku,2,85000,QRIS
+2026-01-23 01:08:15,INV-202601-0040,Offline,Fitri Rahayu,Penggaris 30cm,ATK,3,12000,QRIS
+2026-01-23 07:35:41,INV-202601-0038,Offline,Gilang Nugraha,Sticky Notes Set,ATK,3,22000,QRIS
+2026-01-23 07:35:41,INV-202601-0038,Offline,Gilang Nugraha,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-01-23 07:35:41,INV-202601-0038,Offline,Gilang Nugraha,Novel Non-Fiksi,Buku,1,95000,QRIS
+2026-01-23 10:15:13,INV-202601-0013,Offline,Layla Hasanah,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-01-25 00:09:58,INV-202601-0021,Online,Risa Amalia,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-01-25 00:09:58,INV-202601-0021,Online,Risa Amalia,Cat Air Sakura,Seni,3,78000,Debit
+2026-01-25 00:09:58,INV-202601-0021,Online,Risa Amalia,Sketch Book A4,Seni,2,40000,Debit
+2026-01-25 00:09:58,INV-202601-0021,Online,Risa Amalia,Pembatas Buku Lucu,Aksesoris,2,10000,Debit
+2026-01-26 19:35:40,INV-202601-0033,Offline,Julia Anggraini,Pulpen Pilot,ATK,1,15000,QRIS
+2026-01-27 13:26:57,INV-202601-0028,Offline,Alfian Budiman,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-01-28 01:58:34,INV-202601-0042,Online,Qori Fauzan,Sticky Notes Set,ATK,2,22000,Debit
+2026-01-28 01:58:34,INV-202601-0042,Online,Qori Fauzan,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-01-28 01:58:34,INV-202601-0042,Online,Qori Fauzan,Cat Air Sakura,Seni,3,78000,Debit
+2026-01-28 10:39:57,INV-202601-0039,Offline,Gilang Nugraha,Krayon 24 Warna,Seni,2,55000,Debit
+2026-01-28 10:39:57,INV-202601-0039,Offline,Gilang Nugraha,Penggaris 30cm,ATK,2,12000,Debit
+2026-01-28 10:39:57,INV-202601-0039,Offline,Gilang Nugraha,Buku Resep Masakan,Buku,1,90000,Debit
+2026-01-28 10:39:57,INV-202601-0039,Offline,Gilang Nugraha,Cat Air Sakura,Seni,1,78000,Debit
+2026-01-28 23:26:36,INV-202601-0008,Offline,Hesti Wulandari,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-01-28 23:26:36,INV-202601-0008,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,1,85000,QRIS
+2026-01-28 23:26:36,INV-202601-0008,Offline,Hesti Wulandari,Binder A5,ATK,1,45000,QRIS
+2026-01-28 23:26:36,INV-202601-0008,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-01-29 21:07:55,INV-202601-0024,Offline,Chandra Irawan,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-01-29 21:07:55,INV-202601-0024,Offline,Chandra Irawan,Sketch Book A4,Seni,1,40000,QRIS
+2026-01-29 21:07:55,INV-202601-0024,Offline,Chandra Irawan,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-01-29 21:07:55,INV-202601-0024,Offline,Chandra Irawan,Cat Air Sakura,Seni,2,78000,QRIS
+2026-01-30 01:24:18,INV-202601-0026,Offline,Oscar Wijaya,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-01-30 01:24:18,INV-202601-0026,Offline,Oscar Wijaya,Novel Non-Fiksi,Buku,1,95000,Debit
+2026-01-30 01:24:18,INV-202601-0026,Offline,Oscar Wijaya,Cat Air Sakura,Seni,3,78000,Debit
+2026-01-30 01:24:18,INV-202601-0026,Offline,Oscar Wijaya,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-02-01 00:59:23,INV-202602-0019,Offline,Oscar Wijaya,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-02-01 00:59:23,INV-202602-0019,Offline,Oscar Wijaya,Sticky Notes Set,ATK,3,22000,Cash
+2026-02-02 22:26:49,INV-202602-0004,Online,Nadia Permata,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-02-02 22:26:49,INV-202602-0004,Online,Nadia Permata,Sticky Notes Set,ATK,2,22000,Debit
+2026-02-03 07:51:25,INV-202602-0011,Online,Bella Kusumawati,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-02-03 14:51:00,INV-202602-0032,Offline,Layla Hasanah,Sketch Book A4,Seni,3,40000,QRIS
+2026-02-03 19:33:41,INV-202602-0029,Offline,Nadia Permata,Penggaris 30cm,ATK,3,12000,Debit
+2026-02-03 23:59:27,INV-202602-0027,Online,Dina Puspitasari,Cat Air Sakura,Seni,1,78000,Cash
+2026-02-03 23:59:27,INV-202602-0027,Online,Dina Puspitasari,Kuas Set 12pc,Seni,2,65000,Cash
+2026-02-03 23:59:27,INV-202602-0027,Online,Dina Puspitasari,Krayon 24 Warna,Seni,3,55000,Cash
+2026-02-03 23:59:27,INV-202602-0027,Online,Dina Puspitasari,Buku Resep Masakan,Buku,1,90000,Cash
+2026-02-04 10:18:31,INV-202602-0050,Online,Mario Setiawan,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-02-04 10:18:31,INV-202602-0050,Online,Mario Setiawan,Buku Resep Masakan,Buku,2,90000,Debit
+2026-02-05 00:37:33,INV-202602-0025,Offline,Dina Puspitasari,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-02-05 00:37:33,INV-202602-0025,Offline,Dina Puspitasari,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-02-05 00:37:33,INV-202602-0025,Offline,Dina Puspitasari,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-02-06 10:54:38,INV-202602-0044,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-02-06 10:54:38,INV-202602-0044,Offline,Mario Setiawan,Krayon 24 Warna,Seni,1,55000,Cash
+2026-02-07 21:27:43,INV-202602-0001,Offline,Layla Hasanah,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-02-08 05:43:35,INV-202602-0033,Online,Priska Tanoto,Krayon 24 Warna,Seni,1,55000,Transfer Bank
+2026-02-08 05:43:35,INV-202602-0033,Online,Priska Tanoto,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-02-10 01:15:28,INV-202602-0049,Offline,Julia Anggraini,Novel Fiksi,Buku,1,85000,QRIS
+2026-02-10 01:15:28,INV-202602-0049,Offline,Julia Anggraini,Binder A5,ATK,2,45000,QRIS
+2026-02-10 01:15:28,INV-202602-0049,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-02-10 01:15:28,INV-202602-0049,Offline,Julia Anggraini,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-02-10 12:42:26,INV-202602-0013,Offline,Kevin Pratama,Binder A5,ATK,3,45000,QRIS
+2026-02-10 22:56:29,INV-202602-0007,Offline,Fitri Rahayu,Penggaris 30cm,ATK,2,12000,Debit
+2026-02-10 22:56:29,INV-202602-0007,Offline,Fitri Rahayu,Sketch Book A4,Seni,1,40000,Debit
+2026-02-10 22:56:29,INV-202602-0007,Offline,Fitri Rahayu,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-02-10 22:56:29,INV-202602-0007,Offline,Fitri Rahayu,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-02-11 08:48:05,INV-202602-0030,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,2,65000,Debit
+2026-02-11 08:48:05,INV-202602-0030,Offline,Fitri Rahayu,Buku Pelajaran SMP,Buku,1,75000,Debit
+2026-02-11 08:48:05,INV-202602-0030,Offline,Fitri Rahayu,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-02-12 07:33:12,INV-202602-0005,Offline,Surya Prabowo,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-02-12 07:33:12,INV-202602-0005,Offline,Surya Prabowo,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-02-12 07:33:12,INV-202602-0005,Offline,Surya Prabowo,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-02-12 07:33:12,INV-202602-0005,Offline,Surya Prabowo,Binder A5,ATK,3,45000,Transfer Bank
+2026-02-13 04:35:44,INV-202602-0048,Offline,Oscar Wijaya,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-02-13 04:35:44,INV-202602-0048,Offline,Oscar Wijaya,Krayon 24 Warna,Seni,3,55000,Transfer Bank
+2026-02-13 04:35:44,INV-202602-0048,Offline,Oscar Wijaya,Novel Fiksi,Buku,1,85000,Transfer Bank
+2026-02-13 04:35:44,INV-202602-0048,Offline,Oscar Wijaya,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-02-14 12:59:28,INV-202602-0034,Offline,Mario Setiawan,Sketch Book A4,Seni,3,40000,Debit
+2026-02-14 12:59:28,INV-202602-0034,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-02-14 12:59:28,INV-202602-0034,Offline,Mario Setiawan,Kuas Set 12pc,Seni,1,65000,Debit
+2026-02-14 14:48:19,INV-202602-0012,Online,Qori Fauzan,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-02-14 14:48:19,INV-202602-0012,Online,Qori Fauzan,Binder A5,ATK,2,45000,Transfer Bank
+2026-02-14 14:48:19,INV-202602-0012,Online,Qori Fauzan,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-02-15 03:52:23,INV-202602-0003,Online,Dina Puspitasari,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-02-15 03:52:23,INV-202602-0003,Online,Dina Puspitasari,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-02-15 03:52:23,INV-202602-0003,Online,Dina Puspitasari,Krayon 24 Warna,Seni,3,55000,Transfer Bank
+2026-02-15 22:23:38,INV-202602-0017,Offline,Julia Anggraini,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-02-15 22:23:38,INV-202602-0017,Offline,Julia Anggraini,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-02-16 02:14:31,INV-202602-0042,Offline,Qori Fauzan,Krayon 24 Warna,Seni,2,55000,Debit
+2026-02-16 02:14:31,INV-202602-0042,Offline,Qori Fauzan,Kuas Set 12pc,Seni,1,65000,Debit
+2026-02-16 02:33:00,INV-202602-0022,Offline,Hesti Wulandari,Cat Air Sakura,Seni,3,78000,Cash
+2026-02-16 02:33:00,INV-202602-0022,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,2,90000,Cash
+2026-02-16 06:41:22,INV-202602-0038,Offline,Risa Amalia,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-02-16 18:19:51,INV-202602-0006,Online,Risa Amalia,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-02-16 18:19:51,INV-202602-0006,Online,Risa Amalia,Sticky Notes Set,ATK,3,22000,QRIS
+2026-02-16 21:20:54,INV-202602-0045,Offline,Chandra Irawan,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-02-17 11:46:23,INV-202602-0008,Online,Alfian Budiman,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-02-17 11:46:23,INV-202602-0008,Online,Alfian Budiman,Novel Fiksi,Buku,1,85000,QRIS
+2026-02-17 11:46:23,INV-202602-0008,Online,Alfian Budiman,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-02-17 21:59:13,INV-202602-0015,Offline,Irfan Maulana,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-02-17 21:59:13,INV-202602-0015,Offline,Irfan Maulana,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-02-17 23:03:49,INV-202602-0014,Offline,Erlan Santoso,Origami 100 Sheet,Seni,3,30000,Debit
+2026-02-17 23:03:49,INV-202602-0014,Offline,Erlan Santoso,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-02-18 19:27:50,INV-202602-0002,Offline,Mario Setiawan,Mug Kucing Baca,Aksesoris,1,75000,Transfer Bank
+2026-02-18 19:27:50,INV-202602-0002,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-02-18 19:27:50,INV-202602-0002,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-02-19 23:58:32,INV-202602-0040,Online,Surya Prabowo,Mug Kucing Baca,Aksesoris,1,75000,QRIS
+2026-02-20 07:13:46,INV-202602-0016,Offline,Dina Puspitasari,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-02-20 07:13:46,INV-202602-0016,Offline,Dina Puspitasari,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-02-20 07:13:46,INV-202602-0016,Offline,Dina Puspitasari,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-02-20 19:36:52,INV-202602-0010,Offline,Risa Amalia,Novel Fiksi,Buku,1,85000,QRIS
+2026-02-20 22:45:10,INV-202602-0041,Offline,Tania Cahyani,Cat Air Sakura,Seni,1,78000,Debit
+2026-02-20 22:45:10,INV-202602-0041,Offline,Tania Cahyani,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-02-20 22:45:10,INV-202602-0041,Offline,Tania Cahyani,Pembatas Buku Lucu,Aksesoris,2,10000,Debit
+2026-02-20 22:45:10,INV-202602-0041,Offline,Tania Cahyani,Kuas Set 12pc,Seni,2,65000,Debit
+2026-02-21 07:35:28,INV-202602-0047,Online,Qori Fauzan,Cat Air Sakura,Seni,2,78000,Cash
+2026-02-21 14:10:10,INV-202602-0028,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,1,35000,Transfer Bank
+2026-02-21 14:10:10,INV-202602-0028,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,3,65000,Transfer Bank
+2026-02-21 19:05:50,INV-202602-0035,Online,Bella Kusumawati,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-02-21 19:05:50,INV-202602-0035,Online,Bella Kusumawati,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-02-21 19:05:50,INV-202602-0035,Online,Bella Kusumawati,Origami 100 Sheet,Seni,2,30000,Cash
+2026-02-21 19:05:50,INV-202602-0035,Online,Bella Kusumawati,Pulpen Pilot,ATK,3,15000,Cash
+2026-02-22 14:53:54,INV-202602-0037,Offline,Priska Tanoto,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-02-22 14:53:54,INV-202602-0037,Offline,Priska Tanoto,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-02-22 14:53:54,INV-202602-0037,Offline,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-02-22 14:53:54,INV-202602-0037,Offline,Priska Tanoto,Pulpen Pilot,ATK,3,15000,Cash
+2026-02-22 21:08:58,INV-202602-0051,Offline,Mario Setiawan,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-02-22 21:08:58,INV-202602-0051,Offline,Mario Setiawan,Pulpen Pilot,ATK,1,15000,Transfer Bank
+2026-02-22 21:08:58,INV-202602-0051,Offline,Mario Setiawan,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-02-22 21:08:58,INV-202602-0051,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-02-22 23:46:48,INV-202602-0024,Offline,Nadia Permata,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-02-22 23:46:48,INV-202602-0024,Offline,Nadia Permata,Binder A5,ATK,3,45000,Transfer Bank
+2026-02-23 07:49:18,INV-202602-0031,Offline,Fitri Rahayu,Pulpen Pilot,ATK,1,15000,Debit
+2026-02-23 07:49:18,INV-202602-0031,Offline,Fitri Rahayu,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-02-23 07:49:18,INV-202602-0031,Offline,Fitri Rahayu,Cat Air Sakura,Seni,3,78000,Debit
+2026-02-23 22:53:30,INV-202602-0043,Online,Dina Puspitasari,Buku Pelajaran SMP,Buku,3,75000,Debit
+2026-02-23 22:53:30,INV-202602-0043,Online,Dina Puspitasari,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-02-24 19:39:30,INV-202602-0023,Offline,Fitri Rahayu,Cat Air Sakura,Seni,1,78000,Debit
+2026-02-24 21:04:52,INV-202602-0036,Offline,Nadia Permata,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-02-24 21:04:52,INV-202602-0036,Offline,Nadia Permata,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-02-24 23:57:01,INV-202602-0009,Offline,Hesti Wulandari,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-02-25 05:41:59,INV-202602-0039,Offline,Dina Puspitasari,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-02-25 05:41:59,INV-202602-0039,Offline,Dina Puspitasari,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-02-25 05:41:59,INV-202602-0039,Offline,Dina Puspitasari,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-02-25 05:41:59,INV-202602-0039,Offline,Dina Puspitasari,Penggaris 30cm,ATK,3,12000,Cash
+2026-02-25 08:30:30,INV-202602-0021,Offline,Layla Hasanah,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-02-25 08:30:30,INV-202602-0021,Offline,Layla Hasanah,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-02-25 08:30:30,INV-202602-0021,Offline,Layla Hasanah,Kalender Meja 2026,Aksesoris,2,35000,Transfer Bank
+2026-02-25 08:30:30,INV-202602-0021,Offline,Layla Hasanah,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-02-25 19:29:13,INV-202602-0026,Offline,Chandra Irawan,Cat Air Sakura,Seni,3,78000,QRIS
+2026-02-25 19:29:13,INV-202602-0026,Offline,Chandra Irawan,Stabilo 4 Warna,ATK,3,28000,QRIS
+2026-02-25 19:29:13,INV-202602-0026,Offline,Chandra Irawan,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-02-25 19:29:13,INV-202602-0026,Offline,Chandra Irawan,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-02-26 07:57:45,INV-202602-0020,Offline,Mario Setiawan,Mug Kucing Baca,Aksesoris,3,75000,Transfer Bank
+2026-02-26 07:57:45,INV-202602-0020,Offline,Mario Setiawan,Binder A5,ATK,2,45000,Transfer Bank
+2026-02-26 23:21:43,INV-202602-0046,Offline,Erlan Santoso,Kuas Set 12pc,Seni,1,65000,Cash
+2026-02-26 23:21:43,INV-202602-0046,Offline,Erlan Santoso,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-02-28 06:48:32,INV-202602-0018,Offline,Julia Anggraini,Binder A5,ATK,2,45000,QRIS
+2026-02-28 06:48:32,INV-202602-0018,Offline,Julia Anggraini,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-02-28 06:48:32,INV-202602-0018,Offline,Julia Anggraini,Penggaris 30cm,ATK,3,12000,QRIS
+2026-02-28 06:48:32,INV-202602-0018,Offline,Julia Anggraini,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-03-02 02:37:25,INV-202603-0043,Offline,Risa Amalia,Binder A5,ATK,2,45000,QRIS
+2026-03-02 02:37:25,INV-202603-0043,Offline,Risa Amalia,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-03-02 02:37:25,INV-202603-0043,Offline,Risa Amalia,Tas Totebag Buku,Aksesoris,1,85000,QRIS
+2026-03-02 02:37:25,INV-202603-0043,Offline,Risa Amalia,Cat Air Sakura,Seni,1,78000,QRIS
+2026-03-02 10:38:27,INV-202603-0037,Offline,Nadia Permata,Mug Kucing Baca,Aksesoris,1,75000,Transfer Bank
+2026-03-02 10:38:27,INV-202603-0037,Offline,Nadia Permata,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-03-02 10:38:27,INV-202603-0037,Offline,Nadia Permata,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-03-02 10:38:27,INV-202603-0037,Offline,Nadia Permata,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-03-02 19:23:33,INV-202603-0041,Offline,Julia Anggraini,Cat Air Sakura,Seni,2,78000,Cash
+2026-03-02 19:23:33,INV-202603-0041,Offline,Julia Anggraini,Penggaris 30cm,ATK,3,12000,Cash
+2026-03-02 21:56:36,INV-202603-0048,Offline,Chandra Irawan,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-03-02 21:56:36,INV-202603-0048,Offline,Chandra Irawan,Buku Resep Masakan,Buku,1,90000,Cash
+2026-03-02 23:01:25,INV-202603-0046,Offline,Erlan Santoso,Binder A5,ATK,2,45000,Transfer Bank
+2026-03-02 23:01:25,INV-202603-0046,Offline,Erlan Santoso,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-03-03 02:59:23,INV-202603-0006,Offline,Alfian Budiman,Penggaris 30cm,ATK,3,12000,Debit
+2026-03-03 02:59:23,INV-202603-0006,Offline,Alfian Budiman,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-03-03 02:59:23,INV-202603-0006,Offline,Alfian Budiman,Binder A5,ATK,3,45000,Debit
+2026-03-03 02:59:23,INV-202603-0006,Offline,Alfian Budiman,Stiker Aesthetic,Aksesoris,2,8000,Debit
+2026-03-04 07:48:39,INV-202603-0025,Online,Dina Puspitasari,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-03-04 07:48:39,INV-202603-0025,Online,Dina Puspitasari,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-03-04 07:48:39,INV-202603-0025,Online,Dina Puspitasari,Binder A5,ATK,2,45000,QRIS
+2026-03-05 07:06:21,INV-202603-0053,Online,Erlan Santoso,Penggaris 30cm,ATK,3,12000,Cash
+2026-03-05 07:06:21,INV-202603-0053,Online,Erlan Santoso,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-03-05 07:06:21,INV-202603-0053,Online,Erlan Santoso,Origami 100 Sheet,Seni,1,30000,Cash
+2026-03-05 07:06:21,INV-202603-0053,Online,Erlan Santoso,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-03-05 18:27:24,INV-202603-0039,Online,Bella Kusumawati,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-03-05 18:27:24,INV-202603-0039,Online,Bella Kusumawati,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-03-05 18:27:24,INV-202603-0039,Online,Bella Kusumawati,Krayon 24 Warna,Seni,3,55000,Transfer Bank
+2026-03-05 18:27:24,INV-202603-0039,Online,Bella Kusumawati,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-03-06 08:49:32,INV-202603-0033,Offline,Mario Setiawan,Buku Resep Masakan,Buku,3,90000,QRIS
+2026-03-06 08:49:32,INV-202603-0033,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,1,28000,QRIS
+2026-03-06 09:53:07,INV-202603-0029,Offline,Tania Cahyani,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-03-06 18:30:44,INV-202603-0007,Offline,Julia Anggraini,Origami 100 Sheet,Seni,3,30000,Debit
+2026-03-07 06:29:09,INV-202603-0020,Offline,Nadia Permata,Kalender Meja 2026,Aksesoris,2,35000,Debit
+2026-03-07 06:29:09,INV-202603-0020,Offline,Nadia Permata,Buku Pelajaran SD,Buku,1,65000,Debit
+2026-03-07 06:29:09,INV-202603-0020,Offline,Nadia Permata,Cat Air Sakura,Seni,3,78000,Debit
+2026-03-08 01:40:14,INV-202603-0019,Offline,Erlan Santoso,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-03-09 17:07:41,INV-202603-0010,Online,Tania Cahyani,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-03-09 17:07:41,INV-202603-0010,Online,Tania Cahyani,Origami 100 Sheet,Seni,3,30000,Cash
+2026-03-11 00:07:17,INV-202603-0032,Offline,Kevin Pratama,Sticky Notes Set,ATK,2,22000,Cash
+2026-03-11 00:07:17,INV-202603-0032,Offline,Kevin Pratama,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-03-11 00:07:17,INV-202603-0032,Offline,Kevin Pratama,Pulpen Pilot,ATK,1,15000,Cash
+2026-03-11 00:07:17,INV-202603-0032,Offline,Kevin Pratama,Tas Totebag Buku,Aksesoris,3,85000,Cash
+2026-03-11 17:02:03,INV-202603-0044,Online,Bella Kusumawati,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-03-11 17:02:03,INV-202603-0044,Online,Bella Kusumawati,Buku Pelajaran SMP,Buku,2,75000,Cash
+2026-03-11 17:02:03,INV-202603-0044,Online,Bella Kusumawati,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-03-11 17:02:03,INV-202603-0044,Online,Bella Kusumawati,Sketch Book A4,Seni,3,40000,Cash
+2026-03-11 19:26:57,INV-202603-0045,Offline,Risa Amalia,Origami 100 Sheet,Seni,1,30000,Cash
+2026-03-11 19:26:57,INV-202603-0045,Offline,Risa Amalia,Kuas Set 12pc,Seni,1,65000,Cash
+2026-03-11 19:26:57,INV-202603-0045,Offline,Risa Amalia,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-03-12 05:02:35,INV-202603-0021,Offline,Risa Amalia,Origami 100 Sheet,Seni,3,30000,Debit
+2026-03-12 05:02:35,INV-202603-0021,Offline,Risa Amalia,Penggaris 30cm,ATK,1,12000,Debit
+2026-03-12 13:36:23,INV-202603-0011,Online,Tania Cahyani,Kuas Set 12pc,Seni,2,65000,Debit
+2026-03-13 18:11:58,INV-202603-0038,Offline,Priska Tanoto,Cat Air Sakura,Seni,2,78000,QRIS
+2026-03-13 18:11:58,INV-202603-0038,Offline,Priska Tanoto,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-03-13 18:11:58,INV-202603-0038,Offline,Priska Tanoto,Sketch Book A4,Seni,3,40000,QRIS
+2026-03-13 18:11:58,INV-202603-0038,Offline,Priska Tanoto,Sticky Notes Set,ATK,1,22000,QRIS
+2026-03-14 01:57:43,INV-202603-0050,Offline,Alfian Budiman,Binder A5,ATK,2,45000,QRIS
+2026-03-14 01:57:43,INV-202603-0050,Offline,Alfian Budiman,Novel Fiksi,Buku,1,85000,QRIS
+2026-03-14 22:05:13,INV-202603-0036,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,3,65000,Cash
+2026-03-14 22:05:13,INV-202603-0036,Offline,Fitri Rahayu,Krayon 24 Warna,Seni,1,55000,Cash
+2026-03-15 01:53:31,INV-202603-0012,Offline,Chandra Irawan,Sketch Book A4,Seni,2,40000,Cash
+2026-03-16 01:22:55,INV-202603-0014,Offline,Fitri Rahayu,Penggaris 30cm,ATK,2,12000,Debit
+2026-03-16 01:22:55,INV-202603-0014,Offline,Fitri Rahayu,Kalender Meja 2026,Aksesoris,3,35000,Debit
+2026-03-16 01:22:55,INV-202603-0014,Offline,Fitri Rahayu,Novel Fiksi,Buku,2,85000,Debit
+2026-03-16 01:22:55,INV-202603-0014,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,1,65000,Debit
+2026-03-16 08:37:02,INV-202603-0009,Online,Tania Cahyani,Kuas Set 12pc,Seni,2,65000,Cash
+2026-03-16 08:37:02,INV-202603-0009,Online,Tania Cahyani,Krayon 24 Warna,Seni,1,55000,Cash
+2026-03-16 08:37:02,INV-202603-0009,Online,Tania Cahyani,Pembatas Buku Lucu,Aksesoris,2,10000,Cash
+2026-03-16 10:14:19,INV-202603-0016,Offline,Alfian Budiman,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-03-16 10:14:19,INV-202603-0016,Offline,Alfian Budiman,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-03-16 10:14:19,INV-202603-0016,Offline,Alfian Budiman,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-03-16 10:14:19,INV-202603-0016,Offline,Alfian Budiman,Mug Kucing Baca,Aksesoris,3,75000,Transfer Bank
+2026-03-17 09:18:43,INV-202603-0051,Offline,Hesti Wulandari,Sticky Notes Set,ATK,2,22000,Debit
+2026-03-17 19:15:05,INV-202603-0035,Online,Dina Puspitasari,Tas Totebag Buku,Aksesoris,2,85000,Cash
+2026-03-17 19:15:05,INV-202603-0035,Online,Dina Puspitasari,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-03-17 19:15:05,INV-202603-0035,Online,Dina Puspitasari,Penggaris 30cm,ATK,1,12000,Cash
+2026-03-17 19:15:05,INV-202603-0035,Online,Dina Puspitasari,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-03-18 11:46:40,INV-202603-0047,Online,Risa Amalia,Sticky Notes Set,ATK,2,22000,QRIS
+2026-03-19 13:39:04,INV-202603-0049,Offline,Qori Fauzan,Binder A5,ATK,3,45000,Cash
+2026-03-19 18:10:34,INV-202603-0005,Online,Alfian Budiman,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-03-19 18:10:34,INV-202603-0005,Online,Alfian Budiman,Buku Pelajaran SMP,Buku,1,75000,QRIS
+2026-03-19 20:09:12,INV-202603-0002,Offline,Oscar Wijaya,Binder A5,ATK,3,45000,Transfer Bank
+2026-03-19 20:09:12,INV-202603-0002,Offline,Oscar Wijaya,Novel Fiksi,Buku,1,85000,Transfer Bank
+2026-03-20 09:16:22,INV-202603-0013,Online,Erlan Santoso,Cat Air Sakura,Seni,3,78000,Debit
+2026-03-20 13:47:02,INV-202603-0026,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-03-20 13:47:02,INV-202603-0026,Offline,Erlan Santoso,Novel Fiksi,Buku,3,85000,QRIS
+2026-03-20 13:47:02,INV-202603-0026,Offline,Erlan Santoso,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-03-20 21:44:32,INV-202603-0023,Offline,Erlan Santoso,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-03-20 21:44:32,INV-202603-0023,Offline,Erlan Santoso,Cat Air Sakura,Seni,2,78000,QRIS
+2026-03-20 21:44:32,INV-202603-0023,Offline,Erlan Santoso,Sticky Notes Set,ATK,3,22000,QRIS
+2026-03-22 03:52:09,INV-202603-0030,Offline,Gilang Nugraha,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-03-22 03:52:09,INV-202603-0030,Offline,Gilang Nugraha,Binder A5,ATK,2,45000,Transfer Bank
+2026-03-22 03:52:09,INV-202603-0030,Offline,Gilang Nugraha,Buku Pelajaran SMP,Buku,3,75000,Transfer Bank
+2026-03-23 06:52:05,INV-202603-0042,Offline,Priska Tanoto,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-03-23 06:52:05,INV-202603-0042,Offline,Priska Tanoto,Novel Non-Fiksi,Buku,1,95000,Transfer Bank
+2026-03-23 06:52:05,INV-202603-0042,Offline,Priska Tanoto,Tas Totebag Buku,Aksesoris,2,85000,Transfer Bank
+2026-03-23 10:59:14,INV-202603-0018,Offline,Kevin Pratama,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-03-23 10:59:14,INV-202603-0018,Offline,Kevin Pratama,Buku Pelajaran SMP,Buku,2,75000,Cash
+2026-03-23 18:23:57,INV-202603-0027,Offline,Hesti Wulandari,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-03-23 18:23:57,INV-202603-0027,Offline,Hesti Wulandari,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-03-23 18:23:57,INV-202603-0027,Offline,Hesti Wulandari,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-03-23 23:02:40,INV-202603-0003,Offline,Nadia Permata,Origami 100 Sheet,Seni,3,30000,Debit
+2026-03-23 23:02:40,INV-202603-0003,Offline,Nadia Permata,Stabilo 4 Warna,ATK,1,28000,Debit
+2026-03-23 23:02:40,INV-202603-0003,Offline,Nadia Permata,Pembatas Buku Lucu,Aksesoris,3,10000,Debit
+2026-03-23 23:02:40,INV-202603-0003,Offline,Nadia Permata,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-03-24 12:49:00,INV-202603-0004,Offline,Oscar Wijaya,Sticky Notes Set,ATK,2,22000,Transfer Bank
+2026-03-24 12:49:00,INV-202603-0004,Offline,Oscar Wijaya,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-03-24 12:49:00,INV-202603-0004,Offline,Oscar Wijaya,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-03-24 12:49:00,INV-202603-0004,Offline,Oscar Wijaya,Buku Pelajaran SD,Buku,3,65000,Transfer Bank
+2026-03-25 05:13:46,INV-202603-0024,Offline,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-03-25 05:13:46,INV-202603-0024,Offline,Priska Tanoto,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-03-25 08:16:09,INV-202603-0001,Offline,Mario Setiawan,Novel Fiksi,Buku,2,85000,QRIS
+2026-03-25 08:16:09,INV-202603-0001,Offline,Mario Setiawan,Sketch Book A4,Seni,2,40000,QRIS
+2026-03-25 08:16:09,INV-202603-0001,Offline,Mario Setiawan,Sticky Notes Set,ATK,3,22000,QRIS
+2026-03-25 08:16:09,INV-202603-0001,Offline,Mario Setiawan,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-03-25 21:17:28,INV-202603-0015,Offline,Surya Prabowo,Penggaris 30cm,ATK,2,12000,Cash
+2026-03-26 22:19:19,INV-202603-0022,Online,Nadia Permata,Krayon 24 Warna,Seni,3,55000,Debit
+2026-03-26 22:19:19,INV-202603-0022,Online,Nadia Permata,Penggaris 30cm,ATK,3,12000,Debit
+2026-03-26 22:19:19,INV-202603-0022,Online,Nadia Permata,Stiker Aesthetic,Aksesoris,1,8000,Debit
+2026-03-27 04:03:27,INV-202603-0034,Offline,Tania Cahyani,Cat Air Sakura,Seni,2,78000,Cash
+2026-03-28 18:21:20,INV-202603-0052,Online,Gilang Nugraha,Origami 100 Sheet,Seni,3,30000,Cash
+2026-03-28 18:21:20,INV-202603-0052,Online,Gilang Nugraha,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-03-29 01:34:01,INV-202603-0031,Offline,Julia Anggraini,Sticky Notes Set,ATK,2,22000,Transfer Bank
+2026-03-29 01:34:01,INV-202603-0031,Offline,Julia Anggraini,Mug Kucing Baca,Aksesoris,1,75000,Transfer Bank
+2026-03-29 01:34:01,INV-202603-0031,Offline,Julia Anggraini,Penggaris 30cm,ATK,2,12000,Transfer Bank
+2026-03-29 22:35:00,INV-202603-0028,Offline,Fitri Rahayu,Penggaris 30cm,ATK,1,12000,Cash
+2026-03-29 23:24:43,INV-202603-0017,Offline,Hesti Wulandari,Krayon 24 Warna,Seni,1,55000,Cash
+2026-03-29 23:24:43,INV-202603-0017,Offline,Hesti Wulandari,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-03-29 23:24:43,INV-202603-0017,Offline,Hesti Wulandari,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-03-29 23:24:43,INV-202603-0017,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,2,90000,Cash
+2026-03-30 23:08:43,INV-202603-0040,Offline,Kevin Pratama,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-03-30 23:08:43,INV-202603-0040,Offline,Kevin Pratama,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-03-30 23:08:43,INV-202603-0040,Offline,Kevin Pratama,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-03-31 05:43:48,INV-202603-0008,Offline,Surya Prabowo,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-04-01 01:14:37,INV-202604-0049,Offline,Risa Amalia,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-04-01 01:14:37,INV-202604-0049,Offline,Risa Amalia,Binder A5,ATK,3,45000,QRIS
+2026-04-01 08:03:56,INV-202604-0039,Offline,Chandra Irawan,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-04-01 08:03:56,INV-202604-0039,Offline,Chandra Irawan,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-04-01 09:03:01,INV-202604-0026,Online,Mario Setiawan,Sketch Book A4,Seni,3,40000,QRIS
+2026-04-01 09:03:01,INV-202604-0026,Online,Mario Setiawan,Novel Fiksi,Buku,2,85000,QRIS
+2026-04-01 09:03:01,INV-202604-0026,Online,Mario Setiawan,Stabilo 4 Warna,ATK,2,28000,QRIS
+2026-04-01 09:03:01,INV-202604-0026,Online,Mario Setiawan,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-04-01 12:26:56,INV-202604-0019,Offline,Risa Amalia,Pulpen Pilot,ATK,1,15000,QRIS
+2026-04-01 12:26:56,INV-202604-0019,Offline,Risa Amalia,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-04-01 12:26:56,INV-202604-0019,Offline,Risa Amalia,Sketch Book A4,Seni,2,40000,QRIS
+2026-04-01 12:26:56,INV-202604-0019,Offline,Risa Amalia,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-04-01 19:41:46,INV-202604-0031,Offline,Risa Amalia,Novel Fiksi,Buku,1,85000,Cash
+2026-04-01 19:41:46,INV-202604-0031,Offline,Risa Amalia,Sketch Book A4,Seni,1,40000,Cash
+2026-04-01 19:41:46,INV-202604-0031,Offline,Risa Amalia,Penggaris 30cm,ATK,3,12000,Cash
+2026-04-02 08:12:01,INV-202604-0022,Online,Risa Amalia,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-04-02 08:12:01,INV-202604-0022,Online,Risa Amalia,Penggaris 30cm,ATK,3,12000,Cash
+2026-04-02 10:53:02,INV-202604-0044,Offline,Irfan Maulana,Sketch Book A4,Seni,1,40000,QRIS
+2026-04-02 10:53:02,INV-202604-0044,Offline,Irfan Maulana,Buku Pelajaran SMP,Buku,1,75000,QRIS
+2026-04-02 23:21:39,INV-202604-0047,Offline,Nadia Permata,Sticky Notes Set,ATK,1,22000,Cash
+2026-04-02 23:21:39,INV-202604-0047,Offline,Nadia Permata,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-04-03 02:29:58,INV-202604-0020,Offline,Bella Kusumawati,Pulpen Pilot,ATK,3,15000,Debit
+2026-04-03 02:29:58,INV-202604-0020,Offline,Bella Kusumawati,Sketch Book A4,Seni,2,40000,Debit
+2026-04-03 02:29:58,INV-202604-0020,Offline,Bella Kusumawati,Pembatas Buku Lucu,Aksesoris,3,10000,Debit
+2026-04-03 19:52:58,INV-202604-0032,Offline,Nadia Permata,Sticky Notes Set,ATK,1,22000,Cash
+2026-04-03 19:52:58,INV-202604-0032,Offline,Nadia Permata,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-04-04 08:52:40,INV-202604-0046,Offline,Qori Fauzan,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-04-04 08:52:40,INV-202604-0046,Offline,Qori Fauzan,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-04-04 08:52:40,INV-202604-0046,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-04-04 16:12:16,INV-202604-0037,Online,Tania Cahyani,Sketch Book A4,Seni,2,40000,Cash
+2026-04-04 16:12:16,INV-202604-0037,Online,Tania Cahyani,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-04-04 16:12:16,INV-202604-0037,Online,Tania Cahyani,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-04-05 08:07:48,INV-202604-0043,Online,Irfan Maulana,Binder A5,ATK,1,45000,QRIS
+2026-04-05 08:07:48,INV-202604-0043,Online,Irfan Maulana,Cat Air Sakura,Seni,1,78000,QRIS
+2026-04-05 19:52:26,INV-202604-0016,Offline,Nadia Permata,Penggaris 30cm,ATK,1,12000,Cash
+2026-04-05 19:52:26,INV-202604-0016,Offline,Nadia Permata,Krayon 24 Warna,Seni,1,55000,Cash
+2026-04-05 19:52:26,INV-202604-0016,Offline,Nadia Permata,Binder A5,ATK,3,45000,Cash
+2026-04-05 19:52:26,INV-202604-0016,Offline,Nadia Permata,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-04-06 07:23:05,INV-202604-0030,Offline,Bella Kusumawati,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-04-06 07:23:05,INV-202604-0030,Offline,Bella Kusumawati,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-04-06 07:23:05,INV-202604-0030,Offline,Bella Kusumawati,Novel Non-Fiksi,Buku,1,95000,Transfer Bank
+2026-04-06 07:23:05,INV-202604-0030,Offline,Bella Kusumawati,Kuas Set 12pc,Seni,2,65000,Transfer Bank
+2026-04-07 17:05:03,INV-202604-0027,Offline,Risa Amalia,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-04-07 17:05:03,INV-202604-0027,Offline,Risa Amalia,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-04-07 17:05:03,INV-202604-0027,Offline,Risa Amalia,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-04-08 09:12:02,INV-202604-0045,Offline,Fitri Rahayu,Sticky Notes Set,ATK,2,22000,Debit
+2026-04-08 09:12:02,INV-202604-0045,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-04-08 16:00:39,INV-202604-0013,Offline,Erlan Santoso,Origami 100 Sheet,Seni,3,30000,Cash
+2026-04-08 16:00:39,INV-202604-0013,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,1,95000,Cash
+2026-04-08 16:00:39,INV-202604-0013,Offline,Erlan Santoso,Cat Air Sakura,Seni,1,78000,Cash
+2026-04-09 08:42:29,INV-202604-0024,Offline,Layla Hasanah,Cat Air Sakura,Seni,2,78000,Debit
+2026-04-12 14:35:27,INV-202604-0023,Offline,Risa Amalia,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-04-12 14:35:27,INV-202604-0023,Offline,Risa Amalia,Krayon 24 Warna,Seni,2,55000,Transfer Bank
+2026-04-12 17:41:54,INV-202604-0042,Offline,Fitri Rahayu,Pembatas Buku Lucu,Aksesoris,2,10000,Cash
+2026-04-13 12:11:42,INV-202604-0041,Offline,Hesti Wulandari,Sketch Book A4,Seni,2,40000,Cash
+2026-04-14 00:55:57,INV-202604-0014,Offline,Risa Amalia,Sticky Notes Set,ATK,3,22000,Debit
+2026-04-14 00:55:57,INV-202604-0014,Offline,Risa Amalia,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-04-14 00:55:57,INV-202604-0014,Offline,Risa Amalia,Sketch Book A4,Seni,1,40000,Debit
+2026-04-14 04:51:43,INV-202604-0001,Online,Erlan Santoso,Mug Kucing Baca,Aksesoris,1,75000,Transfer Bank
+2026-04-14 04:51:43,INV-202604-0001,Online,Erlan Santoso,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-04-14 04:51:43,INV-202604-0001,Online,Erlan Santoso,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-04-14 04:51:43,INV-202604-0001,Online,Erlan Santoso,Binder A5,ATK,1,45000,Transfer Bank
+2026-04-14 13:34:52,INV-202604-0048,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-04-14 13:34:52,INV-202604-0048,Offline,Qori Fauzan,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-04-14 13:34:52,INV-202604-0048,Offline,Qori Fauzan,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-04-15 13:37:39,INV-202604-0004,Online,Kevin Pratama,Origami 100 Sheet,Seni,3,30000,Cash
+2026-04-15 13:37:39,INV-202604-0004,Online,Kevin Pratama,Binder A5,ATK,3,45000,Cash
+2026-04-15 13:37:39,INV-202604-0004,Online,Kevin Pratama,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-04-15 20:02:26,INV-202604-0035,Offline,Nadia Permata,Buku Resep Masakan,Buku,2,90000,Cash
+2026-04-15 20:02:26,INV-202604-0035,Offline,Nadia Permata,Pulpen Pilot,ATK,3,15000,Cash
+2026-04-15 20:02:26,INV-202604-0035,Offline,Nadia Permata,Novel Fiksi,Buku,2,85000,Cash
+2026-04-15 20:02:26,INV-202604-0035,Offline,Nadia Permata,Binder A5,ATK,3,45000,Cash
+2026-04-16 13:07:26,INV-202604-0007,Offline,Julia Anggraini,Stabilo 4 Warna,ATK,2,28000,QRIS
+2026-04-16 23:02:34,INV-202604-0029,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,2,35000,Transfer Bank
+2026-04-17 12:30:17,INV-202604-0011,Offline,Nadia Permata,Origami 100 Sheet,Seni,1,30000,Debit
+2026-04-17 12:30:17,INV-202604-0011,Offline,Nadia Permata,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-04-17 14:05:54,INV-202604-0036,Offline,Mario Setiawan,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-04-17 14:05:54,INV-202604-0036,Offline,Mario Setiawan,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-04-17 14:05:54,INV-202604-0036,Offline,Mario Setiawan,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-04-17 14:05:54,INV-202604-0036,Offline,Mario Setiawan,Pembatas Buku Lucu,Aksesoris,2,10000,Transfer Bank
+2026-04-18 09:14:30,INV-202604-0021,Offline,Gilang Nugraha,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-04-18 09:14:30,INV-202604-0021,Offline,Gilang Nugraha,Novel Fiksi,Buku,1,85000,Cash
+2026-04-18 09:14:30,INV-202604-0021,Offline,Gilang Nugraha,Binder A5,ATK,3,45000,Cash
+2026-04-18 09:14:30,INV-202604-0021,Offline,Gilang Nugraha,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-04-19 00:43:44,INV-202604-0003,Offline,Qori Fauzan,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-04-19 00:43:44,INV-202604-0003,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-04-19 00:43:44,INV-202604-0003,Offline,Qori Fauzan,Penggaris 30cm,ATK,2,12000,QRIS
+2026-04-19 22:36:21,INV-202604-0005,Offline,Tania Cahyani,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-04-19 22:36:21,INV-202604-0005,Offline,Tania Cahyani,Binder A5,ATK,2,45000,Cash
+2026-04-20 00:26:00,INV-202604-0034,Online,Oscar Wijaya,Penggaris 30cm,ATK,2,12000,Cash
+2026-04-20 00:26:00,INV-202604-0034,Online,Oscar Wijaya,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-04-21 04:09:26,INV-202604-0038,Offline,Alfian Budiman,Novel Non-Fiksi,Buku,3,95000,Debit
+2026-04-21 04:09:26,INV-202604-0038,Offline,Alfian Budiman,Penggaris 30cm,ATK,1,12000,Debit
+2026-04-21 04:09:26,INV-202604-0038,Offline,Alfian Budiman,Stabilo 4 Warna,ATK,1,28000,Debit
+2026-04-21 04:09:26,INV-202604-0038,Offline,Alfian Budiman,Krayon 24 Warna,Seni,1,55000,Debit
+2026-04-21 08:14:12,INV-202604-0040,Offline,Tania Cahyani,Novel Fiksi,Buku,3,85000,Transfer Bank
+2026-04-21 08:14:12,INV-202604-0040,Offline,Tania Cahyani,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-04-21 13:04:51,INV-202604-0002,Offline,Qori Fauzan,Penggaris 30cm,ATK,1,12000,Cash
+2026-04-21 13:04:51,INV-202604-0002,Offline,Qori Fauzan,Binder A5,ATK,1,45000,Cash
+2026-04-24 18:54:39,INV-202604-0009,Offline,Erlan Santoso,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-04-26 02:39:05,INV-202604-0028,Online,Bella Kusumawati,Buku Pelajaran SMP,Buku,3,75000,Debit
+2026-04-26 02:39:05,INV-202604-0028,Online,Bella Kusumawati,Binder A5,ATK,1,45000,Debit
+2026-04-26 02:39:05,INV-202604-0028,Online,Bella Kusumawati,Kalender Meja 2026,Aksesoris,2,35000,Debit
+2026-04-26 02:39:05,INV-202604-0028,Online,Bella Kusumawati,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-04-27 06:12:49,INV-202604-0018,Offline,Hesti Wulandari,Kalender Meja 2026,Aksesoris,2,35000,Transfer Bank
+2026-04-27 06:12:49,INV-202604-0018,Offline,Hesti Wulandari,Krayon 24 Warna,Seni,2,55000,Transfer Bank
+2026-04-27 12:19:10,INV-202604-0012,Offline,Nadia Permata,Stabilo 4 Warna,ATK,1,28000,Debit
+2026-04-27 12:19:10,INV-202604-0012,Offline,Nadia Permata,Sketch Book A4,Seni,1,40000,Debit
+2026-04-27 12:19:10,INV-202604-0012,Offline,Nadia Permata,Kalender Meja 2026,Aksesoris,2,35000,Debit
+2026-04-28 00:15:35,INV-202604-0025,Online,Kevin Pratama,Pulpen Pilot,ATK,2,15000,Debit
+2026-04-28 00:15:35,INV-202604-0025,Online,Kevin Pratama,Sketch Book A4,Seni,3,40000,Debit
+2026-04-28 00:15:35,INV-202604-0025,Online,Kevin Pratama,Krayon 24 Warna,Seni,3,55000,Debit
+2026-04-28 16:36:59,INV-202604-0015,Offline,Nadia Permata,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-04-28 17:20:17,INV-202604-0008,Online,Alfian Budiman,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-04-28 22:31:47,INV-202604-0017,Offline,Tania Cahyani,Pulpen Pilot,ATK,3,15000,QRIS
+2026-04-28 22:31:47,INV-202604-0017,Offline,Tania Cahyani,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-04-29 10:20:07,INV-202604-0010,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-04-29 10:20:07,INV-202604-0010,Offline,Mario Setiawan,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-04-29 10:20:07,INV-202604-0010,Offline,Mario Setiawan,Kuas Set 12pc,Seni,1,65000,Debit
+2026-04-29 10:20:07,INV-202604-0010,Offline,Mario Setiawan,Krayon 24 Warna,Seni,1,55000,Debit
+2026-04-29 11:29:20,INV-202604-0033,Offline,Tania Cahyani,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-04-29 11:29:20,INV-202604-0033,Offline,Tania Cahyani,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-04-29 11:29:20,INV-202604-0033,Offline,Tania Cahyani,Binder A5,ATK,3,45000,QRIS
+2026-04-29 18:07:49,INV-202604-0050,Offline,Kevin Pratama,Novel Fiksi,Buku,3,85000,Debit
+2026-04-29 18:07:49,INV-202604-0050,Offline,Kevin Pratama,Cat Air Sakura,Seni,2,78000,Debit
+2026-04-30 06:02:49,INV-202604-0006,Offline,Surya Prabowo,Kuas Set 12pc,Seni,2,65000,Debit
+2026-04-30 06:02:49,INV-202604-0006,Offline,Surya Prabowo,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-04-30 06:02:49,INV-202604-0006,Offline,Surya Prabowo,Krayon 24 Warna,Seni,2,55000,Debit
+2026-05-01 01:38:10,INV-202605-0034,Offline,Oscar Wijaya,Pulpen Pilot,ATK,3,15000,Cash
+2026-05-02 16:55:50,INV-202605-0010,Offline,Irfan Maulana,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-05-02 16:55:50,INV-202605-0010,Offline,Irfan Maulana,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-05-02 16:55:50,INV-202605-0010,Offline,Irfan Maulana,Mug Kucing Baca,Aksesoris,3,75000,QRIS
+2026-05-02 16:55:50,INV-202605-0010,Offline,Irfan Maulana,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-05-02 23:22:24,INV-202605-0043,Online,Hesti Wulandari,Cat Air Sakura,Seni,2,78000,Debit
+2026-05-02 23:22:24,INV-202605-0043,Online,Hesti Wulandari,Buku Resep Masakan,Buku,2,90000,Debit
+2026-05-02 23:22:24,INV-202605-0043,Online,Hesti Wulandari,Krayon 24 Warna,Seni,2,55000,Debit
+2026-05-03 08:24:21,INV-202605-0002,Offline,Hesti Wulandari,Penggaris 30cm,ATK,2,12000,Debit
+2026-05-03 08:24:21,INV-202605-0002,Offline,Hesti Wulandari,Origami 100 Sheet,Seni,1,30000,Debit
+2026-05-05 02:39:24,INV-202605-0036,Offline,Irfan Maulana,Pulpen Pilot,ATK,3,15000,Cash
+2026-05-05 02:39:24,INV-202605-0036,Offline,Irfan Maulana,Sketch Book A4,Seni,1,40000,Cash
+2026-05-05 02:39:24,INV-202605-0036,Offline,Irfan Maulana,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-05-05 08:14:40,INV-202605-0018,Offline,Layla Hasanah,Pembatas Buku Lucu,Aksesoris,2,10000,QRIS
+2026-05-05 08:14:40,INV-202605-0018,Offline,Layla Hasanah,Tas Totebag Buku,Aksesoris,1,85000,QRIS
+2026-05-05 08:14:40,INV-202605-0018,Offline,Layla Hasanah,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-05-05 11:54:32,INV-202605-0003,Offline,Risa Amalia,Binder A5,ATK,3,45000,QRIS
+2026-05-05 11:54:32,INV-202605-0003,Offline,Risa Amalia,Sketch Book A4,Seni,1,40000,QRIS
+2026-05-06 10:09:32,INV-202605-0031,Offline,Hesti Wulandari,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-05-06 10:09:32,INV-202605-0031,Offline,Hesti Wulandari,Sticky Notes Set,ATK,2,22000,Debit
+2026-05-06 21:07:48,INV-202605-0005,Offline,Dina Puspitasari,Kuas Set 12pc,Seni,2,65000,Cash
+2026-05-06 21:07:48,INV-202605-0005,Offline,Dina Puspitasari,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-05-06 21:07:48,INV-202605-0005,Offline,Dina Puspitasari,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-05-06 21:07:48,INV-202605-0005,Offline,Dina Puspitasari,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-05-06 22:24:53,INV-202605-0050,Offline,Surya Prabowo,Kuas Set 12pc,Seni,2,65000,Cash
+2026-05-06 22:24:53,INV-202605-0050,Offline,Surya Prabowo,Cat Air Sakura,Seni,2,78000,Cash
+2026-05-06 22:24:53,INV-202605-0050,Offline,Surya Prabowo,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-05-06 22:24:53,INV-202605-0050,Offline,Surya Prabowo,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-05-07 07:23:27,INV-202605-0008,Offline,Bella Kusumawati,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-05-07 07:23:27,INV-202605-0008,Offline,Bella Kusumawati,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-05-07 07:23:27,INV-202605-0008,Offline,Bella Kusumawati,Binder A5,ATK,3,45000,Transfer Bank
+2026-05-07 11:03:31,INV-202605-0012,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-05-08 16:29:52,INV-202605-0022,Offline,Chandra Irawan,Buku Resep Masakan,Buku,2,90000,Cash
+2026-05-08 16:29:52,INV-202605-0022,Offline,Chandra Irawan,Kalender Meja 2026,Aksesoris,1,35000,Cash
+2026-05-08 18:16:40,INV-202605-0024,Offline,Qori Fauzan,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-05-08 18:16:40,INV-202605-0024,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-05-10 03:48:41,INV-202605-0041,Offline,Bella Kusumawati,Pulpen Pilot,ATK,2,15000,Cash
+2026-05-10 16:09:51,INV-202605-0020,Offline,Priska Tanoto,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-05-10 16:09:51,INV-202605-0020,Offline,Priska Tanoto,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-05-11 13:07:57,INV-202605-0015,Online,Erlan Santoso,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-05-11 13:07:57,INV-202605-0015,Online,Erlan Santoso,Buku Resep Masakan,Buku,3,90000,Cash
+2026-05-11 13:07:57,INV-202605-0015,Online,Erlan Santoso,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-05-11 22:23:26,INV-202605-0038,Offline,Irfan Maulana,Penggaris 30cm,ATK,3,12000,Transfer Bank
+2026-05-11 22:23:26,INV-202605-0038,Offline,Irfan Maulana,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-05-11 22:23:26,INV-202605-0038,Offline,Irfan Maulana,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-05-12 13:08:24,INV-202605-0037,Offline,Julia Anggraini,Buku Pelajaran SMP,Buku,3,75000,Transfer Bank
+2026-05-12 13:08:24,INV-202605-0037,Offline,Julia Anggraini,Binder A5,ATK,2,45000,Transfer Bank
+2026-05-12 13:08:24,INV-202605-0037,Offline,Julia Anggraini,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-05-12 13:08:24,INV-202605-0037,Offline,Julia Anggraini,Penggaris 30cm,ATK,2,12000,Transfer Bank
+2026-05-12 23:04:17,INV-202605-0009,Offline,Oscar Wijaya,Krayon 24 Warna,Seni,2,55000,Debit
+2026-05-13 08:42:42,INV-202605-0047,Offline,Dina Puspitasari,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-05-13 08:42:42,INV-202605-0047,Offline,Dina Puspitasari,Mug Kucing Baca,Aksesoris,2,75000,Transfer Bank
+2026-05-13 08:42:42,INV-202605-0047,Offline,Dina Puspitasari,Kalender Meja 2026,Aksesoris,3,35000,Transfer Bank
+2026-05-13 08:42:42,INV-202605-0047,Offline,Dina Puspitasari,Binder A5,ATK,2,45000,Transfer Bank
+2026-05-14 09:55:39,INV-202605-0045,Offline,Oscar Wijaya,Sketch Book A4,Seni,1,40000,QRIS
+2026-05-14 09:55:39,INV-202605-0045,Offline,Oscar Wijaya,Buku Resep Masakan,Buku,3,90000,QRIS
+2026-05-14 09:55:39,INV-202605-0045,Offline,Oscar Wijaya,Buku Pelajaran SMP,Buku,3,75000,QRIS
+2026-05-14 09:55:39,INV-202605-0045,Offline,Oscar Wijaya,Novel Fiksi,Buku,3,85000,QRIS
+2026-05-14 15:31:15,INV-202605-0051,Offline,Dina Puspitasari,Novel Fiksi,Buku,1,85000,Debit
+2026-05-14 15:31:15,INV-202605-0051,Offline,Dina Puspitasari,Krayon 24 Warna,Seni,3,55000,Debit
+2026-05-14 15:31:15,INV-202605-0051,Offline,Dina Puspitasari,Stabilo 4 Warna,ATK,3,28000,Debit
+2026-05-14 15:31:15,INV-202605-0051,Offline,Dina Puspitasari,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-05-14 20:55:46,INV-202605-0042,Offline,Gilang Nugraha,Pulpen Pilot,ATK,3,15000,QRIS
+2026-05-14 20:55:46,INV-202605-0042,Offline,Gilang Nugraha,Binder A5,ATK,2,45000,QRIS
+2026-05-15 03:14:30,INV-202605-0025,Offline,Chandra Irawan,Novel Non-Fiksi,Buku,1,95000,Cash
+2026-05-15 03:14:30,INV-202605-0025,Offline,Chandra Irawan,Penggaris 30cm,ATK,3,12000,Cash
+2026-05-15 03:14:30,INV-202605-0025,Offline,Chandra Irawan,Kuas Set 12pc,Seni,3,65000,Cash
+2026-05-15 03:14:30,INV-202605-0025,Offline,Chandra Irawan,Pulpen Pilot,ATK,3,15000,Cash
+2026-05-15 05:47:31,INV-202605-0016,Offline,Hesti Wulandari,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-05-15 05:47:31,INV-202605-0016,Offline,Hesti Wulandari,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-05-15 20:20:30,INV-202605-0021,Offline,Oscar Wijaya,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-05-15 20:20:30,INV-202605-0021,Offline,Oscar Wijaya,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-05-16 16:58:22,INV-202605-0029,Offline,Chandra Irawan,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-05-16 16:58:22,INV-202605-0029,Offline,Chandra Irawan,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-05-17 13:50:14,INV-202605-0030,Offline,Risa Amalia,Penggaris 30cm,ATK,3,12000,QRIS
+2026-05-17 13:50:14,INV-202605-0030,Offline,Risa Amalia,Stiker Aesthetic,Aksesoris,3,8000,QRIS
+2026-05-17 13:50:14,INV-202605-0030,Offline,Risa Amalia,Sticky Notes Set,ATK,1,22000,QRIS
+2026-05-18 11:23:18,INV-202605-0046,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-05-19 04:55:19,INV-202605-0028,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,1,65000,Debit
+2026-05-19 04:55:19,INV-202605-0028,Offline,Fitri Rahayu,Buku Pelajaran SMP,Buku,2,75000,Debit
+2026-05-19 04:55:19,INV-202605-0028,Offline,Fitri Rahayu,Novel Fiksi,Buku,1,85000,Debit
+2026-05-19 08:21:51,INV-202605-0052,Online,Julia Anggraini,Sticky Notes Set,ATK,2,22000,Transfer Bank
+2026-05-19 23:14:25,INV-202605-0017,Offline,Bella Kusumawati,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-05-20 09:35:58,INV-202605-0040,Offline,Chandra Irawan,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-05-20 09:35:58,INV-202605-0040,Offline,Chandra Irawan,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-05-20 15:42:50,INV-202605-0044,Offline,Julia Anggraini,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-05-20 15:42:50,INV-202605-0044,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-05-21 05:26:38,INV-202605-0039,Offline,Kevin Pratama,Novel Non-Fiksi,Buku,1,95000,Cash
+2026-05-21 18:22:40,INV-202605-0049,Offline,Tania Cahyani,Binder A5,ATK,3,45000,QRIS
+2026-05-21 18:22:40,INV-202605-0049,Offline,Tania Cahyani,Sticky Notes Set,ATK,2,22000,QRIS
+2026-05-21 18:22:40,INV-202605-0049,Offline,Tania Cahyani,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-05-21 20:04:45,INV-202605-0023,Offline,Chandra Irawan,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-05-21 20:04:45,INV-202605-0023,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-05-22 02:57:59,INV-202605-0019,Offline,Risa Amalia,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-05-22 02:57:59,INV-202605-0019,Offline,Risa Amalia,Origami 100 Sheet,Seni,3,30000,Cash
+2026-05-22 02:57:59,INV-202605-0019,Offline,Risa Amalia,Tas Totebag Buku,Aksesoris,3,85000,Cash
+2026-05-22 02:57:59,INV-202605-0019,Offline,Risa Amalia,Sticky Notes Set,ATK,1,22000,Cash
+2026-05-22 06:52:39,INV-202605-0053,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-05-22 06:52:39,INV-202605-0053,Offline,Chandra Irawan,Sketch Book A4,Seni,3,40000,QRIS
+2026-05-22 06:52:39,INV-202605-0053,Offline,Chandra Irawan,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-05-22 06:52:39,INV-202605-0053,Offline,Chandra Irawan,Pulpen Pilot,ATK,1,15000,QRIS
+2026-05-24 14:34:39,INV-202605-0033,Offline,Gilang Nugraha,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-05-24 14:34:39,INV-202605-0033,Offline,Gilang Nugraha,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-05-26 01:19:13,INV-202605-0011,Offline,Erlan Santoso,Kuas Set 12pc,Seni,2,65000,Transfer Bank
+2026-05-26 06:28:57,INV-202605-0026,Offline,Bella Kusumawati,Novel Fiksi,Buku,3,85000,Debit
+2026-05-26 08:31:52,INV-202605-0001,Offline,Oscar Wijaya,Binder A5,ATK,2,45000,Cash
+2026-05-26 08:31:52,INV-202605-0001,Offline,Oscar Wijaya,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-05-26 13:34:25,INV-202605-0014,Offline,Hesti Wulandari,Binder A5,ATK,1,45000,Cash
+2026-05-26 13:34:25,INV-202605-0014,Offline,Hesti Wulandari,Novel Fiksi,Buku,3,85000,Cash
+2026-05-26 13:34:25,INV-202605-0014,Offline,Hesti Wulandari,Krayon 24 Warna,Seni,3,55000,Cash
+2026-05-27 00:51:34,INV-202605-0032,Offline,Oscar Wijaya,Pembatas Buku Lucu,Aksesoris,2,10000,Cash
+2026-05-27 00:51:34,INV-202605-0032,Offline,Oscar Wijaya,Sticky Notes Set,ATK,2,22000,Cash
+2026-05-27 00:51:34,INV-202605-0032,Offline,Oscar Wijaya,Cat Air Sakura,Seni,3,78000,Cash
+2026-05-27 00:51:34,INV-202605-0032,Offline,Oscar Wijaya,Origami 100 Sheet,Seni,1,30000,Cash
+2026-05-28 12:26:10,INV-202605-0004,Offline,Kevin Pratama,Pulpen Pilot,ATK,2,15000,Debit
+2026-05-28 12:26:10,INV-202605-0004,Offline,Kevin Pratama,Kalender Meja 2026,Aksesoris,2,35000,Debit
+2026-05-28 12:26:10,INV-202605-0004,Offline,Kevin Pratama,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-05-28 21:56:39,INV-202605-0007,Offline,Kevin Pratama,Binder A5,ATK,3,45000,Cash
+2026-05-29 21:08:25,INV-202605-0035,Offline,Layla Hasanah,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-05-29 21:08:25,INV-202605-0035,Offline,Layla Hasanah,Pembatas Buku Lucu,Aksesoris,2,10000,Debit
+2026-05-29 21:08:25,INV-202605-0035,Offline,Layla Hasanah,Krayon 24 Warna,Seni,1,55000,Debit
+2026-05-29 22:46:23,INV-202605-0048,Online,Hesti Wulandari,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-05-29 22:46:23,INV-202605-0048,Online,Hesti Wulandari,Pembatas Buku Lucu,Aksesoris,2,10000,Transfer Bank
+2026-05-29 22:46:23,INV-202605-0048,Online,Hesti Wulandari,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-05-29 22:46:23,INV-202605-0048,Online,Hesti Wulandari,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-05-31 06:30:53,INV-202605-0006,Offline,Erlan Santoso,Pembatas Buku Lucu,Aksesoris,2,10000,Cash
+2026-05-31 06:30:53,INV-202605-0006,Offline,Erlan Santoso,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-05-31 11:02:22,INV-202605-0013,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-05-31 11:02:22,INV-202605-0013,Offline,Julia Anggraini,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-05-31 11:02:22,INV-202605-0013,Offline,Julia Anggraini,Buku Resep Masakan,Buku,3,90000,QRIS
+2026-05-31 22:33:13,INV-202605-0027,Online,Chandra Irawan,Pulpen Pilot,ATK,2,15000,QRIS
+2026-05-31 22:33:13,INV-202605-0027,Online,Chandra Irawan,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-05-31 22:33:13,INV-202605-0027,Online,Chandra Irawan,Sticky Notes Set,ATK,1,22000,QRIS
+2026-05-31 22:33:13,INV-202605-0027,Online,Chandra Irawan,Penggaris 30cm,ATK,1,12000,QRIS
+2026-06-01 01:17:23,INV-202606-0044,Offline,Priska Tanoto,Krayon 24 Warna,Seni,1,55000,Cash
+2026-06-01 08:24:42,INV-202606-0007,Offline,Kevin Pratama,Buku Resep Masakan,Buku,3,90000,QRIS
+2026-06-01 08:24:42,INV-202606-0007,Offline,Kevin Pratama,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-06-01 08:24:42,INV-202606-0007,Offline,Kevin Pratama,Novel Fiksi,Buku,3,85000,QRIS
+2026-06-01 08:24:42,INV-202606-0007,Offline,Kevin Pratama,Sketch Book A4,Seni,1,40000,QRIS
+2026-06-02 21:55:55,INV-202606-0050,Offline,Oscar Wijaya,Penggaris 30cm,ATK,2,12000,QRIS
+2026-06-02 21:55:55,INV-202606-0050,Offline,Oscar Wijaya,Sketch Book A4,Seni,1,40000,QRIS
+2026-06-02 21:55:55,INV-202606-0050,Offline,Oscar Wijaya,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-06-02 21:55:55,INV-202606-0050,Offline,Oscar Wijaya,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-06-04 02:30:34,INV-202606-0025,Offline,Irfan Maulana,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-06-04 23:07:11,INV-202606-0020,Offline,Priska Tanoto,Buku Resep Masakan,Buku,2,90000,Debit
+2026-06-04 23:43:01,INV-202606-0017,Offline,Risa Amalia,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-06-05 01:58:19,INV-202606-0005,Offline,Kevin Pratama,Cat Air Sakura,Seni,3,78000,Cash
+2026-06-05 01:58:19,INV-202606-0005,Offline,Kevin Pratama,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-06-05 01:58:19,INV-202606-0005,Offline,Kevin Pratama,Sketch Book A4,Seni,2,40000,Cash
+2026-06-06 03:07:36,INV-202606-0002,Offline,Irfan Maulana,Stabilo 4 Warna,ATK,3,28000,QRIS
+2026-06-06 03:07:36,INV-202606-0002,Offline,Irfan Maulana,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-06-06 03:07:36,INV-202606-0002,Offline,Irfan Maulana,Sketch Book A4,Seni,1,40000,QRIS
+2026-06-06 05:11:55,INV-202606-0022,Offline,Qori Fauzan,Buku Resep Masakan,Buku,3,90000,Cash
+2026-06-06 06:47:02,INV-202606-0049,Offline,Qori Fauzan,Cat Air Sakura,Seni,2,78000,QRIS
+2026-06-06 06:47:02,INV-202606-0049,Offline,Qori Fauzan,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-06-06 06:47:02,INV-202606-0049,Offline,Qori Fauzan,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-06-06 06:47:02,INV-202606-0049,Offline,Qori Fauzan,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-06-07 00:19:48,INV-202606-0040,Offline,Nadia Permata,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-06-11 20:45:36,INV-202606-0043,Offline,Risa Amalia,Binder A5,ATK,2,45000,Cash
+2026-06-11 20:45:36,INV-202606-0043,Offline,Risa Amalia,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-06-11 20:45:36,INV-202606-0043,Offline,Risa Amalia,Krayon 24 Warna,Seni,2,55000,Cash
+2026-06-12 02:08:04,INV-202606-0029,Online,Risa Amalia,Sticky Notes Set,ATK,2,22000,Debit
+2026-06-12 02:08:04,INV-202606-0029,Online,Risa Amalia,Stabilo 4 Warna,ATK,3,28000,Debit
+2026-06-12 02:26:12,INV-202606-0023,Offline,Surya Prabowo,Sticky Notes Set,ATK,3,22000,Cash
+2026-06-12 02:26:12,INV-202606-0023,Offline,Surya Prabowo,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-06-12 02:26:12,INV-202606-0023,Offline,Surya Prabowo,Binder A5,ATK,1,45000,Cash
+2026-06-12 02:26:12,INV-202606-0023,Offline,Surya Prabowo,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-06-12 18:16:15,INV-202606-0033,Online,Tania Cahyani,Pulpen Pilot,ATK,3,15000,Debit
+2026-06-12 18:16:15,INV-202606-0033,Online,Tania Cahyani,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-06-12 18:16:15,INV-202606-0033,Online,Tania Cahyani,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-06-12 18:16:15,INV-202606-0033,Online,Tania Cahyani,Stiker Aesthetic,Aksesoris,2,8000,Debit
+2026-06-12 21:56:01,INV-202606-0036,Offline,Risa Amalia,Penggaris 30cm,ATK,3,12000,QRIS
+2026-06-12 21:56:01,INV-202606-0036,Offline,Risa Amalia,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-06-12 21:56:01,INV-202606-0036,Offline,Risa Amalia,Sketch Book A4,Seni,3,40000,QRIS
+2026-06-12 21:56:01,INV-202606-0036,Offline,Risa Amalia,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-06-13 07:27:05,INV-202606-0034,Offline,Fitri Rahayu,Cat Air Sakura,Seni,2,78000,Debit
+2026-06-13 07:27:05,INV-202606-0034,Offline,Fitri Rahayu,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-06-13 07:27:05,INV-202606-0034,Offline,Fitri Rahayu,Sketch Book A4,Seni,3,40000,Debit
+2026-06-13 07:27:05,INV-202606-0034,Offline,Fitri Rahayu,Buku Pelajaran SMP,Buku,3,75000,Debit
+2026-06-13 08:46:23,INV-202606-0045,Offline,Erlan Santoso,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-06-13 08:46:23,INV-202606-0045,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,1,95000,QRIS
+2026-06-13 08:46:23,INV-202606-0045,Offline,Erlan Santoso,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-06-13 08:46:23,INV-202606-0045,Offline,Erlan Santoso,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-06-13 09:03:27,INV-202606-0016,Offline,Tania Cahyani,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-06-13 12:56:56,INV-202606-0048,Offline,Julia Anggraini,Novel Non-Fiksi,Buku,1,95000,Transfer Bank
+2026-06-13 12:56:56,INV-202606-0048,Offline,Julia Anggraini,Krayon 24 Warna,Seni,2,55000,Transfer Bank
+2026-06-13 12:56:56,INV-202606-0048,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-06-13 12:56:56,INV-202606-0048,Offline,Julia Anggraini,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-06-13 14:03:26,INV-202606-0026,Offline,Layla Hasanah,Sketch Book A4,Seni,3,40000,Debit
+2026-06-13 14:03:26,INV-202606-0026,Offline,Layla Hasanah,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-06-13 14:03:26,INV-202606-0026,Offline,Layla Hasanah,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-06-13 14:03:26,INV-202606-0026,Offline,Layla Hasanah,Buku Resep Masakan,Buku,1,90000,Debit
+2026-06-14 04:13:18,INV-202606-0003,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-06-14 04:13:18,INV-202606-0003,Offline,Fitri Rahayu,Origami 100 Sheet,Seni,1,30000,Debit
+2026-06-14 09:37:58,INV-202606-0052,Offline,Julia Anggraini,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-06-14 09:37:58,INV-202606-0052,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-06-14 09:37:58,INV-202606-0052,Offline,Julia Anggraini,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-06-14 09:37:58,INV-202606-0052,Offline,Julia Anggraini,Buku Pelajaran SMP,Buku,3,75000,QRIS
+2026-06-14 20:00:44,INV-202606-0004,Offline,Irfan Maulana,Buku Resep Masakan,Buku,3,90000,Cash
+2026-06-14 20:00:44,INV-202606-0004,Offline,Irfan Maulana,Sticky Notes Set,ATK,2,22000,Cash
+2026-06-14 20:00:44,INV-202606-0004,Offline,Irfan Maulana,Pulpen Pilot,ATK,3,15000,Cash
+2026-06-15 21:09:29,INV-202606-0012,Offline,Dina Puspitasari,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-06-16 17:58:56,INV-202606-0042,Offline,Irfan Maulana,Mug Kucing Baca,Aksesoris,1,75000,QRIS
+2026-06-16 17:58:56,INV-202606-0042,Offline,Irfan Maulana,Sticky Notes Set,ATK,2,22000,QRIS
+2026-06-17 13:13:59,INV-202606-0030,Offline,Fitri Rahayu,Binder A5,ATK,3,45000,Cash
+2026-06-17 13:13:59,INV-202606-0030,Offline,Fitri Rahayu,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-06-18 16:43:51,INV-202606-0009,Offline,Layla Hasanah,Pulpen Pilot,ATK,2,15000,QRIS
+2026-06-18 16:43:51,INV-202606-0009,Offline,Layla Hasanah,Pembatas Buku Lucu,Aksesoris,2,10000,QRIS
+2026-06-18 16:43:51,INV-202606-0009,Offline,Layla Hasanah,Sticky Notes Set,ATK,3,22000,QRIS
+2026-06-18 16:43:51,INV-202606-0009,Offline,Layla Hasanah,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-06-18 18:29:00,INV-202606-0037,Offline,Nadia Permata,Sketch Book A4,Seni,3,40000,Debit
+2026-06-18 18:29:00,INV-202606-0037,Offline,Nadia Permata,Novel Fiksi,Buku,2,85000,Debit
+2026-06-18 18:29:00,INV-202606-0037,Offline,Nadia Permata,Novel Non-Fiksi,Buku,1,95000,Debit
+2026-06-18 18:29:00,INV-202606-0037,Offline,Nadia Permata,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-06-19 01:45:02,INV-202606-0051,Online,Erlan Santoso,Kalender Meja 2026,Aksesoris,3,35000,Debit
+2026-06-19 01:45:02,INV-202606-0051,Online,Erlan Santoso,Sketch Book A4,Seni,3,40000,Debit
+2026-06-19 05:56:21,INV-202606-0018,Offline,Irfan Maulana,Cat Air Sakura,Seni,1,78000,Cash
+2026-06-19 05:56:21,INV-202606-0018,Offline,Irfan Maulana,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-06-19 05:56:21,INV-202606-0018,Offline,Irfan Maulana,Pulpen Pilot,ATK,3,15000,Cash
+2026-06-19 05:56:21,INV-202606-0018,Offline,Irfan Maulana,Novel Fiksi,Buku,2,85000,Cash
+2026-06-19 06:16:58,INV-202606-0047,Offline,Qori Fauzan,Tas Totebag Buku,Aksesoris,2,85000,Transfer Bank
+2026-06-19 06:16:58,INV-202606-0047,Offline,Qori Fauzan,Binder A5,ATK,2,45000,Transfer Bank
+2026-06-19 06:16:58,INV-202606-0047,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-06-19 06:16:58,INV-202606-0047,Offline,Qori Fauzan,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-06-19 19:29:08,INV-202606-0006,Offline,Tania Cahyani,Sticky Notes Set,ATK,3,22000,Debit
+2026-06-19 19:29:08,INV-202606-0006,Offline,Tania Cahyani,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-06-20 08:12:10,INV-202606-0015,Online,Oscar Wijaya,Penggaris 30cm,ATK,2,12000,Transfer Bank
+2026-06-20 08:12:10,INV-202606-0015,Online,Oscar Wijaya,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-06-20 08:12:10,INV-202606-0015,Online,Oscar Wijaya,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-06-21 01:25:12,INV-202606-0021,Offline,Nadia Permata,Krayon 24 Warna,Seni,2,55000,Debit
+2026-06-21 01:25:12,INV-202606-0021,Offline,Nadia Permata,Buku Resep Masakan,Buku,3,90000,Debit
+2026-06-21 02:40:40,INV-202606-0035,Offline,Oscar Wijaya,Mug Kucing Baca,Aksesoris,3,75000,QRIS
+2026-06-21 02:40:40,INV-202606-0035,Offline,Oscar Wijaya,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-06-21 02:40:40,INV-202606-0035,Offline,Oscar Wijaya,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-06-22 00:07:13,INV-202606-0010,Online,Bella Kusumawati,Penggaris 30cm,ATK,3,12000,Transfer Bank
+2026-06-22 00:07:13,INV-202606-0010,Online,Bella Kusumawati,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-06-22 10:06:44,INV-202606-0013,Offline,Nadia Permata,Sticky Notes Set,ATK,2,22000,Debit
+2026-06-22 10:06:44,INV-202606-0013,Offline,Nadia Permata,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-06-22 10:06:44,INV-202606-0013,Offline,Nadia Permata,Pembatas Buku Lucu,Aksesoris,1,10000,Debit
+2026-06-22 10:06:44,INV-202606-0013,Offline,Nadia Permata,Buku Pelajaran SMP,Buku,2,75000,Debit
+2026-06-22 12:37:47,INV-202606-0011,Online,Oscar Wijaya,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-06-22 21:18:33,INV-202606-0039,Offline,Mario Setiawan,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-06-22 21:18:33,INV-202606-0039,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-06-22 21:18:33,INV-202606-0039,Offline,Mario Setiawan,Novel Fiksi,Buku,1,85000,Transfer Bank
+2026-06-22 21:18:33,INV-202606-0039,Offline,Mario Setiawan,Penggaris 30cm,ATK,3,12000,Transfer Bank
+2026-06-23 01:14:19,INV-202606-0032,Offline,Layla Hasanah,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-06-23 01:14:19,INV-202606-0032,Offline,Layla Hasanah,Pulpen Pilot,ATK,2,15000,Cash
+2026-06-23 08:11:58,INV-202606-0024,Offline,Bella Kusumawati,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-06-23 08:11:58,INV-202606-0024,Offline,Bella Kusumawati,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-06-23 08:11:58,INV-202606-0024,Offline,Bella Kusumawati,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-06-23 08:11:58,INV-202606-0024,Offline,Bella Kusumawati,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-06-23 17:07:56,INV-202606-0028,Offline,Tania Cahyani,Sketch Book A4,Seni,2,40000,QRIS
+2026-06-24 16:06:00,INV-202606-0014,Offline,Surya Prabowo,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-06-24 16:06:00,INV-202606-0014,Offline,Surya Prabowo,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-06-25 01:34:56,INV-202606-0019,Offline,Layla Hasanah,Mug Kucing Baca,Aksesoris,1,75000,Debit
+2026-06-26 10:05:25,INV-202606-0001,Online,Layla Hasanah,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-06-26 10:05:25,INV-202606-0001,Online,Layla Hasanah,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-06-26 10:05:25,INV-202606-0001,Online,Layla Hasanah,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-06-27 09:32:28,INV-202606-0038,Offline,Qori Fauzan,Krayon 24 Warna,Seni,2,55000,Debit
+2026-06-27 09:32:28,INV-202606-0038,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-06-27 19:58:39,INV-202606-0041,Offline,Gilang Nugraha,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-06-27 19:58:39,INV-202606-0041,Offline,Gilang Nugraha,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-06-27 19:58:39,INV-202606-0041,Offline,Gilang Nugraha,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-06-27 19:58:39,INV-202606-0041,Offline,Gilang Nugraha,Origami 100 Sheet,Seni,3,30000,Cash
+2026-06-28 14:10:08,INV-202606-0031,Online,Surya Prabowo,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-06-28 14:10:08,INV-202606-0031,Online,Surya Prabowo,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-06-28 14:10:08,INV-202606-0031,Online,Surya Prabowo,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-06-29 00:10:07,INV-202606-0046,Offline,Kevin Pratama,Sketch Book A4,Seni,1,40000,Cash
+2026-06-29 00:10:07,INV-202606-0046,Offline,Kevin Pratama,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-06-30 03:30:32,INV-202606-0027,Offline,Risa Amalia,Binder A5,ATK,2,45000,Debit
+2026-06-30 03:30:32,INV-202606-0027,Offline,Risa Amalia,Origami 100 Sheet,Seni,1,30000,Debit
+2026-06-30 22:25:51,INV-202606-0008,Offline,Irfan Maulana,Pulpen Pilot,ATK,2,15000,QRIS
+2026-07-01 09:46:09,INV-202607-0025,Offline,Risa Amalia,Cat Air Sakura,Seni,2,78000,Transfer Bank
+2026-07-01 09:46:09,INV-202607-0025,Offline,Risa Amalia,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-07-01 09:46:09,INV-202607-0025,Offline,Risa Amalia,Kalender Meja 2026,Aksesoris,3,35000,Transfer Bank
+2026-07-01 10:31:23,INV-202607-0044,Offline,Erlan Santoso,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-07-01 10:31:23,INV-202607-0044,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-07-01 10:31:23,INV-202607-0044,Offline,Erlan Santoso,Penggaris 30cm,ATK,3,12000,QRIS
+2026-07-02 02:16:11,INV-202607-0023,Online,Irfan Maulana,Pulpen Pilot,ATK,3,15000,Cash
+2026-07-02 02:16:11,INV-202607-0023,Online,Irfan Maulana,Origami 100 Sheet,Seni,1,30000,Cash
+2026-07-02 02:16:11,INV-202607-0023,Online,Irfan Maulana,Sticky Notes Set,ATK,1,22000,Cash
+2026-07-02 15:05:47,INV-202607-0007,Offline,Priska Tanoto,Novel Non-Fiksi,Buku,2,95000,Transfer Bank
+2026-07-02 15:05:47,INV-202607-0007,Offline,Priska Tanoto,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-07-02 15:58:04,INV-202607-0026,Online,Kevin Pratama,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-07-02 15:58:04,INV-202607-0026,Online,Kevin Pratama,Novel Non-Fiksi,Buku,1,95000,Transfer Bank
+2026-07-02 15:58:04,INV-202607-0026,Online,Kevin Pratama,Binder A5,ATK,1,45000,Transfer Bank
+2026-07-03 05:31:13,INV-202607-0037,Offline,Priska Tanoto,Pulpen Pilot,ATK,1,15000,Cash
+2026-07-03 05:31:13,INV-202607-0037,Offline,Priska Tanoto,Cat Air Sakura,Seni,2,78000,Cash
+2026-07-03 05:31:13,INV-202607-0037,Offline,Priska Tanoto,Sketch Book A4,Seni,1,40000,Cash
+2026-07-03 05:31:13,INV-202607-0037,Offline,Priska Tanoto,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-07-03 09:53:30,INV-202607-0049,Online,Priska Tanoto,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-07-03 09:53:30,INV-202607-0049,Online,Priska Tanoto,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-07-03 09:53:30,INV-202607-0049,Online,Priska Tanoto,Pulpen Pilot,ATK,3,15000,QRIS
+2026-07-03 09:53:30,INV-202607-0049,Online,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-07-05 11:59:27,INV-202607-0005,Online,Qori Fauzan,Pulpen Pilot,ATK,1,15000,Cash
+2026-07-06 08:53:30,INV-202607-0036,Offline,Bella Kusumawati,Buku Resep Masakan,Buku,1,90000,Transfer Bank
+2026-07-06 08:53:30,INV-202607-0036,Offline,Bella Kusumawati,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-07-06 08:53:30,INV-202607-0036,Offline,Bella Kusumawati,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-07-06 08:53:30,INV-202607-0036,Offline,Bella Kusumawati,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-07-06 21:22:19,INV-202607-0043,Offline,Surya Prabowo,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-07-06 21:22:19,INV-202607-0043,Offline,Surya Prabowo,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-07-06 21:22:19,INV-202607-0043,Offline,Surya Prabowo,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-07-06 21:22:19,INV-202607-0043,Offline,Surya Prabowo,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-07-07 05:23:05,INV-202607-0056,Online,Julia Anggraini,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-07-07 08:03:37,INV-202607-0048,Offline,Priska Tanoto,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-07-07 08:03:37,INV-202607-0048,Offline,Priska Tanoto,Novel Fiksi,Buku,1,85000,QRIS
+2026-07-07 14:19:51,INV-202607-0012,Offline,Hesti Wulandari,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-07-07 14:19:51,INV-202607-0012,Offline,Hesti Wulandari,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-07-07 14:19:51,INV-202607-0012,Offline,Hesti Wulandari,Binder A5,ATK,3,45000,Transfer Bank
+2026-07-07 16:55:31,INV-202607-0050,Offline,Fitri Rahayu,Penggaris 30cm,ATK,3,12000,Debit
+2026-07-07 16:55:31,INV-202607-0050,Offline,Fitri Rahayu,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-07-07 16:55:31,INV-202607-0050,Offline,Fitri Rahayu,Cat Air Sakura,Seni,3,78000,Debit
+2026-07-07 19:45:09,INV-202607-0029,Offline,Dina Puspitasari,Buku Pelajaran SMP,Buku,3,75000,Debit
+2026-07-08 12:52:57,INV-202607-0031,Online,Erlan Santoso,Kuas Set 12pc,Seni,2,65000,Debit
+2026-07-08 12:52:57,INV-202607-0031,Online,Erlan Santoso,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-07-08 12:52:57,INV-202607-0031,Online,Erlan Santoso,Stiker Aesthetic,Aksesoris,1,8000,Debit
+2026-07-08 12:52:57,INV-202607-0031,Online,Erlan Santoso,Origami 100 Sheet,Seni,3,30000,Debit
+2026-07-08 21:58:41,INV-202607-0039,Offline,Surya Prabowo,Sticky Notes Set,ATK,1,22000,Cash
+2026-07-08 21:58:41,INV-202607-0039,Offline,Surya Prabowo,Sketch Book A4,Seni,3,40000,Cash
+2026-07-09 09:52:43,INV-202607-0047,Offline,Priska Tanoto,Pulpen Pilot,ATK,3,15000,QRIS
+2026-07-09 09:52:43,INV-202607-0047,Offline,Priska Tanoto,Binder A5,ATK,2,45000,QRIS
+2026-07-09 09:52:43,INV-202607-0047,Offline,Priska Tanoto,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-07-09 09:52:43,INV-202607-0047,Offline,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-07-10 01:52:32,INV-202607-0006,Online,Risa Amalia,Origami 100 Sheet,Seni,1,30000,Debit
+2026-07-10 01:52:32,INV-202607-0006,Online,Risa Amalia,Novel Fiksi,Buku,2,85000,Debit
+2026-07-10 01:52:32,INV-202607-0006,Online,Risa Amalia,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-07-10 01:52:32,INV-202607-0006,Online,Risa Amalia,Penggaris 30cm,ATK,1,12000,Debit
+2026-07-10 02:08:07,INV-202607-0002,Offline,Alfian Budiman,Binder A5,ATK,3,45000,Transfer Bank
+2026-07-10 02:08:07,INV-202607-0002,Offline,Alfian Budiman,Novel Non-Fiksi,Buku,1,95000,Transfer Bank
+2026-07-10 02:08:07,INV-202607-0002,Offline,Alfian Budiman,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-07-10 20:45:20,INV-202607-0027,Offline,Hesti Wulandari,Pulpen Pilot,ATK,3,15000,Debit
+2026-07-10 20:45:20,INV-202607-0027,Offline,Hesti Wulandari,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-07-10 20:45:20,INV-202607-0027,Offline,Hesti Wulandari,Sketch Book A4,Seni,1,40000,Debit
+2026-07-10 20:45:20,INV-202607-0027,Offline,Hesti Wulandari,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-07-11 15:35:39,INV-202607-0010,Offline,Dina Puspitasari,Sketch Book A4,Seni,2,40000,QRIS
+2026-07-11 15:35:39,INV-202607-0010,Offline,Dina Puspitasari,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-07-13 18:03:04,INV-202607-0022,Offline,Risa Amalia,Binder A5,ATK,1,45000,Transfer Bank
+2026-07-13 18:03:04,INV-202607-0022,Offline,Risa Amalia,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-07-13 18:03:04,INV-202607-0022,Offline,Risa Amalia,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-07-13 18:03:04,INV-202607-0022,Offline,Risa Amalia,Origami 100 Sheet,Seni,1,30000,Transfer Bank
+2026-07-14 14:46:58,INV-202607-0014,Offline,Risa Amalia,Novel Non-Fiksi,Buku,1,95000,Cash
+2026-07-14 14:46:58,INV-202607-0014,Offline,Risa Amalia,Kuas Set 12pc,Seni,2,65000,Cash
+2026-07-14 14:46:58,INV-202607-0014,Offline,Risa Amalia,Novel Fiksi,Buku,3,85000,Cash
+2026-07-14 14:46:58,INV-202607-0014,Offline,Risa Amalia,Origami 100 Sheet,Seni,2,30000,Cash
+2026-07-16 19:52:04,INV-202607-0057,Online,Mario Setiawan,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-07-16 19:52:04,INV-202607-0057,Online,Mario Setiawan,Binder A5,ATK,1,45000,Cash
+2026-07-16 19:52:04,INV-202607-0057,Online,Mario Setiawan,Krayon 24 Warna,Seni,3,55000,Cash
+2026-07-17 01:57:11,INV-202607-0032,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-07-17 01:57:11,INV-202607-0032,Offline,Julia Anggraini,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-07-17 01:57:11,INV-202607-0032,Offline,Julia Anggraini,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-07-17 01:57:11,INV-202607-0032,Offline,Julia Anggraini,Buku Resep Masakan,Buku,1,90000,Debit
+2026-07-17 06:12:52,INV-202607-0015,Offline,Mario Setiawan,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-07-17 06:12:52,INV-202607-0015,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-07-17 06:12:52,INV-202607-0015,Offline,Mario Setiawan,Krayon 24 Warna,Seni,1,55000,Cash
+2026-07-17 06:12:52,INV-202607-0015,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-07-17 12:00:39,INV-202607-0016,Offline,Risa Amalia,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-07-17 12:00:39,INV-202607-0016,Offline,Risa Amalia,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-07-18 13:23:04,INV-202607-0046,Offline,Chandra Irawan,Binder A5,ATK,3,45000,Transfer Bank
+2026-07-18 13:41:16,INV-202607-0054,Offline,Priska Tanoto,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-07-18 13:41:16,INV-202607-0054,Offline,Priska Tanoto,Penggaris 30cm,ATK,3,12000,Cash
+2026-07-18 13:41:16,INV-202607-0054,Offline,Priska Tanoto,Origami 100 Sheet,Seni,2,30000,Cash
+2026-07-18 13:41:16,INV-202607-0054,Offline,Priska Tanoto,Buku Resep Masakan,Buku,2,90000,Cash
+2026-07-18 15:50:51,INV-202607-0028,Online,Qori Fauzan,Sketch Book A4,Seni,1,40000,Debit
+2026-07-18 15:50:51,INV-202607-0028,Online,Qori Fauzan,Origami 100 Sheet,Seni,2,30000,Debit
+2026-07-18 15:50:51,INV-202607-0028,Online,Qori Fauzan,Pembatas Buku Lucu,Aksesoris,1,10000,Debit
+2026-07-18 16:49:55,INV-202607-0035,Offline,Layla Hasanah,Cat Air Sakura,Seni,2,78000,Debit
+2026-07-18 16:49:55,INV-202607-0035,Offline,Layla Hasanah,Pulpen Pilot,ATK,1,15000,Debit
+2026-07-18 21:42:18,INV-202607-0033,Online,Gilang Nugraha,Mug Kucing Baca,Aksesoris,3,75000,Transfer Bank
+2026-07-18 21:42:18,INV-202607-0033,Online,Gilang Nugraha,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-07-18 21:42:18,INV-202607-0033,Online,Gilang Nugraha,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-07-18 21:42:18,INV-202607-0033,Online,Gilang Nugraha,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-07-20 00:16:56,INV-202607-0004,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-07-20 00:16:56,INV-202607-0004,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,3,90000,Debit
+2026-07-20 15:43:53,INV-202607-0051,Online,Hesti Wulandari,Binder A5,ATK,1,45000,Cash
+2026-07-20 15:43:53,INV-202607-0051,Online,Hesti Wulandari,Novel Fiksi,Buku,2,85000,Cash
+2026-07-20 15:43:53,INV-202607-0051,Online,Hesti Wulandari,Pulpen Pilot,ATK,2,15000,Cash
+2026-07-21 02:51:15,INV-202607-0053,Offline,Risa Amalia,Sticky Notes Set,ATK,2,22000,Debit
+2026-07-21 02:51:15,INV-202607-0053,Offline,Risa Amalia,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-07-21 02:51:15,INV-202607-0053,Offline,Risa Amalia,Novel Non-Fiksi,Buku,3,95000,Debit
+2026-07-21 09:44:08,INV-202607-0020,Offline,Mario Setiawan,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-07-21 09:44:08,INV-202607-0020,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-07-21 09:44:08,INV-202607-0020,Offline,Mario Setiawan,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-07-21 20:28:40,INV-202607-0021,Offline,Julia Anggraini,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-07-21 20:28:40,INV-202607-0021,Offline,Julia Anggraini,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-07-21 21:05:36,INV-202607-0008,Offline,Oscar Wijaya,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-07-21 21:05:36,INV-202607-0008,Offline,Oscar Wijaya,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-07-21 21:05:36,INV-202607-0008,Offline,Oscar Wijaya,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-07-21 21:05:36,INV-202607-0008,Offline,Oscar Wijaya,Cat Air Sakura,Seni,3,78000,QRIS
+2026-07-22 09:38:00,INV-202607-0042,Online,Irfan Maulana,Pembatas Buku Lucu,Aksesoris,3,10000,Debit
+2026-07-22 12:41:48,INV-202607-0040,Offline,Tania Cahyani,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-07-22 20:16:39,INV-202607-0011,Offline,Julia Anggraini,Kalender Meja 2026,Aksesoris,2,35000,Cash
+2026-07-23 06:37:51,INV-202607-0038,Offline,Nadia Permata,Buku Resep Masakan,Buku,3,90000,Debit
+2026-07-23 06:37:51,INV-202607-0038,Offline,Nadia Permata,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-07-23 10:45:47,INV-202607-0034,Offline,Qori Fauzan,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-07-23 10:45:47,INV-202607-0034,Offline,Qori Fauzan,Sticky Notes Set,ATK,2,22000,QRIS
+2026-07-23 10:45:47,INV-202607-0034,Offline,Qori Fauzan,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-07-24 12:12:34,INV-202607-0052,Offline,Nadia Permata,Sketch Book A4,Seni,1,40000,Cash
+2026-07-24 12:12:34,INV-202607-0052,Offline,Nadia Permata,Pulpen Pilot,ATK,3,15000,Cash
+2026-07-24 12:12:34,INV-202607-0052,Offline,Nadia Permata,Origami 100 Sheet,Seni,3,30000,Cash
+2026-07-25 06:16:34,INV-202607-0003,Offline,Tania Cahyani,Penggaris 30cm,ATK,3,12000,QRIS
+2026-07-25 06:16:34,INV-202607-0003,Offline,Tania Cahyani,Sketch Book A4,Seni,3,40000,QRIS
+2026-07-25 06:39:37,INV-202607-0030,Offline,Kevin Pratama,Cat Air Sakura,Seni,2,78000,Debit
+2026-07-25 07:11:13,INV-202607-0017,Offline,Nadia Permata,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-07-25 07:11:13,INV-202607-0017,Offline,Nadia Permata,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-07-25 22:55:25,INV-202607-0019,Offline,Layla Hasanah,Binder A5,ATK,3,45000,Transfer Bank
+2026-07-25 22:55:25,INV-202607-0019,Offline,Layla Hasanah,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-07-25 22:55:25,INV-202607-0019,Offline,Layla Hasanah,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-07-26 02:27:10,INV-202607-0041,Offline,Julia Anggraini,Buku Resep Masakan,Buku,2,90000,Cash
+2026-07-26 02:27:10,INV-202607-0041,Offline,Julia Anggraini,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-07-26 08:27:25,INV-202607-0013,Offline,Gilang Nugraha,Krayon 24 Warna,Seni,3,55000,Debit
+2026-07-26 08:27:25,INV-202607-0013,Offline,Gilang Nugraha,Pulpen Pilot,ATK,2,15000,Debit
+2026-07-26 08:27:25,INV-202607-0013,Offline,Gilang Nugraha,Cat Air Sakura,Seni,3,78000,Debit
+2026-07-26 08:27:25,INV-202607-0013,Offline,Gilang Nugraha,Penggaris 30cm,ATK,3,12000,Debit
+2026-07-26 11:54:09,INV-202607-0009,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-07-26 11:54:09,INV-202607-0009,Offline,Qori Fauzan,Penggaris 30cm,ATK,2,12000,QRIS
+2026-07-26 11:54:09,INV-202607-0009,Offline,Qori Fauzan,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-07-27 18:32:40,INV-202607-0001,Online,Hesti Wulandari,Sticky Notes Set,ATK,1,22000,Debit
+2026-07-27 18:32:40,INV-202607-0001,Online,Hesti Wulandari,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-07-27 18:32:40,INV-202607-0001,Online,Hesti Wulandari,Binder A5,ATK,1,45000,Debit
+2026-07-27 18:32:40,INV-202607-0001,Online,Hesti Wulandari,Krayon 24 Warna,Seni,2,55000,Debit
+2026-07-28 12:23:00,INV-202607-0018,Online,Alfian Budiman,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-07-28 12:23:00,INV-202607-0018,Online,Alfian Budiman,Novel Fiksi,Buku,3,85000,QRIS
+2026-07-28 12:23:00,INV-202607-0018,Online,Alfian Budiman,Cat Air Sakura,Seni,2,78000,QRIS
+2026-07-28 13:22:03,INV-202607-0059,Offline,Qori Fauzan,Origami 100 Sheet,Seni,3,30000,Cash
+2026-07-28 13:22:03,INV-202607-0059,Offline,Qori Fauzan,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-07-28 13:22:03,INV-202607-0059,Offline,Qori Fauzan,Binder A5,ATK,3,45000,Cash
+2026-07-28 13:22:03,INV-202607-0059,Offline,Qori Fauzan,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-07-28 23:36:43,INV-202607-0024,Online,Mario Setiawan,Novel Fiksi,Buku,2,85000,QRIS
+2026-07-29 04:13:57,INV-202607-0045,Offline,Nadia Permata,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-07-29 15:26:19,INV-202607-0058,Online,Mario Setiawan,Stiker Aesthetic,Aksesoris,2,8000,Debit
+2026-07-29 15:26:19,INV-202607-0058,Online,Mario Setiawan,Penggaris 30cm,ATK,2,12000,Debit
+2026-07-31 06:54:57,INV-202607-0055,Online,Priska Tanoto,Sketch Book A4,Seni,3,40000,QRIS
+2026-07-31 06:54:57,INV-202607-0055,Online,Priska Tanoto,Novel Fiksi,Buku,1,85000,QRIS
+2026-07-31 06:54:57,INV-202607-0055,Online,Priska Tanoto,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-08-01 10:19:19,INV-202608-0007,Online,Tania Cahyani,Sticky Notes Set,ATK,2,22000,Debit
+2026-08-01 10:19:19,INV-202608-0007,Online,Tania Cahyani,Kuas Set 12pc,Seni,1,65000,Debit
+2026-08-01 12:22:53,INV-202608-0031,Offline,Gilang Nugraha,Penggaris 30cm,ATK,2,12000,Cash
+2026-08-01 12:22:53,INV-202608-0031,Offline,Gilang Nugraha,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-08-02 00:50:46,INV-202608-0049,Offline,Qori Fauzan,Pulpen Pilot,ATK,2,15000,Cash
+2026-08-02 11:11:14,INV-202608-0060,Online,Priska Tanoto,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-08-02 11:11:14,INV-202608-0060,Online,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-08-02 11:11:14,INV-202608-0060,Online,Priska Tanoto,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-08-02 11:11:14,INV-202608-0060,Online,Priska Tanoto,Sticky Notes Set,ATK,1,22000,Cash
+2026-08-02 18:34:29,INV-202608-0054,Offline,Julia Anggraini,Binder A5,ATK,2,45000,Transfer Bank
+2026-08-02 18:34:29,INV-202608-0054,Offline,Julia Anggraini,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-08-02 18:34:29,INV-202608-0054,Offline,Julia Anggraini,Origami 100 Sheet,Seni,1,30000,Transfer Bank
+2026-08-02 19:13:37,INV-202608-0037,Online,Priska Tanoto,Novel Fiksi,Buku,2,85000,Cash
+2026-08-02 19:13:37,INV-202608-0037,Online,Priska Tanoto,Kuas Set 12pc,Seni,3,65000,Cash
+2026-08-02 19:13:37,INV-202608-0037,Online,Priska Tanoto,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-08-03 13:41:26,INV-202608-0027,Offline,Nadia Permata,Tas Totebag Buku,Aksesoris,3,85000,Cash
+2026-08-03 13:41:26,INV-202608-0027,Offline,Nadia Permata,Penggaris 30cm,ATK,3,12000,Cash
+2026-08-03 13:41:26,INV-202608-0027,Offline,Nadia Permata,Novel Fiksi,Buku,3,85000,Cash
+2026-08-03 17:31:04,INV-202608-0039,Offline,Kevin Pratama,Stiker Aesthetic,Aksesoris,3,8000,Debit
+2026-08-03 23:33:02,INV-202608-0028,Offline,Priska Tanoto,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-08-03 23:33:02,INV-202608-0028,Offline,Priska Tanoto,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-08-04 13:42:10,INV-202608-0030,Offline,Chandra Irawan,Penggaris 30cm,ATK,2,12000,Debit
+2026-08-05 05:51:52,INV-202608-0034,Online,Risa Amalia,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-08-05 05:51:52,INV-202608-0034,Online,Risa Amalia,Buku Resep Masakan,Buku,1,90000,Cash
+2026-08-05 05:51:52,INV-202608-0034,Online,Risa Amalia,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-08-05 05:51:52,INV-202608-0034,Online,Risa Amalia,Novel Fiksi,Buku,1,85000,Cash
+2026-08-05 15:28:36,INV-202608-0029,Offline,Risa Amalia,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-08-05 22:08:58,INV-202608-0061,Offline,Mario Setiawan,Origami 100 Sheet,Seni,2,30000,QRIS
+2026-08-05 22:08:58,INV-202608-0061,Offline,Mario Setiawan,Sketch Book A4,Seni,2,40000,QRIS
+2026-08-05 22:08:58,INV-202608-0061,Offline,Mario Setiawan,Penggaris 30cm,ATK,1,12000,QRIS
+2026-08-06 01:43:18,INV-202608-0050,Online,Chandra Irawan,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-08-06 01:43:18,INV-202608-0050,Online,Chandra Irawan,Origami 100 Sheet,Seni,1,30000,Transfer Bank
+2026-08-06 01:43:18,INV-202608-0050,Online,Chandra Irawan,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-08-06 01:43:18,INV-202608-0050,Online,Chandra Irawan,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-08-07 00:07:22,INV-202608-0023,Offline,Irfan Maulana,Sketch Book A4,Seni,1,40000,Cash
+2026-08-07 00:07:22,INV-202608-0023,Offline,Irfan Maulana,Cat Air Sakura,Seni,2,78000,Cash
+2026-08-07 00:07:22,INV-202608-0023,Offline,Irfan Maulana,Buku Resep Masakan,Buku,3,90000,Cash
+2026-08-07 00:07:22,INV-202608-0023,Offline,Irfan Maulana,Penggaris 30cm,ATK,1,12000,Cash
+2026-08-09 04:49:36,INV-202608-0032,Offline,Priska Tanoto,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-08-09 06:29:42,INV-202608-0016,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-08-09 18:53:39,INV-202608-0035,Online,Surya Prabowo,Tas Totebag Buku,Aksesoris,1,85000,QRIS
+2026-08-09 18:53:39,INV-202608-0035,Online,Surya Prabowo,Penggaris 30cm,ATK,1,12000,QRIS
+2026-08-09 18:53:39,INV-202608-0035,Online,Surya Prabowo,Pulpen Pilot,ATK,1,15000,QRIS
+2026-08-09 18:53:39,INV-202608-0035,Online,Surya Prabowo,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-08-10 11:13:33,INV-202608-0042,Online,Oscar Wijaya,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-08-10 11:13:33,INV-202608-0042,Online,Oscar Wijaya,Kalender Meja 2026,Aksesoris,3,35000,Transfer Bank
+2026-08-10 14:49:23,INV-202608-0026,Offline,Hesti Wulandari,Kalender Meja 2026,Aksesoris,1,35000,Transfer Bank
+2026-08-10 14:49:23,INV-202608-0026,Offline,Hesti Wulandari,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-08-10 14:49:23,INV-202608-0026,Offline,Hesti Wulandari,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-08-10 20:41:38,INV-202608-0019,Offline,Oscar Wijaya,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-08-10 20:41:38,INV-202608-0019,Offline,Oscar Wijaya,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-08-10 20:41:38,INV-202608-0019,Offline,Oscar Wijaya,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-08-10 20:41:38,INV-202608-0019,Offline,Oscar Wijaya,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-08-10 21:19:32,INV-202608-0059,Online,Mario Setiawan,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-08-10 21:19:32,INV-202608-0059,Online,Mario Setiawan,Pulpen Pilot,ATK,3,15000,Cash
+2026-08-10 21:19:32,INV-202608-0059,Online,Mario Setiawan,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-08-11 10:42:21,INV-202608-0011,Offline,Layla Hasanah,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-08-11 11:49:18,INV-202608-0041,Offline,Gilang Nugraha,Cat Air Sakura,Seni,3,78000,QRIS
+2026-08-11 11:49:18,INV-202608-0041,Offline,Gilang Nugraha,Pembatas Buku Lucu,Aksesoris,3,10000,QRIS
+2026-08-11 11:49:18,INV-202608-0041,Offline,Gilang Nugraha,Penggaris 30cm,ATK,1,12000,QRIS
+2026-08-11 11:49:18,INV-202608-0041,Offline,Gilang Nugraha,Pulpen Pilot,ATK,2,15000,QRIS
+2026-08-11 14:00:43,INV-202608-0020,Offline,Layla Hasanah,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-08-12 00:28:20,INV-202608-0018,Offline,Mario Setiawan,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-08-12 23:42:33,INV-202608-0056,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,2,85000,Transfer Bank
+2026-08-12 23:42:33,INV-202608-0056,Offline,Hesti Wulandari,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-08-13 01:44:15,INV-202608-0024,Offline,Kevin Pratama,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-08-13 01:44:15,INV-202608-0024,Offline,Kevin Pratama,Pembatas Buku Lucu,Aksesoris,2,10000,QRIS
+2026-08-13 01:44:15,INV-202608-0024,Offline,Kevin Pratama,Binder A5,ATK,2,45000,QRIS
+2026-08-13 02:40:54,INV-202608-0004,Online,Priska Tanoto,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-08-13 02:40:54,INV-202608-0004,Online,Priska Tanoto,Buku Pelajaran SMP,Buku,2,75000,Debit
+2026-08-13 02:40:54,INV-202608-0004,Online,Priska Tanoto,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-08-13 02:40:54,INV-202608-0004,Online,Priska Tanoto,Kuas Set 12pc,Seni,2,65000,Debit
+2026-08-13 06:45:29,INV-202608-0048,Online,Surya Prabowo,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-08-14 03:55:00,INV-202608-0006,Offline,Tania Cahyani,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-08-14 03:55:00,INV-202608-0006,Offline,Tania Cahyani,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-08-14 03:55:00,INV-202608-0006,Offline,Tania Cahyani,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-08-14 03:55:00,INV-202608-0006,Offline,Tania Cahyani,Krayon 24 Warna,Seni,3,55000,Cash
+2026-08-14 19:32:37,INV-202608-0051,Offline,Priska Tanoto,Binder A5,ATK,2,45000,Transfer Bank
+2026-08-14 19:32:37,INV-202608-0051,Offline,Priska Tanoto,Buku Pelajaran SMP,Buku,3,75000,Transfer Bank
+2026-08-17 01:29:11,INV-202608-0012,Online,Gilang Nugraha,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-08-17 01:29:11,INV-202608-0012,Online,Gilang Nugraha,Novel Fiksi,Buku,1,85000,Transfer Bank
+2026-08-17 06:29:19,INV-202608-0057,Offline,Qori Fauzan,Pulpen Pilot,ATK,1,15000,Debit
+2026-08-17 06:29:19,INV-202608-0057,Offline,Qori Fauzan,Novel Fiksi,Buku,3,85000,Debit
+2026-08-17 19:26:04,INV-202608-0003,Online,Risa Amalia,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-08-17 22:48:30,INV-202608-0043,Online,Julia Anggraini,Penggaris 30cm,ATK,2,12000,Cash
+2026-08-18 02:19:33,INV-202608-0052,Offline,Surya Prabowo,Sticky Notes Set,ATK,1,22000,Debit
+2026-08-18 02:19:33,INV-202608-0052,Offline,Surya Prabowo,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-08-18 04:21:15,INV-202608-0001,Offline,Irfan Maulana,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-08-18 04:21:15,INV-202608-0001,Offline,Irfan Maulana,Sticky Notes Set,ATK,1,22000,QRIS
+2026-08-18 04:21:15,INV-202608-0001,Offline,Irfan Maulana,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-08-18 04:21:15,INV-202608-0001,Offline,Irfan Maulana,Stabilo 4 Warna,ATK,2,28000,QRIS
+2026-08-18 08:20:08,INV-202608-0044,Online,Qori Fauzan,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-08-18 08:20:08,INV-202608-0044,Online,Qori Fauzan,Sketch Book A4,Seni,3,40000,Cash
+2026-08-18 08:20:08,INV-202608-0044,Online,Qori Fauzan,Sticky Notes Set,ATK,1,22000,Cash
+2026-08-19 04:52:06,INV-202608-0033,Offline,Surya Prabowo,Binder A5,ATK,2,45000,Debit
+2026-08-19 04:52:06,INV-202608-0033,Offline,Surya Prabowo,Penggaris 30cm,ATK,2,12000,Debit
+2026-08-19 23:46:24,INV-202608-0045,Offline,Bella Kusumawati,Buku Pelajaran SMP,Buku,2,75000,Cash
+2026-08-20 10:07:45,INV-202608-0005,Online,Chandra Irawan,Mug Kucing Baca,Aksesoris,1,75000,Debit
+2026-08-20 18:04:57,INV-202608-0002,Offline,Oscar Wijaya,Tas Totebag Buku,Aksesoris,2,85000,Cash
+2026-08-20 20:18:17,INV-202608-0009,Online,Tania Cahyani,Origami 100 Sheet,Seni,3,30000,Debit
+2026-08-20 20:18:17,INV-202608-0009,Online,Tania Cahyani,Penggaris 30cm,ATK,3,12000,Debit
+2026-08-20 20:18:17,INV-202608-0009,Online,Tania Cahyani,Kuas Set 12pc,Seni,1,65000,Debit
+2026-08-20 20:18:17,INV-202608-0009,Online,Tania Cahyani,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-08-21 04:28:41,INV-202608-0058,Offline,Hesti Wulandari,Kuas Set 12pc,Seni,2,65000,Transfer Bank
+2026-08-21 04:28:41,INV-202608-0058,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,2,85000,Transfer Bank
+2026-08-21 08:05:44,INV-202608-0014,Offline,Qori Fauzan,Buku Pelajaran SMP,Buku,2,75000,Debit
+2026-08-21 08:05:44,INV-202608-0014,Offline,Qori Fauzan,Stiker Aesthetic,Aksesoris,2,8000,Debit
+2026-08-21 08:05:44,INV-202608-0014,Offline,Qori Fauzan,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-08-21 08:05:44,INV-202608-0014,Offline,Qori Fauzan,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-08-21 09:16:42,INV-202608-0021,Offline,Priska Tanoto,Kuas Set 12pc,Seni,1,65000,Cash
+2026-08-22 02:06:48,INV-202608-0017,Offline,Bella Kusumawati,Stabilo 4 Warna,ATK,2,28000,QRIS
+2026-08-22 02:06:48,INV-202608-0017,Offline,Bella Kusumawati,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-08-22 02:06:48,INV-202608-0017,Offline,Bella Kusumawati,Sticky Notes Set,ATK,1,22000,QRIS
+2026-08-22 10:24:51,INV-202608-0038,Online,Priska Tanoto,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-08-22 12:14:30,INV-202608-0008,Offline,Dina Puspitasari,Cat Air Sakura,Seni,1,78000,Transfer Bank
+2026-08-22 12:14:30,INV-202608-0008,Offline,Dina Puspitasari,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-08-22 12:14:30,INV-202608-0008,Offline,Dina Puspitasari,Pembatas Buku Lucu,Aksesoris,2,10000,Transfer Bank
+2026-08-22 12:14:30,INV-202608-0008,Offline,Dina Puspitasari,Krayon 24 Warna,Seni,1,55000,Transfer Bank
+2026-08-22 23:54:13,INV-202608-0036,Offline,Hesti Wulandari,Krayon 24 Warna,Seni,3,55000,Debit
+2026-08-24 06:43:26,INV-202608-0025,Offline,Tania Cahyani,Mug Kucing Baca,Aksesoris,1,75000,Cash
+2026-08-24 06:43:26,INV-202608-0025,Offline,Tania Cahyani,Tas Totebag Buku,Aksesoris,2,85000,Cash
+2026-08-25 13:44:34,INV-202608-0013,Offline,Erlan Santoso,Stiker Aesthetic,Aksesoris,3,8000,QRIS
+2026-08-25 13:44:34,INV-202608-0013,Offline,Erlan Santoso,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-08-25 13:44:34,INV-202608-0013,Offline,Erlan Santoso,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-08-25 17:04:41,INV-202608-0040,Offline,Mario Setiawan,Binder A5,ATK,2,45000,Debit
+2026-08-25 17:04:41,INV-202608-0040,Offline,Mario Setiawan,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-08-25 17:04:41,INV-202608-0040,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-08-25 20:18:29,INV-202608-0047,Offline,Gilang Nugraha,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-08-25 20:18:29,INV-202608-0047,Offline,Gilang Nugraha,Penggaris 30cm,ATK,3,12000,QRIS
+2026-08-25 20:18:29,INV-202608-0047,Offline,Gilang Nugraha,Pulpen Pilot,ATK,2,15000,QRIS
+2026-08-27 14:55:02,INV-202608-0015,Offline,Risa Amalia,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-08-27 18:34:26,INV-202608-0053,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,1,35000,Cash
+2026-08-27 18:34:26,INV-202608-0053,Offline,Qori Fauzan,Origami 100 Sheet,Seni,1,30000,Cash
+2026-08-28 18:12:03,INV-202608-0022,Offline,Julia Anggraini,Kalender Meja 2026,Aksesoris,2,35000,Debit
+2026-08-28 18:12:03,INV-202608-0022,Offline,Julia Anggraini,Novel Fiksi,Buku,3,85000,Debit
+2026-08-28 18:12:03,INV-202608-0022,Offline,Julia Anggraini,Cat Air Sakura,Seni,1,78000,Debit
+2026-08-29 05:21:44,INV-202608-0046,Offline,Dina Puspitasari,Kalender Meja 2026,Aksesoris,1,35000,Cash
+2026-08-30 00:07:09,INV-202608-0010,Offline,Hesti Wulandari,Origami 100 Sheet,Seni,2,30000,QRIS
+2026-08-30 00:07:09,INV-202608-0010,Offline,Hesti Wulandari,Sticky Notes Set,ATK,2,22000,QRIS
+2026-08-30 09:02:24,INV-202608-0055,Offline,Kevin Pratama,Pulpen Pilot,ATK,1,15000,Transfer Bank
+2026-08-30 09:02:24,INV-202608-0055,Offline,Kevin Pratama,Pembatas Buku Lucu,Aksesoris,3,10000,Transfer Bank
+2026-08-30 09:02:24,INV-202608-0055,Offline,Kevin Pratama,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-08-30 09:02:24,INV-202608-0055,Offline,Kevin Pratama,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-09-01 01:44:10,INV-202609-0022,Online,Priska Tanoto,Buku Resep Masakan,Buku,2,90000,Debit
+2026-09-02 14:56:24,INV-202609-0018,Offline,Tania Cahyani,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-09-02 14:56:24,INV-202609-0018,Offline,Tania Cahyani,Mug Kucing Baca,Aksesoris,1,75000,QRIS
+2026-09-03 10:18:21,INV-202609-0001,Online,Bella Kusumawati,Krayon 24 Warna,Seni,1,55000,Cash
+2026-09-03 11:53:40,INV-202609-0038,Offline,Tania Cahyani,Pulpen Pilot,ATK,2,15000,Cash
+2026-09-03 12:56:09,INV-202609-0012,Offline,Julia Anggraini,Pembatas Buku Lucu,Aksesoris,2,10000,Cash
+2026-09-03 12:56:09,INV-202609-0012,Offline,Julia Anggraini,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-09-03 12:56:09,INV-202609-0012,Offline,Julia Anggraini,Penggaris 30cm,ATK,1,12000,Cash
+2026-09-04 03:04:42,INV-202609-0023,Online,Priska Tanoto,Sticky Notes Set,ATK,3,22000,Transfer Bank
+2026-09-04 03:04:42,INV-202609-0023,Online,Priska Tanoto,Sketch Book A4,Seni,1,40000,Transfer Bank
+2026-09-04 03:04:42,INV-202609-0023,Online,Priska Tanoto,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-09-04 03:04:42,INV-202609-0023,Online,Priska Tanoto,Buku Pelajaran SMP,Buku,3,75000,Transfer Bank
+2026-09-04 13:44:02,INV-202609-0035,Offline,Erlan Santoso,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-09-05 22:17:09,INV-202609-0032,Online,Julia Anggraini,Cat Air Sakura,Seni,2,78000,Debit
+2026-09-05 22:17:09,INV-202609-0032,Online,Julia Anggraini,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-09-05 22:17:09,INV-202609-0032,Online,Julia Anggraini,Binder A5,ATK,3,45000,Debit
+2026-09-06 04:22:05,INV-202609-0027,Offline,Julia Anggraini,Penggaris 30cm,ATK,2,12000,Debit
+2026-09-07 05:39:27,INV-202609-0042,Offline,Kevin Pratama,Novel Non-Fiksi,Buku,1,95000,Cash
+2026-09-07 13:07:08,INV-202609-0010,Offline,Tania Cahyani,Binder A5,ATK,1,45000,Cash
+2026-09-07 13:07:08,INV-202609-0010,Offline,Tania Cahyani,Buku Resep Masakan,Buku,3,90000,Cash
+2026-09-07 13:07:08,INV-202609-0010,Offline,Tania Cahyani,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-09-07 19:01:46,INV-202609-0017,Offline,Chandra Irawan,Buku Resep Masakan,Buku,1,90000,Debit
+2026-09-07 19:01:46,INV-202609-0017,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-09-07 19:01:46,INV-202609-0017,Offline,Chandra Irawan,Pulpen Pilot,ATK,3,15000,Debit
+2026-09-08 04:09:07,INV-202609-0031,Offline,Mario Setiawan,Origami 100 Sheet,Seni,2,30000,QRIS
+2026-09-11 21:24:06,INV-202609-0020,Offline,Priska Tanoto,Krayon 24 Warna,Seni,1,55000,QRIS
+2026-09-11 21:24:06,INV-202609-0020,Offline,Priska Tanoto,Penggaris 30cm,ATK,3,12000,QRIS
+2026-09-11 21:24:06,INV-202609-0020,Offline,Priska Tanoto,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-09-12 01:32:16,INV-202609-0037,Offline,Chandra Irawan,Pembatas Buku Lucu,Aksesoris,2,10000,Debit
+2026-09-12 01:32:16,INV-202609-0037,Offline,Chandra Irawan,Sketch Book A4,Seni,2,40000,Debit
+2026-09-15 00:12:49,INV-202609-0015,Offline,Julia Anggraini,Pulpen Pilot,ATK,1,15000,Debit
+2026-09-15 00:12:49,INV-202609-0015,Offline,Julia Anggraini,Origami 100 Sheet,Seni,3,30000,Debit
+2026-09-15 00:12:49,INV-202609-0015,Offline,Julia Anggraini,Cat Air Sakura,Seni,2,78000,Debit
+2026-09-15 00:12:49,INV-202609-0015,Offline,Julia Anggraini,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-09-17 07:24:21,INV-202609-0008,Offline,Alfian Budiman,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-09-17 07:24:21,INV-202609-0008,Offline,Alfian Budiman,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-09-17 07:53:32,INV-202609-0002,Offline,Nadia Permata,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-09-17 07:53:32,INV-202609-0002,Offline,Nadia Permata,Buku Resep Masakan,Buku,3,90000,Debit
+2026-09-17 07:53:32,INV-202609-0002,Offline,Nadia Permata,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-09-17 14:16:31,INV-202609-0004,Offline,Qori Fauzan,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-09-17 14:16:31,INV-202609-0004,Offline,Qori Fauzan,Origami 100 Sheet,Seni,2,30000,Debit
+2026-09-17 14:16:31,INV-202609-0004,Offline,Qori Fauzan,Pulpen Pilot,ATK,1,15000,Debit
+2026-09-17 14:16:31,INV-202609-0004,Offline,Qori Fauzan,Kalender Meja 2026,Aksesoris,3,35000,Debit
+2026-09-17 16:43:04,INV-202609-0016,Offline,Layla Hasanah,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-09-17 16:43:04,INV-202609-0016,Offline,Layla Hasanah,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-09-17 16:43:04,INV-202609-0016,Offline,Layla Hasanah,Cat Air Sakura,Seni,1,78000,Transfer Bank
+2026-09-20 09:55:57,INV-202609-0009,Offline,Hesti Wulandari,Stiker Aesthetic,Aksesoris,3,8000,Cash
+2026-09-20 09:55:57,INV-202609-0009,Offline,Hesti Wulandari,Binder A5,ATK,2,45000,Cash
+2026-09-20 09:55:57,INV-202609-0009,Offline,Hesti Wulandari,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-09-21 00:09:33,INV-202609-0014,Offline,Hesti Wulandari,Binder A5,ATK,2,45000,Transfer Bank
+2026-09-21 00:09:33,INV-202609-0014,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-09-21 00:09:33,INV-202609-0014,Offline,Hesti Wulandari,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-09-21 00:09:33,INV-202609-0014,Offline,Hesti Wulandari,Penggaris 30cm,ATK,3,12000,Transfer Bank
+2026-09-21 06:25:23,INV-202609-0021,Offline,Risa Amalia,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-09-21 06:25:23,INV-202609-0021,Offline,Risa Amalia,Pembatas Buku Lucu,Aksesoris,2,10000,Debit
+2026-09-21 07:23:45,INV-202609-0025,Online,Fitri Rahayu,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-09-21 07:23:45,INV-202609-0025,Online,Fitri Rahayu,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-09-21 09:03:38,INV-202609-0003,Offline,Fitri Rahayu,Penggaris 30cm,ATK,2,12000,Debit
+2026-09-21 11:04:58,INV-202609-0028,Online,Tania Cahyani,Pulpen Pilot,ATK,1,15000,Cash
+2026-09-21 11:04:58,INV-202609-0028,Online,Tania Cahyani,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-09-21 11:04:58,INV-202609-0028,Online,Tania Cahyani,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-09-21 11:04:58,INV-202609-0028,Online,Tania Cahyani,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-09-21 17:26:56,INV-202609-0011,Offline,Surya Prabowo,Binder A5,ATK,2,45000,Transfer Bank
+2026-09-23 02:50:24,INV-202609-0007,Online,Fitri Rahayu,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-09-23 10:50:30,INV-202609-0034,Online,Chandra Irawan,Sketch Book A4,Seni,1,40000,QRIS
+2026-09-23 15:11:27,INV-202609-0029,Online,Nadia Permata,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-09-23 15:11:27,INV-202609-0029,Online,Nadia Permata,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-09-23 15:11:27,INV-202609-0029,Online,Nadia Permata,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-09-23 23:47:43,INV-202609-0044,Online,Gilang Nugraha,Kuas Set 12pc,Seni,3,65000,Transfer Bank
+2026-09-23 23:47:43,INV-202609-0044,Online,Gilang Nugraha,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-09-24 00:50:55,INV-202609-0036,Online,Fitri Rahayu,Pulpen Pilot,ATK,3,15000,Debit
+2026-09-24 00:50:55,INV-202609-0036,Online,Fitri Rahayu,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-09-24 03:03:58,INV-202609-0006,Online,Julia Anggraini,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-09-24 03:03:58,INV-202609-0006,Online,Julia Anggraini,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-09-24 03:03:58,INV-202609-0006,Online,Julia Anggraini,Origami 100 Sheet,Seni,1,30000,Cash
+2026-09-24 03:03:58,INV-202609-0006,Online,Julia Anggraini,Pulpen Pilot,ATK,1,15000,Cash
+2026-09-24 17:28:02,INV-202609-0039,Offline,Tania Cahyani,Cat Air Sakura,Seni,3,78000,Cash
+2026-09-24 22:11:14,INV-202609-0005,Online,Bella Kusumawati,Buku Pelajaran SD,Buku,3,65000,QRIS
+2026-09-24 22:11:14,INV-202609-0005,Online,Bella Kusumawati,Binder A5,ATK,2,45000,QRIS
+2026-09-24 22:11:14,INV-202609-0005,Online,Bella Kusumawati,Buku Pelajaran SMP,Buku,3,75000,QRIS
+2026-09-25 13:56:29,INV-202609-0045,Online,Priska Tanoto,Pulpen Pilot,ATK,2,15000,Debit
+2026-09-25 13:56:29,INV-202609-0045,Online,Priska Tanoto,Sketch Book A4,Seni,1,40000,Debit
+2026-09-25 13:56:29,INV-202609-0045,Online,Priska Tanoto,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-09-26 00:16:31,INV-202609-0040,Offline,Mario Setiawan,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-09-26 00:16:31,INV-202609-0040,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-09-26 00:16:31,INV-202609-0040,Offline,Mario Setiawan,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-09-26 23:16:25,INV-202609-0046,Offline,Fitri Rahayu,Origami 100 Sheet,Seni,3,30000,Cash
+2026-09-27 10:37:56,INV-202609-0033,Offline,Bella Kusumawati,Krayon 24 Warna,Seni,3,55000,Debit
+2026-09-27 10:37:56,INV-202609-0033,Offline,Bella Kusumawati,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-09-27 10:37:56,INV-202609-0033,Offline,Bella Kusumawati,Novel Non-Fiksi,Buku,1,95000,Debit
+2026-09-27 10:37:56,INV-202609-0033,Offline,Bella Kusumawati,Novel Fiksi,Buku,3,85000,Debit
+2026-09-27 16:07:08,INV-202609-0030,Offline,Layla Hasanah,Sketch Book A4,Seni,3,40000,QRIS
+2026-09-28 11:26:05,INV-202609-0026,Offline,Kevin Pratama,Kalender Meja 2026,Aksesoris,1,35000,Debit
+2026-09-28 11:26:05,INV-202609-0026,Offline,Kevin Pratama,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-09-28 16:47:12,INV-202609-0019,Online,Irfan Maulana,Binder A5,ATK,3,45000,Cash
+2026-09-28 16:47:12,INV-202609-0019,Online,Irfan Maulana,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-09-28 22:18:15,INV-202609-0024,Offline,Oscar Wijaya,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-09-28 22:18:15,INV-202609-0024,Offline,Oscar Wijaya,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-09-28 22:18:15,INV-202609-0024,Offline,Oscar Wijaya,Novel Fiksi,Buku,1,85000,Cash
+2026-09-29 00:51:46,INV-202609-0041,Online,Priska Tanoto,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-09-29 00:51:46,INV-202609-0041,Online,Priska Tanoto,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-09-29 00:51:46,INV-202609-0041,Online,Priska Tanoto,Sticky Notes Set,ATK,1,22000,QRIS
+2026-09-29 14:18:18,INV-202609-0013,Online,Mario Setiawan,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-09-29 14:18:18,INV-202609-0013,Online,Mario Setiawan,Sketch Book A4,Seni,3,40000,Cash
+2026-09-29 14:18:18,INV-202609-0013,Online,Mario Setiawan,Krayon 24 Warna,Seni,3,55000,Cash
+2026-09-30 16:43:13,INV-202609-0043,Offline,Surya Prabowo,Binder A5,ATK,1,45000,Cash
+2026-09-30 16:43:13,INV-202609-0043,Offline,Surya Prabowo,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-09-30 16:43:13,INV-202609-0043,Offline,Surya Prabowo,Novel Fiksi,Buku,2,85000,Cash
+2026-10-01 05:37:38,INV-202610-0014,Offline,Julia Anggraini,Pulpen Pilot,ATK,1,15000,Transfer Bank
+2026-10-01 15:17:50,INV-202610-0037,Offline,Qori Fauzan,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-10-01 15:17:50,INV-202610-0037,Offline,Qori Fauzan,Stiker Aesthetic,Aksesoris,3,8000,Transfer Bank
+2026-10-02 00:36:43,INV-202610-0021,Online,Gilang Nugraha,Mug Kucing Baca,Aksesoris,1,75000,Transfer Bank
+2026-10-02 09:17:50,INV-202610-0006,Offline,Nadia Permata,Buku Resep Masakan,Buku,3,90000,Cash
+2026-10-02 16:18:13,INV-202610-0008,Offline,Gilang Nugraha,Krayon 24 Warna,Seni,1,55000,Debit
+2026-10-02 16:18:13,INV-202610-0008,Offline,Gilang Nugraha,Tas Totebag Buku,Aksesoris,1,85000,Debit
+2026-10-02 16:18:13,INV-202610-0008,Offline,Gilang Nugraha,Origami 100 Sheet,Seni,2,30000,Debit
+2026-10-02 16:18:13,INV-202610-0008,Offline,Gilang Nugraha,Kuas Set 12pc,Seni,2,65000,Debit
+2026-10-03 19:47:26,INV-202610-0029,Offline,Irfan Maulana,Origami 100 Sheet,Seni,2,30000,Debit
+2026-10-03 19:47:26,INV-202610-0029,Offline,Irfan Maulana,Sticky Notes Set,ATK,2,22000,Debit
+2026-10-03 19:47:26,INV-202610-0029,Offline,Irfan Maulana,Stabilo 4 Warna,ATK,3,28000,Debit
+2026-10-04 19:08:59,INV-202610-0034,Online,Risa Amalia,Stiker Aesthetic,Aksesoris,3,8000,QRIS
+2026-10-04 19:08:59,INV-202610-0034,Online,Risa Amalia,Penggaris 30cm,ATK,2,12000,QRIS
+2026-10-09 08:06:06,INV-202610-0031,Offline,Dina Puspitasari,Penggaris 30cm,ATK,1,12000,QRIS
+2026-10-09 08:06:06,INV-202610-0031,Offline,Dina Puspitasari,Sticky Notes Set,ATK,1,22000,QRIS
+2026-10-09 08:06:06,INV-202610-0031,Offline,Dina Puspitasari,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-10-09 08:06:06,INV-202610-0031,Offline,Dina Puspitasari,Novel Non-Fiksi,Buku,2,95000,QRIS
+2026-10-10 07:17:08,INV-202610-0011,Offline,Julia Anggraini,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-10-10 07:17:08,INV-202610-0011,Offline,Julia Anggraini,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-10-10 07:17:08,INV-202610-0011,Offline,Julia Anggraini,Cat Air Sakura,Seni,2,78000,QRIS
+2026-10-10 07:17:08,INV-202610-0011,Offline,Julia Anggraini,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-10-10 12:53:14,INV-202610-0032,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-10-10 12:53:14,INV-202610-0032,Offline,Hesti Wulandari,Tas Totebag Buku,Aksesoris,1,85000,Transfer Bank
+2026-10-10 12:53:14,INV-202610-0032,Offline,Hesti Wulandari,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-10-10 12:53:14,INV-202610-0032,Offline,Hesti Wulandari,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-10-10 19:52:44,INV-202610-0017,Online,Bella Kusumawati,Kalender Meja 2026,Aksesoris,2,35000,QRIS
+2026-10-10 19:52:44,INV-202610-0017,Online,Bella Kusumawati,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-10-10 19:52:44,INV-202610-0017,Online,Bella Kusumawati,Sketch Book A4,Seni,2,40000,QRIS
+2026-10-11 08:54:10,INV-202610-0028,Offline,Nadia Permata,Stabilo 4 Warna,ATK,2,28000,QRIS
+2026-10-11 08:54:10,INV-202610-0028,Offline,Nadia Permata,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-10-11 08:54:10,INV-202610-0028,Offline,Nadia Permata,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-10-11 08:54:10,INV-202610-0028,Offline,Nadia Permata,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-10-12 13:52:23,INV-202610-0004,Offline,Priska Tanoto,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-10-12 13:52:23,INV-202610-0004,Offline,Priska Tanoto,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-10-14 01:34:03,INV-202610-0005,Offline,Risa Amalia,Novel Non-Fiksi,Buku,3,95000,Transfer Bank
+2026-10-14 09:16:42,INV-202610-0007,Offline,Kevin Pratama,Pulpen Pilot,ATK,1,15000,QRIS
+2026-10-14 09:16:42,INV-202610-0007,Offline,Kevin Pratama,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-10-14 09:16:42,INV-202610-0007,Offline,Kevin Pratama,Sketch Book A4,Seni,1,40000,QRIS
+2026-10-14 09:46:35,INV-202610-0018,Offline,Kevin Pratama,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-10-14 09:46:35,INV-202610-0018,Offline,Kevin Pratama,Sketch Book A4,Seni,3,40000,QRIS
+2026-10-15 18:07:56,INV-202610-0010,Online,Dina Puspitasari,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-10-15 18:07:56,INV-202610-0010,Online,Dina Puspitasari,Pulpen Pilot,ATK,3,15000,QRIS
+2026-10-15 18:07:56,INV-202610-0010,Online,Dina Puspitasari,Binder A5,ATK,1,45000,QRIS
+2026-10-16 09:05:04,INV-202610-0023,Offline,Fitri Rahayu,Novel Fiksi,Buku,2,85000,Cash
+2026-10-16 09:05:04,INV-202610-0023,Offline,Fitri Rahayu,Pulpen Pilot,ATK,2,15000,Cash
+2026-10-16 16:46:18,INV-202610-0022,Offline,Priska Tanoto,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-10-16 16:46:18,INV-202610-0022,Offline,Priska Tanoto,Cat Air Sakura,Seni,3,78000,Cash
+2026-10-16 16:46:18,INV-202610-0022,Offline,Priska Tanoto,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-10-16 22:34:04,INV-202610-0012,Offline,Risa Amalia,Buku Pelajaran SMP,Buku,1,75000,QRIS
+2026-10-16 22:34:04,INV-202610-0012,Offline,Risa Amalia,Kalender Meja 2026,Aksesoris,3,35000,QRIS
+2026-10-16 22:34:04,INV-202610-0012,Offline,Risa Amalia,Kuas Set 12pc,Seni,2,65000,QRIS
+2026-10-16 22:34:04,INV-202610-0012,Offline,Risa Amalia,Sticky Notes Set,ATK,1,22000,QRIS
+2026-10-17 18:50:22,INV-202610-0041,Offline,Bella Kusumawati,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-10-17 19:06:12,INV-202610-0026,Online,Chandra Irawan,Pulpen Pilot,ATK,2,15000,Transfer Bank
+2026-10-17 19:06:12,INV-202610-0026,Online,Chandra Irawan,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-10-17 19:06:12,INV-202610-0026,Online,Chandra Irawan,Krayon 24 Warna,Seni,2,55000,Transfer Bank
+2026-10-18 16:52:12,INV-202610-0040,Offline,Tania Cahyani,Penggaris 30cm,ATK,3,12000,Debit
+2026-10-18 17:23:37,INV-202610-0019,Offline,Tania Cahyani,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-10-18 17:23:37,INV-202610-0019,Offline,Tania Cahyani,Stabilo 4 Warna,ATK,2,28000,Debit
+2026-10-18 17:23:37,INV-202610-0019,Offline,Tania Cahyani,Binder A5,ATK,3,45000,Debit
+2026-10-18 17:23:37,INV-202610-0019,Offline,Tania Cahyani,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-10-21 00:00:16,INV-202610-0035,Offline,Risa Amalia,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-10-21 00:00:16,INV-202610-0035,Offline,Risa Amalia,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-10-21 00:00:16,INV-202610-0035,Offline,Risa Amalia,Binder A5,ATK,3,45000,Transfer Bank
+2026-10-21 00:00:16,INV-202610-0035,Offline,Risa Amalia,Sketch Book A4,Seni,2,40000,Transfer Bank
+2026-10-21 20:24:01,INV-202610-0002,Offline,Bella Kusumawati,Kuas Set 12pc,Seni,2,65000,QRIS
+2026-10-21 20:24:01,INV-202610-0002,Offline,Bella Kusumawati,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-10-22 06:19:55,INV-202610-0030,Online,Qori Fauzan,Binder A5,ATK,1,45000,Cash
+2026-10-22 20:35:22,INV-202610-0027,Offline,Dina Puspitasari,Tas Totebag Buku,Aksesoris,2,85000,Cash
+2026-10-22 20:35:22,INV-202610-0027,Offline,Dina Puspitasari,Cat Air Sakura,Seni,2,78000,Cash
+2026-10-22 20:35:22,INV-202610-0027,Offline,Dina Puspitasari,Kuas Set 12pc,Seni,3,65000,Cash
+2026-10-23 13:39:04,INV-202610-0009,Offline,Qori Fauzan,Penggaris 30cm,ATK,2,12000,Cash
+2026-10-23 13:39:04,INV-202610-0009,Offline,Qori Fauzan,Binder A5,ATK,1,45000,Cash
+2026-10-24 16:45:51,INV-202610-0016,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,1,65000,Debit
+2026-10-24 16:45:51,INV-202610-0016,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-10-25 21:05:36,INV-202610-0015,Online,Priska Tanoto,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-10-25 21:05:36,INV-202610-0015,Online,Priska Tanoto,Buku Pelajaran SD,Buku,1,65000,QRIS
+2026-10-26 08:50:21,INV-202610-0033,Offline,Tania Cahyani,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-10-26 08:50:21,INV-202610-0033,Offline,Tania Cahyani,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-10-26 08:50:21,INV-202610-0033,Offline,Tania Cahyani,Binder A5,ATK,3,45000,Transfer Bank
+2026-10-26 08:50:21,INV-202610-0033,Offline,Tania Cahyani,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-10-26 19:51:33,INV-202610-0003,Offline,Kevin Pratama,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-10-26 19:51:33,INV-202610-0003,Offline,Kevin Pratama,Origami 100 Sheet,Seni,1,30000,Transfer Bank
+2026-10-26 19:51:33,INV-202610-0003,Offline,Kevin Pratama,Novel Fiksi,Buku,3,85000,Transfer Bank
+2026-10-26 19:51:33,INV-202610-0003,Offline,Kevin Pratama,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-10-26 23:39:07,INV-202610-0020,Offline,Tania Cahyani,Sticky Notes Set,ATK,2,22000,Transfer Bank
+2026-10-27 20:20:27,INV-202610-0038,Online,Oscar Wijaya,Origami 100 Sheet,Seni,3,30000,Cash
+2026-10-27 20:20:27,INV-202610-0038,Online,Oscar Wijaya,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-10-27 23:06:58,INV-202610-0039,Online,Irfan Maulana,Origami 100 Sheet,Seni,2,30000,Cash
+2026-10-28 09:16:39,INV-202610-0024,Online,Gilang Nugraha,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-10-28 13:31:09,INV-202610-0001,Offline,Julia Anggraini,Sketch Book A4,Seni,2,40000,QRIS
+2026-10-28 15:51:03,INV-202610-0036,Offline,Risa Amalia,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-10-28 15:51:03,INV-202610-0036,Offline,Risa Amalia,Kuas Set 12pc,Seni,1,65000,Cash
+2026-10-29 01:37:08,INV-202610-0025,Offline,Dina Puspitasari,Sketch Book A4,Seni,2,40000,Cash
+2026-10-29 01:37:08,INV-202610-0025,Offline,Dina Puspitasari,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-10-29 01:37:08,INV-202610-0025,Offline,Dina Puspitasari,Buku Pelajaran SMP,Buku,2,75000,Cash
+2026-10-30 11:38:39,INV-202610-0013,Offline,Layla Hasanah,Stiker Aesthetic,Aksesoris,3,8000,Debit
+2026-10-30 11:38:39,INV-202610-0013,Offline,Layla Hasanah,Novel Non-Fiksi,Buku,3,95000,Debit
+2026-11-01 13:27:31,INV-202611-0001,Offline,Risa Amalia,Penggaris 30cm,ATK,1,12000,QRIS
+2026-11-01 13:27:31,INV-202611-0001,Offline,Risa Amalia,Stabilo 4 Warna,ATK,3,28000,QRIS
+2026-11-01 18:22:55,INV-202611-0016,Offline,Oscar Wijaya,Origami 100 Sheet,Seni,1,30000,Cash
+2026-11-01 18:22:55,INV-202611-0016,Offline,Oscar Wijaya,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-11-01 22:55:01,INV-202611-0012,Offline,Kevin Pratama,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-11-01 22:55:01,INV-202611-0012,Offline,Kevin Pratama,Mug Kucing Baca,Aksesoris,2,75000,Cash
+2026-11-02 14:48:25,INV-202611-0030,Offline,Kevin Pratama,Novel Fiksi,Buku,3,85000,QRIS
+2026-11-02 14:48:25,INV-202611-0030,Offline,Kevin Pratama,Buku Pelajaran SD,Buku,2,65000,QRIS
+2026-11-02 14:48:25,INV-202611-0030,Offline,Kevin Pratama,Buku Resep Masakan,Buku,1,90000,QRIS
+2026-11-02 14:48:25,INV-202611-0030,Offline,Kevin Pratama,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-11-03 19:21:11,INV-202611-0032,Offline,Hesti Wulandari,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-11-03 19:21:11,INV-202611-0032,Offline,Hesti Wulandari,Buku Resep Masakan,Buku,1,90000,Cash
+2026-11-03 19:21:11,INV-202611-0032,Offline,Hesti Wulandari,Cat Air Sakura,Seni,2,78000,Cash
+2026-11-03 19:21:11,INV-202611-0032,Offline,Hesti Wulandari,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-11-03 19:46:11,INV-202611-0035,Offline,Tania Cahyani,Novel Fiksi,Buku,3,85000,Cash
+2026-11-03 19:46:11,INV-202611-0035,Offline,Tania Cahyani,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-11-03 19:46:11,INV-202611-0035,Offline,Tania Cahyani,Sketch Book A4,Seni,2,40000,Cash
+2026-11-03 19:46:11,INV-202611-0035,Offline,Tania Cahyani,Sticky Notes Set,ATK,1,22000,Cash
+2026-11-07 19:54:07,INV-202611-0014,Online,Risa Amalia,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-11-07 19:54:07,INV-202611-0014,Online,Risa Amalia,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-11-07 19:54:07,INV-202611-0014,Online,Risa Amalia,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-11-08 11:14:29,INV-202611-0009,Offline,Chandra Irawan,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-11-08 11:14:29,INV-202611-0009,Offline,Chandra Irawan,Pulpen Pilot,ATK,1,15000,Cash
+2026-11-08 11:14:29,INV-202611-0009,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,1,85000,Cash
+2026-11-08 11:14:29,INV-202611-0009,Offline,Chandra Irawan,Penggaris 30cm,ATK,2,12000,Cash
+2026-11-08 12:17:47,INV-202611-0026,Offline,Surya Prabowo,Origami 100 Sheet,Seni,3,30000,Cash
+2026-11-08 12:17:47,INV-202611-0026,Offline,Surya Prabowo,Krayon 24 Warna,Seni,3,55000,Cash
+2026-11-08 12:17:47,INV-202611-0026,Offline,Surya Prabowo,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-11-08 12:17:47,INV-202611-0026,Offline,Surya Prabowo,Kalender Meja 2026,Aksesoris,1,35000,Cash
+2026-11-09 14:50:49,INV-202611-0004,Offline,Qori Fauzan,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-11-09 14:50:49,INV-202611-0004,Offline,Qori Fauzan,Origami 100 Sheet,Seni,2,30000,Cash
+2026-11-10 03:09:00,INV-202611-0023,Offline,Tania Cahyani,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-11-10 03:09:00,INV-202611-0023,Offline,Tania Cahyani,Kalender Meja 2026,Aksesoris,2,35000,Transfer Bank
+2026-11-10 18:43:00,INV-202611-0002,Offline,Qori Fauzan,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-11-11 15:12:37,INV-202611-0018,Offline,Erlan Santoso,Novel Non-Fiksi,Buku,2,95000,Transfer Bank
+2026-11-13 06:27:07,INV-202611-0008,Offline,Fitri Rahayu,Buku Resep Masakan,Buku,3,90000,Debit
+2026-11-13 06:27:07,INV-202611-0008,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,2,65000,Debit
+2026-11-13 15:15:49,INV-202611-0019,Offline,Fitri Rahayu,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-11-13 15:15:49,INV-202611-0019,Offline,Fitri Rahayu,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-11-13 15:15:49,INV-202611-0019,Offline,Fitri Rahayu,Novel Fiksi,Buku,2,85000,Transfer Bank
+2026-11-13 22:37:34,INV-202611-0027,Offline,Erlan Santoso,Pembatas Buku Lucu,Aksesoris,3,10000,Debit
+2026-11-13 22:37:34,INV-202611-0027,Offline,Erlan Santoso,Sketch Book A4,Seni,3,40000,Debit
+2026-11-13 22:37:34,INV-202611-0027,Offline,Erlan Santoso,Kuas Set 12pc,Seni,1,65000,Debit
+2026-11-15 09:18:44,INV-202611-0013,Offline,Nadia Permata,Binder A5,ATK,3,45000,QRIS
+2026-11-15 09:18:44,INV-202611-0013,Offline,Nadia Permata,Sticky Notes Set,ATK,2,22000,QRIS
+2026-11-15 09:18:44,INV-202611-0013,Offline,Nadia Permata,Buku Resep Masakan,Buku,2,90000,QRIS
+2026-11-15 14:26:09,INV-202611-0034,Offline,Dina Puspitasari,Buku Pelajaran SD,Buku,2,65000,Cash
+2026-11-15 14:26:09,INV-202611-0034,Offline,Dina Puspitasari,Novel Non-Fiksi,Buku,2,95000,Cash
+2026-11-15 14:26:09,INV-202611-0034,Offline,Dina Puspitasari,Krayon 24 Warna,Seni,1,55000,Cash
+2026-11-15 14:26:09,INV-202611-0034,Offline,Dina Puspitasari,Cat Air Sakura,Seni,1,78000,Cash
+2026-11-16 14:40:23,INV-202611-0005,Offline,Chandra Irawan,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-11-16 14:44:09,INV-202611-0028,Offline,Alfian Budiman,Buku Resep Masakan,Buku,3,90000,QRIS
+2026-11-16 14:44:09,INV-202611-0028,Offline,Alfian Budiman,Sketch Book A4,Seni,2,40000,QRIS
+2026-11-17 05:11:33,INV-202611-0017,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-11-17 05:11:33,INV-202611-0017,Offline,Mario Setiawan,Novel Fiksi,Buku,3,85000,Cash
+2026-11-17 05:11:33,INV-202611-0017,Offline,Mario Setiawan,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-11-17 19:45:34,INV-202611-0010,Offline,Alfian Budiman,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-11-17 19:45:34,INV-202611-0010,Offline,Alfian Budiman,Mug Kucing Baca,Aksesoris,3,75000,Cash
+2026-11-17 19:45:34,INV-202611-0010,Offline,Alfian Budiman,Kuas Set 12pc,Seni,1,65000,Cash
+2026-11-18 04:19:20,INV-202611-0033,Online,Kevin Pratama,Tas Totebag Buku,Aksesoris,2,85000,QRIS
+2026-11-18 04:19:20,INV-202611-0033,Online,Kevin Pratama,Sticky Notes Set,ATK,2,22000,QRIS
+2026-11-18 04:19:20,INV-202611-0033,Online,Kevin Pratama,Cat Air Sakura,Seni,1,78000,QRIS
+2026-11-18 04:19:20,INV-202611-0033,Online,Kevin Pratama,Origami 100 Sheet,Seni,3,30000,QRIS
+2026-11-19 06:27:27,INV-202611-0007,Offline,Qori Fauzan,Novel Fiksi,Buku,1,85000,Debit
+2026-11-19 06:27:27,INV-202611-0007,Offline,Qori Fauzan,Cat Air Sakura,Seni,1,78000,Debit
+2026-11-19 06:27:27,INV-202611-0007,Offline,Qori Fauzan,Penggaris 30cm,ATK,2,12000,Debit
+2026-11-20 00:16:17,INV-202611-0021,Offline,Chandra Irawan,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-11-20 00:16:17,INV-202611-0021,Offline,Chandra Irawan,Pulpen Pilot,ATK,1,15000,Cash
+2026-11-20 00:16:17,INV-202611-0021,Offline,Chandra Irawan,Stabilo 4 Warna,ATK,3,28000,Cash
+2026-11-20 00:16:17,INV-202611-0021,Offline,Chandra Irawan,Binder A5,ATK,1,45000,Cash
+2026-11-23 04:41:06,INV-202611-0011,Offline,Chandra Irawan,Buku Resep Masakan,Buku,1,90000,Cash
+2026-11-23 04:41:06,INV-202611-0011,Offline,Chandra Irawan,Binder A5,ATK,1,45000,Cash
+2026-11-23 04:41:06,INV-202611-0011,Offline,Chandra Irawan,Buku Pelajaran SD,Buku,3,65000,Cash
+2026-11-23 04:41:06,INV-202611-0011,Offline,Chandra Irawan,Stiker Aesthetic,Aksesoris,2,8000,Cash
+2026-11-23 08:55:00,INV-202611-0036,Offline,Erlan Santoso,Kuas Set 12pc,Seni,1,65000,Transfer Bank
+2026-11-23 08:55:00,INV-202611-0036,Offline,Erlan Santoso,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-11-23 08:55:00,INV-202611-0036,Offline,Erlan Santoso,Origami 100 Sheet,Seni,1,30000,Transfer Bank
+2026-11-23 08:55:00,INV-202611-0036,Offline,Erlan Santoso,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-11-24 02:28:09,INV-202611-0006,Offline,Dina Puspitasari,Kalender Meja 2026,Aksesoris,3,35000,Cash
+2026-11-24 02:28:09,INV-202611-0006,Offline,Dina Puspitasari,Penggaris 30cm,ATK,3,12000,Cash
+2026-11-24 19:58:33,INV-202611-0022,Offline,Layla Hasanah,Kalender Meja 2026,Aksesoris,1,35000,Transfer Bank
+2026-11-25 16:47:49,INV-202611-0015,Online,Oscar Wijaya,Buku Resep Masakan,Buku,2,90000,Transfer Bank
+2026-11-27 06:43:38,INV-202611-0029,Offline,Qori Fauzan,Novel Non-Fiksi,Buku,2,95000,Debit
+2026-11-27 06:43:38,INV-202611-0029,Offline,Qori Fauzan,Tas Totebag Buku,Aksesoris,3,85000,Debit
+2026-11-27 15:51:53,INV-202611-0031,Offline,Qori Fauzan,Stiker Aesthetic,Aksesoris,3,8000,QRIS
+2026-11-27 17:37:46,INV-202611-0020,Offline,Surya Prabowo,Stiker Aesthetic,Aksesoris,2,8000,QRIS
+2026-11-27 17:37:46,INV-202611-0020,Offline,Surya Prabowo,Binder A5,ATK,1,45000,QRIS
+2026-11-27 17:37:46,INV-202611-0020,Offline,Surya Prabowo,Buku Pelajaran SMP,Buku,2,75000,QRIS
+2026-11-28 04:00:52,INV-202611-0025,Online,Priska Tanoto,Krayon 24 Warna,Seni,1,55000,Cash
+2026-11-28 04:00:52,INV-202611-0025,Online,Priska Tanoto,Binder A5,ATK,3,45000,Cash
+2026-11-28 04:00:52,INV-202611-0025,Online,Priska Tanoto,Stiker Aesthetic,Aksesoris,1,8000,Cash
+2026-11-28 04:00:52,INV-202611-0025,Online,Priska Tanoto,Sticky Notes Set,ATK,3,22000,Cash
+2026-11-28 05:12:13,INV-202611-0024,Online,Erlan Santoso,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-11-28 05:12:13,INV-202611-0024,Online,Erlan Santoso,Sticky Notes Set,ATK,2,22000,Transfer Bank
+2026-11-28 05:12:13,INV-202611-0024,Online,Erlan Santoso,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-11-28 13:43:25,INV-202611-0003,Offline,Irfan Maulana,Buku Pelajaran SD,Buku,3,65000,Transfer Bank
+2026-12-01 17:33:19,INV-202612-0022,Offline,Tania Cahyani,Stabilo 4 Warna,ATK,1,28000,QRIS
+2026-12-01 17:33:19,INV-202612-0022,Offline,Tania Cahyani,Stiker Aesthetic,Aksesoris,3,8000,QRIS
+2026-12-02 19:32:31,INV-202612-0002,Offline,Bella Kusumawati,Krayon 24 Warna,Seni,1,55000,Cash
+2026-12-02 19:32:31,INV-202612-0002,Offline,Bella Kusumawati,Buku Pelajaran SMP,Buku,3,75000,Cash
+2026-12-02 19:32:31,INV-202612-0002,Offline,Bella Kusumawati,Binder A5,ATK,2,45000,Cash
+2026-12-02 19:32:31,INV-202612-0002,Offline,Bella Kusumawati,Stabilo 4 Warna,ATK,1,28000,Cash
+2026-12-02 22:35:27,INV-202612-0018,Offline,Tania Cahyani,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-12-02 22:35:27,INV-202612-0018,Offline,Tania Cahyani,Mug Kucing Baca,Aksesoris,2,75000,QRIS
+2026-12-02 23:18:40,INV-202612-0047,Offline,Priska Tanoto,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-12-02 23:18:40,INV-202612-0047,Offline,Priska Tanoto,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-12-02 23:18:40,INV-202612-0047,Offline,Priska Tanoto,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-12-02 23:18:40,INV-202612-0047,Offline,Priska Tanoto,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-12-03 22:55:39,INV-202612-0052,Online,Oscar Wijaya,Novel Non-Fiksi,Buku,3,95000,Debit
+2026-12-03 22:55:39,INV-202612-0052,Online,Oscar Wijaya,Sketch Book A4,Seni,3,40000,Debit
+2026-12-03 22:55:39,INV-202612-0052,Online,Oscar Wijaya,Krayon 24 Warna,Seni,3,55000,Debit
+2026-12-03 22:55:39,INV-202612-0052,Online,Oscar Wijaya,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-12-04 18:16:06,INV-202612-0037,Online,Oscar Wijaya,Stabilo 4 Warna,ATK,2,28000,Transfer Bank
+2026-12-04 18:16:06,INV-202612-0037,Online,Oscar Wijaya,Penggaris 30cm,ATK,1,12000,Transfer Bank
+2026-12-04 18:48:26,INV-202612-0023,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,2,85000,Transfer Bank
+2026-12-05 09:49:16,INV-202612-0001,Online,Julia Anggraini,Pulpen Pilot,ATK,1,15000,QRIS
+2026-12-05 09:49:16,INV-202612-0001,Online,Julia Anggraini,Tas Totebag Buku,Aksesoris,3,85000,QRIS
+2026-12-05 09:49:16,INV-202612-0001,Online,Julia Anggraini,Pembatas Buku Lucu,Aksesoris,2,10000,QRIS
+2026-12-05 13:41:01,INV-202612-0010,Offline,Erlan Santoso,Krayon 24 Warna,Seni,2,55000,Debit
+2026-12-05 13:41:01,INV-202612-0010,Offline,Erlan Santoso,Sketch Book A4,Seni,3,40000,Debit
+2026-12-05 13:41:01,INV-202612-0010,Offline,Erlan Santoso,Buku Pelajaran SD,Buku,3,65000,Debit
+2026-12-06 01:26:52,INV-202612-0041,Offline,Erlan Santoso,Binder A5,ATK,2,45000,Transfer Bank
+2026-12-06 14:36:39,INV-202612-0013,Offline,Nadia Permata,Cat Air Sakura,Seni,1,78000,Transfer Bank
+2026-12-06 14:36:39,INV-202612-0013,Offline,Nadia Permata,Buku Pelajaran SMP,Buku,1,75000,Transfer Bank
+2026-12-06 14:36:39,INV-202612-0013,Offline,Nadia Permata,Pembatas Buku Lucu,Aksesoris,3,10000,Transfer Bank
+2026-12-06 20:02:41,INV-202612-0009,Offline,Oscar Wijaya,Buku Resep Masakan,Buku,2,90000,Debit
+2026-12-07 05:16:26,INV-202612-0031,Offline,Gilang Nugraha,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-12-09 10:14:57,INV-202612-0003,Online,Chandra Irawan,Pulpen Pilot,ATK,3,15000,Transfer Bank
+2026-12-09 10:14:57,INV-202612-0003,Online,Chandra Irawan,Origami 100 Sheet,Seni,2,30000,Transfer Bank
+2026-12-09 10:14:57,INV-202612-0003,Online,Chandra Irawan,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-12-10 01:05:00,INV-202612-0019,Offline,Irfan Maulana,Novel Non-Fiksi,Buku,3,95000,Debit
+2026-12-10 01:05:00,INV-202612-0019,Offline,Irfan Maulana,Sketch Book A4,Seni,3,40000,Debit
+2026-12-10 01:05:00,INV-202612-0019,Offline,Irfan Maulana,Stiker Aesthetic,Aksesoris,1,8000,Debit
+2026-12-10 16:43:57,INV-202612-0005,Online,Nadia Permata,Pulpen Pilot,ATK,1,15000,QRIS
+2026-12-10 16:43:57,INV-202612-0005,Online,Nadia Permata,Kuas Set 12pc,Seni,1,65000,QRIS
+2026-12-10 21:20:49,INV-202612-0014,Offline,Layla Hasanah,Sketch Book A4,Seni,3,40000,Debit
+2026-12-11 11:23:40,INV-202612-0006,Online,Surya Prabowo,Sketch Book A4,Seni,1,40000,Debit
+2026-12-11 11:23:40,INV-202612-0006,Online,Surya Prabowo,Binder A5,ATK,2,45000,Debit
+2026-12-11 11:23:40,INV-202612-0006,Online,Surya Prabowo,Buku Resep Masakan,Buku,1,90000,Debit
+2026-12-11 11:23:40,INV-202612-0006,Online,Surya Prabowo,Novel Fiksi,Buku,1,85000,Debit
+2026-12-12 18:36:54,INV-202612-0016,Offline,Mario Setiawan,Pulpen Pilot,ATK,2,15000,Debit
+2026-12-12 18:36:54,INV-202612-0016,Offline,Mario Setiawan,Kalender Meja 2026,Aksesoris,3,35000,Debit
+2026-12-12 18:36:54,INV-202612-0016,Offline,Mario Setiawan,Mug Kucing Baca,Aksesoris,2,75000,Debit
+2026-12-13 03:08:56,INV-202612-0049,Offline,Alfian Budiman,Krayon 24 Warna,Seni,3,55000,QRIS
+2026-12-13 03:08:56,INV-202612-0049,Offline,Alfian Budiman,Sketch Book A4,Seni,1,40000,QRIS
+2026-12-13 11:29:25,INV-202612-0039,Online,Risa Amalia,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-12-14 12:33:10,INV-202612-0040,Offline,Risa Amalia,Sketch Book A4,Seni,1,40000,QRIS
+2026-12-14 12:33:10,INV-202612-0040,Offline,Risa Amalia,Binder A5,ATK,2,45000,QRIS
+2026-12-14 12:33:10,INV-202612-0040,Offline,Risa Amalia,Penggaris 30cm,ATK,3,12000,QRIS
+2026-12-14 15:11:08,INV-202612-0025,Offline,Surya Prabowo,Novel Non-Fiksi,Buku,1,95000,QRIS
+2026-12-14 15:37:53,INV-202612-0043,Offline,Surya Prabowo,Kalender Meja 2026,Aksesoris,1,35000,QRIS
+2026-12-14 15:37:53,INV-202612-0043,Offline,Surya Prabowo,Stabilo 4 Warna,ATK,3,28000,QRIS
+2026-12-15 12:12:27,INV-202612-0042,Offline,Surya Prabowo,Sticky Notes Set,ATK,1,22000,Debit
+2026-12-15 19:19:31,INV-202612-0027,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-12-15 19:19:31,INV-202612-0027,Offline,Qori Fauzan,Mug Kucing Baca,Aksesoris,3,75000,Transfer Bank
+2026-12-15 19:19:31,INV-202612-0027,Offline,Qori Fauzan,Buku Pelajaran SMP,Buku,2,75000,Transfer Bank
+2026-12-15 19:19:31,INV-202612-0027,Offline,Qori Fauzan,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-12-16 03:07:26,INV-202612-0030,Offline,Chandra Irawan,Kuas Set 12pc,Seni,3,65000,Debit
+2026-12-16 10:35:05,INV-202612-0004,Online,Layla Hasanah,Cat Air Sakura,Seni,3,78000,QRIS
+2026-12-17 12:25:04,INV-202612-0012,Offline,Layla Hasanah,Stabilo 4 Warna,ATK,1,28000,Debit
+2026-12-17 12:25:04,INV-202612-0012,Offline,Layla Hasanah,Buku Pelajaran SMP,Buku,3,75000,Debit
+2026-12-17 12:25:04,INV-202612-0012,Offline,Layla Hasanah,Origami 100 Sheet,Seni,1,30000,Debit
+2026-12-18 08:01:44,INV-202612-0024,Offline,Fitri Rahayu,Binder A5,ATK,3,45000,Debit
+2026-12-18 08:01:44,INV-202612-0024,Offline,Fitri Rahayu,Kuas Set 12pc,Seni,1,65000,Debit
+2026-12-18 08:01:44,INV-202612-0024,Offline,Fitri Rahayu,Buku Pelajaran SD,Buku,1,65000,Debit
+2026-12-18 17:42:21,INV-202612-0007,Offline,Surya Prabowo,Novel Fiksi,Buku,2,85000,Debit
+2026-12-18 17:42:21,INV-202612-0007,Offline,Surya Prabowo,Cat Air Sakura,Seni,3,78000,Debit
+2026-12-18 17:42:21,INV-202612-0007,Offline,Surya Prabowo,Penggaris 30cm,ATK,3,12000,Debit
+2026-12-18 17:42:21,INV-202612-0007,Offline,Surya Prabowo,Sketch Book A4,Seni,3,40000,Debit
+2026-12-19 03:12:13,INV-202612-0015,Offline,Chandra Irawan,Buku Resep Masakan,Buku,3,90000,Transfer Bank
+2026-12-19 03:12:13,INV-202612-0015,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,3,85000,Transfer Bank
+2026-12-19 12:44:04,INV-202612-0035,Offline,Dina Puspitasari,Pembatas Buku Lucu,Aksesoris,1,10000,QRIS
+2026-12-19 13:01:42,INV-202612-0033,Offline,Nadia Permata,Mug Kucing Baca,Aksesoris,3,75000,Debit
+2026-12-20 14:20:44,INV-202612-0011,Offline,Julia Anggraini,Stabilo 4 Warna,ATK,3,28000,Debit
+2026-12-20 14:20:44,INV-202612-0011,Offline,Julia Anggraini,Buku Resep Masakan,Buku,2,90000,Debit
+2026-12-20 15:20:54,INV-202612-0050,Offline,Tania Cahyani,Stabilo 4 Warna,ATK,3,28000,Debit
+2026-12-20 15:20:54,INV-202612-0050,Offline,Tania Cahyani,Buku Resep Masakan,Buku,3,90000,Debit
+2026-12-20 21:08:19,INV-202612-0034,Offline,Gilang Nugraha,Novel Fiksi,Buku,3,85000,Transfer Bank
+2026-12-20 21:08:19,INV-202612-0034,Offline,Gilang Nugraha,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-12-21 00:27:12,INV-202612-0017,Offline,Bella Kusumawati,Pulpen Pilot,ATK,3,15000,QRIS
+2026-12-21 00:27:12,INV-202612-0017,Offline,Bella Kusumawati,Stiker Aesthetic,Aksesoris,1,8000,QRIS
+2026-12-21 00:27:12,INV-202612-0017,Offline,Bella Kusumawati,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-12-21 13:36:48,INV-202612-0020,Offline,Risa Amalia,Stiker Aesthetic,Aksesoris,1,8000,Transfer Bank
+2026-12-21 13:36:48,INV-202612-0020,Offline,Risa Amalia,Kalender Meja 2026,Aksesoris,2,35000,Transfer Bank
+2026-12-21 13:36:48,INV-202612-0020,Offline,Risa Amalia,Stabilo 4 Warna,ATK,3,28000,Transfer Bank
+2026-12-22 11:12:38,INV-202612-0021,Online,Hesti Wulandari,Tas Totebag Buku,Aksesoris,2,85000,Debit
+2026-12-22 11:12:38,INV-202612-0021,Online,Hesti Wulandari,Krayon 24 Warna,Seni,2,55000,Debit
+2026-12-23 00:23:06,INV-202612-0026,Offline,Kevin Pratama,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-12-23 00:23:06,INV-202612-0026,Offline,Kevin Pratama,Pembatas Buku Lucu,Aksesoris,1,10000,Cash
+2026-12-23 00:23:06,INV-202612-0026,Offline,Kevin Pratama,Novel Non-Fiksi,Buku,3,95000,Cash
+2026-12-23 12:06:16,INV-202612-0051,Offline,Fitri Rahayu,Pulpen Pilot,ATK,2,15000,Cash
+2026-12-23 20:40:11,INV-202612-0032,Online,Layla Hasanah,Origami 100 Sheet,Seni,3,30000,Transfer Bank
+2026-12-23 20:40:11,INV-202612-0032,Online,Layla Hasanah,Pembatas Buku Lucu,Aksesoris,1,10000,Transfer Bank
+2026-12-23 20:40:11,INV-202612-0032,Online,Layla Hasanah,Sketch Book A4,Seni,3,40000,Transfer Bank
+2026-12-25 02:07:46,INV-202612-0036,Online,Erlan Santoso,Cat Air Sakura,Seni,3,78000,Transfer Bank
+2026-12-26 23:20:11,INV-202612-0028,Offline,Mario Setiawan,Sticky Notes Set,ATK,1,22000,Transfer Bank
+2026-12-26 23:20:11,INV-202612-0028,Offline,Mario Setiawan,Binder A5,ATK,3,45000,Transfer Bank
+2026-12-26 23:20:11,INV-202612-0028,Offline,Mario Setiawan,Buku Pelajaran SD,Buku,1,65000,Transfer Bank
+2026-12-26 23:20:11,INV-202612-0028,Offline,Mario Setiawan,Stabilo 4 Warna,ATK,1,28000,Transfer Bank
+2026-12-27 18:01:55,INV-202612-0038,Offline,Qori Fauzan,Stiker Aesthetic,Aksesoris,2,8000,Transfer Bank
+2026-12-27 18:01:55,INV-202612-0038,Offline,Qori Fauzan,Buku Pelajaran SD,Buku,2,65000,Transfer Bank
+2026-12-27 18:01:55,INV-202612-0038,Offline,Qori Fauzan,Penggaris 30cm,ATK,2,12000,Transfer Bank
+2026-12-27 21:20:59,INV-202612-0048,Offline,Chandra Irawan,Tas Totebag Buku,Aksesoris,3,85000,Cash
+2026-12-27 21:20:59,INV-202612-0048,Offline,Chandra Irawan,Kuas Set 12pc,Seni,1,65000,Cash
+2026-12-27 21:20:59,INV-202612-0048,Offline,Chandra Irawan,Cat Air Sakura,Seni,3,78000,Cash
+2026-12-29 03:02:39,INV-202612-0046,Offline,Mario Setiawan,Penggaris 30cm,ATK,3,12000,QRIS
+2026-12-29 03:02:39,INV-202612-0046,Offline,Mario Setiawan,Origami 100 Sheet,Seni,1,30000,QRIS
+2026-12-29 05:25:15,INV-202612-0044,Offline,Irfan Maulana,Buku Pelajaran SMP,Buku,2,75000,Cash
+2026-12-29 05:25:15,INV-202612-0044,Offline,Irfan Maulana,Cat Air Sakura,Seni,2,78000,Cash
+2026-12-29 05:25:15,INV-202612-0044,Offline,Irfan Maulana,Stabilo 4 Warna,ATK,2,28000,Cash
+2026-12-29 05:25:15,INV-202612-0044,Offline,Irfan Maulana,Pulpen Pilot,ATK,3,15000,Cash
+2026-12-29 14:48:47,INV-202612-0008,Online,Kevin Pratama,Binder A5,ATK,3,45000,QRIS
+2026-12-29 14:48:47,INV-202612-0008,Online,Kevin Pratama,Kuas Set 12pc,Seni,2,65000,QRIS
+2026-12-29 14:48:47,INV-202612-0008,Online,Kevin Pratama,Novel Non-Fiksi,Buku,3,95000,QRIS
+2026-12-29 14:48:47,INV-202612-0008,Online,Kevin Pratama,Krayon 24 Warna,Seni,2,55000,QRIS
+2026-12-30 12:45:07,INV-202612-0029,Online,Fitri Rahayu,Cat Air Sakura,Seni,3,78000,QRIS
+2026-12-30 12:45:07,INV-202612-0029,Online,Fitri Rahayu,Mug Kucing Baca,Aksesoris,3,75000,QRIS
+2026-12-30 12:45:07,INV-202612-0029,Online,Fitri Rahayu,Novel Fiksi,Buku,2,85000,QRIS
+2026-12-31 03:32:59,INV-202612-0045,Offline,Priska Tanoto,Pembatas Buku Lucu,Aksesoris,3,10000,Cash
+2026-12-31 03:32:59,INV-202612-0045,Offline,Priska Tanoto,Buku Pelajaran SD,Buku,1,65000,Cash
+2026-12-31 03:32:59,INV-202612-0045,Offline,Priska Tanoto,Buku Pelajaran SMP,Buku,1,75000,Cash
+2026-12-31 03:32:59,INV-202612-0045,Offline,Priska Tanoto,Sticky Notes Set,ATK,3,22000,Cash
