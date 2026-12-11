@@ -4,6 +4,7 @@ import type {
   ChatResult,
   Dataset,
   FeedUpload,
+  IngestRun,
   Jenis,
   SopDoc,
   GenerateResponse,
@@ -111,6 +112,9 @@ async function stream<T>(path: string, body: unknown, onProgress?: (text: string
 
 // A plain link cannot send a header, so the PDF viewer passes the token in the query.
 export const sopFileUrl = (id: string) => `${BASE}/api/sop/${id}/file?token=${encodeURIComponent(getToken())}`;
+
+export const uploadHistory = (pipeline?: string) =>
+  request<{ runs: IngestRun[] }>(`/api/upload/history${pipeline ? `?pipeline=${pipeline}` : ""}`);
 
 export type SessionSummary = { id: string; title: string; updated_at: number };
 export type SessionTurn = { question: string; response: ChatResult };

@@ -2,21 +2,26 @@
 
 import clsx from "clsx";
 import {
+  AlertCircle,
   CalendarDays,
   CheckCircle2,
+  CheckCircle,
+  Clock,
   Columns3,
   FileSpreadsheet,
   FileUp,
   Loader2,
+  RefreshCw,
   Sparkles,
   Table2,
   UploadCloud,
   X,
 } from "lucide-react";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { formatCell, formatNumber } from "@/lib/format";
-import type { Dataset } from "@/lib/types";
+import type { Dataset, IngestRun } from "@/lib/types";
+import { uploadHistory } from "@/lib/api";
 import { Badge, Card, buttonClass, SectionHeading } from "./ui";
 
 const STANDARD_COLUMNS = [
@@ -285,6 +290,97 @@ export function UploadCta() {
           </a>
         </div>
       </div>
+    </Card>
+  );
+}
+
+function fmtDate(iso: string) {
+  return new Date(iso).toLocaleString("en-US", { day: "2-digit", month: "short", year: "2-digit", hour: "2-digit", minute: "2-digit" });
+}
+
+function RunRow({ run }: { run: IngestRun }) {
+  const ok = run.status === "success";
+  const pending = run.status === "pending" || run.finished_at === null;
+  return (
+    <tr className="border-t border-line/60 text-[11.5px]">
+      <td className="py-2 pr-3 font-mono text-[11px] text-muted">{run.source_file}</td>
+      <td className="py-2 pr-3 capitalize text-muted">{run.pipeline}</td>
+      <td className="py-2 pr-3">
+        {pending ? (
+          <span className="flex items-center gap-1 text-muted"><Clock className="h-3 w-3" /> Running…</span>
+        ) : ok ? (
+          <span className="flex items-center gap-1 text-success"><CheckCircle className="h-3 w-3" /> Done</span>
+        ) : (
+          <span className="flex items-center gap-1 text-red-500"><AlertCircle className="h-3 w-3" /> Failed</span>
+        )}
+      </td>
+      <td className="py-2 pr-3 text-muted">{run.started_at ? fmtDate(run.started_at) : "—"}</td>
+      <td className="py-2 pr-3">
+        {run.rows_in != null ? (
+          <span>
+            {formatNumber(run.rows_ok ?? 0)} / {formatNumber(run.rows_in)} rows
+            {(run.rows_rejected ?? 0) > 0 && (
+              <span className="ml-1 text-amber-600">({run.rows_rejected} rejected)</span>
+            )}
+          </span>
+        ) : "—"}
+      </td>
+      {run.error ? (
+        <td className="py-2 pr-3 max-w-[220px] truncate text-red-500" title={run.error}>{run.error}</td>
+      ) : (
+        <td className="py-2 pr-3 text-muted">{run.rows_new != null ? `${formatNumber(run.rows_new)} new gold rows` : "—"}</td>
+      )}
+    </tr>
+  );
+}
+
+export function UploadHistory({ pipeline, refreshKey }: { pipeline?: string; refreshKey?: number }) {
+  const [runs, setRuns] = useState<IngestRun[]>([]);
+  const [loading, setLoading] = useState(false);
+
+  const load = async () => {
+    setLoading(true);
+    try {
+      const { runs: r } = await uploadHistory(pipeline);
+      setRuns(r);
+    } catch {
+      // silently ignore if backend unavailable
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => { void load(); }, [pipeline, refreshKey]);  // eslint-disable-line react-hooks/exhaustive-deps
+
+  return (
+    <Card className="mt-4">
+      <div className="flex items-center justify-between">
+        <SectionHeading title="Upload history" subtitle="Last 20 runs stored in Supabase." />
+        <button type="button" onClick={load} disabled={loading} className="text-muted hover:text-ink" aria-label="Refresh">
+          <RefreshCw className={clsx("h-3.5 w-3.5", loading && "animate-spin")} />
+        </button>
+      </div>
+      {runs.length === 0 ? (
+        <p className="mt-3 text-[12px] text-muted">{loading ? "Loading…" : "No runs yet."}</p>
+      ) : (
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="text-[11px] text-muted">
+                <th className="pb-1.5 pr-3 font-medium">File</th>
+                <th className="pb-1.5 pr-3 font-medium">Pipeline</th>
+                <th className="pb-1.5 pr-3 font-medium">Status</th>
+                <th className="pb-1.5 pr-3 font-medium">Started</th>
+                <th className="pb-1.5 pr-3 font-medium">Rows</th>
+                <th className="pb-1.5 pr-3 font-medium">Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              {runs.map((r) => <RunRow key={r.id} run={r} />)}
+            </tbody>
+          </table>
+        </div>
+      )}
     </Card>
   );
 }

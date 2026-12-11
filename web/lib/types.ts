@@ -77,6 +77,9 @@ export type Dataset = {
   dataset_id: string;
   schema: Schema;
   preview: Record<string, unknown>[];
+  warning?: string;
+  storage?: string;
+  run?: RunStats | null;
 };
 
 export type Jenis = "sales" | "produk" | "pelanggan" | "target";
@@ -110,6 +113,21 @@ export type SopDoc = {
   size: number;
   chars: number;
   uploaded_at: number;
+};
+
+export type IngestRun = {
+  id: string;
+  pipeline: "sales" | "produk" | "pelanggan" | "target" | "sop" | string;
+  source_file: string;
+  file_path: string | null;
+  status: "pending" | "success" | "failed" | string;
+  started_at: string;
+  finished_at: string | null;
+  rows_in: number | null;
+  rows_ok: number | null;
+  rows_rejected: number | null;
+  rows_new: number | null;
+  error: string | null;
 };
 
 export type SopSource = {

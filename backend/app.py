@@ -374,6 +374,21 @@ def upload(
         "run": run,
     }
 
+
+@app.get("/api/upload/history")
+def upload_history(pipeline: str | None = None, limit: int = 20) -> dict:
+    """Recent ingest runs from ``ingest_runs``, newest first. ``pipeline`` filters by type."""
+    if not db.is_enabled():
+        return {"runs": []}
+    limit = max(1, min(limit, 100))
+    params: dict = {"select": "*", "order": "started_at.desc", "limit": str(limit)}
+    if pipeline:
+        params["pipeline"] = f"eq.{pipeline}"
+    with db._use(None) as http:
+        rows = select_all(http, "ingest_runs", params)
+    return {"runs": rows}
+
+
 @app.get("/api/schema")
 def schema(
     dataset_id: str | None = None,
