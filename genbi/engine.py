@@ -152,6 +152,9 @@ def _dimension_values(df: pd.DataFrame, dimension: str, grain: str | None) -> pd
     grain = grain or "day"
     if grain == "hour":
         return series.dt.floor("h")
+    if grain == "weekday":
+        # Return the English day name so the axis label is readable ("Monday", "Friday" …).
+        return series.dt.day_name()
     if grain == "day":
         return series.dt.floor("D")
     if grain == "week":
@@ -264,6 +267,14 @@ class PandasBackend:
 
         if ptype in ("line", "area"):
             frame = frame.sort_values("dimension", kind="mergesort")
+        elif panel.get("time_grain") == "weekday":
+            # sort="desc" → value descending; anything else → Mon-Sun calendar order.
+            _DOW = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+            if panel.get("sort") == "desc":
+                frame = frame.sort_values("value", ascending=False, kind="mergesort")
+            else:
+                cat = pd.Categorical(frame["dimension"], categories=_DOW, ordered=True)
+                frame = frame.assign(dimension=cat).sort_values("dimension", kind="mergesort")
         elif panel.get("sort") == "desc":
             frame = frame.sort_values("value", ascending=False, kind="mergesort")
         elif panel.get("sort") == "asc":
@@ -473,6 +484,9 @@ class OpenSearchBackend:
         limit = panel["limit"]
         if dimension_type == "datetime":
             grain = panel.get("time_grain") or "day"
+            if grain == "weekday":
+                # OpenSearch cannot group by a computed day-of-week without a scripted field.
+                raise NotImplementedError("time_grain 'weekday' is only supported on the CSV/Pandas backend.")
             if grain == "hour":
                 bucket = {
                     "date_histogram": {

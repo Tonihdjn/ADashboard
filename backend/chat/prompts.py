@@ -140,6 +140,9 @@ PLANNER_PROMPT = (
     "50 rows, no sums), bi (totals, averages, shares, per category or month, trends, "
     "comparisons over many rows; the only one that draws charts), sop (answers from the text "
     "of SOP documents or policies).\n"
+    "Anything that counts, ranks or adds up rows (top or best-selling products, number of "
+    "transactions, totals, averages, per month or category) is a bi step, never db: db only "
+    "sees 50 rows. Use db only to show specific records.\n"
     "One step = one specialist = one clear, self-contained task written in the user's "
     "language. If the user asks to see a chart, dashboard or visual for that part, say so in "
     "the task (e.g. 'show a chart of ...', in the user's language); otherwise do not ask for a chart. Number the "
@@ -194,7 +197,9 @@ VERIFY_PROMPT = (
     "You are a checker. Check the DRAFT against the specialists' RESULTS: are the numbers and "
     "claims supported by the results, is there no contradiction, is the question answered, "
     "and are limitations stated. Write the issues in the language of the QUESTION. verdict: pass, revise or fail. Use revise only if rerunning "
-    "a step could fix the problem, and list those step ids in redo_step_ids."
+    "a step could fix the problem, and list those step ids in redo_step_ids. A step with an empty "
+    "answer, or a draft saying a part could not be answered because a step failed or hit a tool "
+    "limit, is not a pass: use revise with that step id."
 )
 
 SUGGEST_PROMPT = (

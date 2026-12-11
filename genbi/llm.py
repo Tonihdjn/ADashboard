@@ -69,6 +69,7 @@ RULES:
 - "share/proportion/percentage" -> type "pie".
 - "KPI/total/summary" -> type "metric" with dimension null.
 - "per hour/by hour" -> dimension the hour column (integer), type "line", sort "asc", limit 24.
+- "by day of week/busiest day/per weekday" -> dimension the datetime column, time_grain "weekday", type "bar", sort "desc".
 - If the user asks for a dashboard, return 3-6 panels.
 - If the user asks for one chart, return 1 panel.
 - For scatter: dimension is x, metric is y, agg MUST be "raw".

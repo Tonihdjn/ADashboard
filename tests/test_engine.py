@@ -132,6 +132,50 @@ class PandasBackendTests(unittest.TestCase):
         )
         self.assertEqual(result.value, 55000.0)
 
+    def test_date_only_upper_bound_covers_the_whole_day(self):
+        from genbi.spec import normalize_spec
+
+    def test_weekday_grain_groups_by_day_name_and_sorts_desc(self):
+        from genbi.spec import normalize_spec
+
+        spec = normalize_spec(
+            {"title": "t", "panels": [{"title": "x", "type": "bar", "dimension": "Tanggal & Waktu",
+                                       "metric": "Total_harga", "agg": "sum",
+                                       "time_grain": "weekday", "sort": "desc"}]},
+            build_schema(self.df),
+        )
+        result = self.backend.run(spec["panels"][0])
+        dims = list(result.frame["dimension"])
+        self.assertIn("Wednesday", dims)
+        self.assertIn("Thursday", dims)
+        self.assertGreaterEqual(result.frame["value"].iloc[0], result.frame["value"].iloc[-1])
+
+    def test_weekday_grain_default_sort_is_mon_sun(self):
+        from genbi.spec import normalize_spec
+
+        # Passing sort=None keeps Mon-Sun calendar order; normalize_spec defaults bar to "desc"
+        # so we bypass normalize_spec here and use the panel directly.
+        p = dict(type="bar", dimension="Tanggal & Waktu", metric="Total_harga", agg="sum",
+                 time_grain="weekday", sort="asc", series=None, filters=[], limit=50, options={})
+        result = self.backend.run(p)
+        # fixture: 2025-01-01 is Wednesday, 2025-01-02 is Thursday; Wed before Thu in Mon-Sun order
+        self.assertEqual(list(result.frame["dimension"].astype(str)), ["Wednesday", "Thursday"])
+
+    def test_date_only_upper_bound_covers_the_whole_day(self):
+        from genbi.spec import normalize_spec
+
+        def total(op, value):
+            spec = normalize_spec(
+                {"title": "t", "panels": [{"title": "x", "type": "metric", "metric": "Total_harga", "agg": "sum",
+                                           "filters": [{"field": "Tanggal & Waktu", "op": op, "value": value}]}]},
+                build_schema(self.df),
+            )
+            return self.backend.run(spec["panels"][0]).value
+
+        self.assertEqual(total("lte", "2025-01-01"), 25000.0)  # 10:00 and 11:00 rows, not only midnight
+        self.assertEqual(total("between", ["2025-01-02", "2025-01-02"]), 50000.0)
+        self.assertEqual(total("lte", "2025-01-01 10:30:00"), 20000.0)  # an explicit time is kept
+
     def test_scatter_raw(self):
         result = self.backend.run(
             panel(

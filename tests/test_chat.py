@@ -76,6 +76,7 @@ class ChatFixture(unittest.TestCase):
         )
         self.verdicts = [Verdict(verdict="pass")]
         self.fail_specialist = None
+        self.no_tool_specialist = None  # answers without ever calling its tool
         self.model = FakeChat(handler=self.handler, structured={
             Plan: lambda m: self.plan,
             Verdict: lambda m: self.verdicts.pop(0) if len(self.verdicts) > 1 else self.verdicts[0],
@@ -83,6 +84,7 @@ class ChatFixture(unittest.TestCase):
         for patch in (
             mock.patch.object(backend_app, "generate", return_value=BI_RESULT),
             mock.patch.object(service, "get_chat_model", lambda provider, model: self.model),
+            mock.patch.object(service, "mode_models", lambda provider: {}),  # never real per-mode models (paid API)
             mock.patch.object(service, "_graphs", {}),
             mock.patch.object(service, "shared_checkpointer", lambda: self.saver),
         ):
@@ -93,24 +95,24 @@ class ChatFixture(unittest.TestCase):
     def handler(self, messages):
         system = system_of(messages)
         done = has_result(messages)
-        if system == prompts.STANDARD_PROMPT:
+        if system.startswith(prompts.STANDARD_PROMPT):  # the language rule is appended at run time
             self.calls.append("standard")
             return AIMessage("Total is 5.") if done else call("gen_bi", question="total revenue", chart=True)
-        if system == prompts.DEEPDIVE_PROMPT:
+        if system.startswith(prompts.DEEPDIVE_PROMPT):
             self.calls.append("deepdive")
             if done:
                 return AIMessage("Found it.")
             return AIMessage("Checking revenue first.", tool_calls=call("gen_bi", question="revenue").tool_calls)
         for name, prompt, tool in (("bi", prompts.BI_PROMPT, "gen_bi"), ("sop", prompts.SOP_PROMPT, "doc_rag")):
-            if system == prompt:
+            if system.startswith(prompt):
                 self.calls.append(f"specialist:{name}")
                 if self.fail_specialist == name:
                     raise RuntimeError("model down")
-                if not done:
+                if not done and self.no_tool_specialist != name:
                     return call(tool, **({"question": "q", "chart": True} if name == "bi" else {"query": "q"}))
                 out = SpecialistOutput(answer=f"{name} answer", sources=[name], confidence=0.9, status="ok")
                 return call("SpecialistOutput", **out.model_dump())
-        if system == prompts.SYNTH_PROMPT:
+        if system.startswith(prompts.SYNTH_PROMPT):
             return AIMessage("combined")
         return AIMessage("?")
 
@@ -219,6 +221,13 @@ class ChatGraphTests(ChatFixture):
         _, done = self.run_events(service.resume(pending["session_id"], "approve", "", {}))
         self.assertEqual({r["specialist"]: r["status"] for r in done["results"]}, {"bi": "ok", "sop": "failed"})
         self.assertEqual(done["answer"], "combined")
+
+    def test_specialist_that_skips_its_tool_is_asked_again_then_failed(self):
+        self.no_tool_specialist = "sop"
+        _, pending = self.ask("multitask")
+        _, done = self.run_events(service.resume(pending["session_id"], "approve", "", {}))
+        self.assertEqual({r["specialist"]: r["status"] for r in done["results"]}, {"bi": "ok", "sop": "failed"})
+        self.assertEqual(self.calls.count("specialist:sop"), 2)  # first try plus one nudge
 
     def test_verifier_revise_reruns_only_flagged_steps_with_a_limit(self):
         self.verdicts = [Verdict(verdict="revise", issues=["bad number"], redo_step_ids=[1, 99])]

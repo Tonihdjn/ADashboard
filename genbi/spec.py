@@ -46,7 +46,7 @@ RELATIVE_PERIODS = (
     "last_month",
     "this_year",
 )
-TIME_GRAINS = {"hour", "day", "week", "month", "year"}
+TIME_GRAINS = {"hour", "weekday", "day", "week", "month", "year"}
 SORT_ORDERS = {"asc", "desc"}
 FORMATS = {"currency", "number", "percent"}
 
@@ -78,6 +78,9 @@ TIME_GRAIN_ALIASES = {
     "monthly": "month",
     "yearly": "year",
     "hourly": "hour",
+    "by day of week": "weekday",
+    "per day of week": "weekday",
+    "by weekday": "weekday",
 }
 SORT_ALIASES = {"ascending": "asc", "descending": "desc"}
 FILTER_OP_ALIASES = {
@@ -168,6 +171,14 @@ def _parse_datetime(value: Any) -> str | None:
     return None
 
 
+def _day_end(raw: Any, parsed: str) -> str:
+    """A date without a time ("2026-03-31") as an upper bound means the whole day."""
+    is_date = isinstance(raw, date) and not isinstance(raw, datetime)
+    if is_date or (isinstance(raw, str) and ":" not in raw):
+        return datetime.combine(datetime.fromisoformat(parsed).date(), time.max).isoformat()
+    return parsed
+
+
 _INVALID = object()
 
 
@@ -219,7 +230,7 @@ def _coerce_filter_value(
             if low_dt is None or high_dt is None:
                 errors.append(f"{label}: invalid 'between' date bounds.")
                 return _INVALID
-            return [low_dt, high_dt]
+            return [low_dt, _day_end(high, high_dt)]
         return [str(low), str(high)]
 
     if op == "contains":
@@ -240,7 +251,7 @@ def _coerce_filter_value(
         if parsed is None:
             errors.append(f"{label}: invalid date value.")
             return _INVALID
-        return parsed
+        return _day_end(value, parsed) if op == "lte" else parsed
     if value is None:
         errors.append(f"{label}: the filter value must not be empty.")
         return _INVALID
@@ -480,7 +491,7 @@ def _normalize_panel(
             )
             return None
         if time_grain is None and ptype in ("line", "area", "bar", "heatmap"):
-            time_grain = "day"
+            time_grain = "day"  # default; "weekday" must be set explicitly
 
     sort = raw.get("sort")
     if sort is not None:

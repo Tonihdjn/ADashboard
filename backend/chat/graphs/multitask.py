@@ -241,6 +241,13 @@ def make_specialist(name: str, agent, fallback=None):
                 if fallback is None:
                     raise
                 out = fallback.invoke(request, {"recursion_limit": cfg.SPECIALIST_LIMIT})
+            used_tool = lambda o: any(m.type == "tool" and m.name == TOOLS[name].name for m in o["messages"])  # noqa: E731
+            if not used_tool(out):
+                # The model wrote its report without calling the tool once: ask again, then give up.
+                nudge = {"role": "user", "content": "You have not called your tool yet. Call it now, then report what it returned."}
+                out = agent.invoke({"messages": [*request["messages"], nudge]}, {"recursion_limit": cfg.SPECIALIST_LIMIT})
+                if not used_tool(out):
+                    raise RuntimeError("The specialist answered without using its tool.")
             structured = out.get("structured_response")
             if structured is not None:
                 res = structured.model_dump()
